@@ -290,6 +290,18 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -0.04em; line-height: 1.05; }
   background: #000;
 }
 
+.promo {
+  display: block;
+  width: min(18.5rem, 78vw);
+  height: auto;
+  border-radius: 1.5rem;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.4);
+}
+
+.gallery .promo { width: min(14rem, 70vw); }
+
+.chapter .promo { width: min(17rem, 78vw); }
+
 .shot figcaption {
   margin-top: 0.75rem;
   color: var(--muted);
