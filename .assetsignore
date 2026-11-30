@@ -1,0 +1,9 @@
+# Not uploaded. Public files stay served: llms.txt, robots.txt, sitemap.xml,
+# .well-known/, and apple-app-site-association.
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+node_modules
+.wrangler
+*.md
