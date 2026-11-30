@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  secrets:
+    name: secrets
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Reject tracked secret files
+        run: |
+          set -euo pipefail
+          matches=$(git ls-files | grep -E '(^|/)\.env($|\.)|\.p8$|\.pem$|\.mobileprovision$|service-account.*\.json$|serviceAccount.*\.json$' || true)
+          if [ -n "$matches" ]; then
+            printf 'Tracked secret files:\n%s\n' "$matches"
+            exit 1
+          fi
+
+      - name: Reject private keys in the tree
+        run: |
+          set -euo pipefail
+          if git grep -I -n -E 'BEGIN (RSA |OPENSSH |EC |DSA )?PRIVATE KEY|sb_secret_|SUPABASE_SERVICE_ROLE_KEY' -- .; then
+            echo 'Private key material is in the tree.'
+            exit 1
+          fi
