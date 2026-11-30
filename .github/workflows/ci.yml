@@ -28,7 +28,7 @@ jobs:
       - name: Reject private keys in the tree
         run: |
           set -euo pipefail
-          if git grep -I -n -E 'BEGIN (RSA |OPENSSH |EC |DSA )?PRIVATE KEY|sb_secret_|SUPABASE_SERVICE_ROLE_KEY' -- .; then
+          if git grep -I -n -E 'BEGIN (RSA |OPENSSH |EC |DSA )?PRIVATE KEY|sb_secret_|SUPABASE_SERVICE_ROLE_KEY' -- . ':(exclude).github/workflows/ci.yml'; then
             echo 'Private key material is in the tree.'
             exit 1
           fi
