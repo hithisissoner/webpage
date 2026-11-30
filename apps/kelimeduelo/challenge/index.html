@@ -69,21 +69,24 @@
   <script>
     const q = new URLSearchParams(location.search);
     const challengeId = q.get("c");
-    const mode = q.get("mode") || "solo";
+    const mode = (q.get("mode") || "solo").toLowerCase();
     const len = q.get("len");
     const u = q.get("u");
     const day = q.get("day");
     const format = q.get("format");
+    const tier = q.get("tier");
     const parts = [];
     if (challengeId) {
       parts.push("aynı kelime meydanı");
     } else {
       if (u) parts.push("@" + u);
       if (mode === "daily") parts.push("günün yarışı");
-      else if (mode === "duel") parts.push("düello");
+      else if (mode === "duel" || mode === "duello") parts.push("düello");
       else if (mode === "bot") parts.push("antrenman");
+      else if (mode === "solo-series" || mode === "soloseries" || mode === "seri") parts.push("solo seri");
       else parts.push("solo");
       if (len) parts.push(len + " harf");
+      if (tier) parts.push(tier);
       if (format) parts.push(format);
       if (day) parts.push(day);
     }
