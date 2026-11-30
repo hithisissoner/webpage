@@ -1,2 +1,11 @@
 .DS_Store
 **/.DS_Store
+
+# Secrets
+.env
+**/.env
+*.p8
+*.pem
+*.mobileprovision
+*service-account*.json
+*serviceAccount*.json
