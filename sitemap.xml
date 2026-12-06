@@ -391,6 +391,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://soneraltin.com/apps/kelimeduelo/attribution/"/>
   </url>
   <url>
+    <loc>https://soneraltin.com/apps/kelimeduelo/privacy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://soneraltin.com/apps/kelimeduelo/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://soneraltin.com/apps/kelimeduelo/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soneraltin.com/apps/kelimeduelo/privacy/"/>
+  </url>
+  <url>
+    <loc>https://soneraltin.com/apps/kelimeduelo/nl/privacy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://soneraltin.com/apps/kelimeduelo/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://soneraltin.com/apps/kelimeduelo/nl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soneraltin.com/apps/kelimeduelo/privacy/"/>
+  </url>
+  <url>
     <loc>https://soneraltin.com/apps/kelimeduelo/nl/attribution/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://soneraltin.com/apps/kelimeduelo/attribution/"/>
