@@ -9,3 +9,6 @@
 *.mobileprovision
 *service-account*.json
 *serviceAccount*.json
+
+node_modules/
+.wrangler/
