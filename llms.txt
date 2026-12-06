@@ -14,7 +14,7 @@ The site is in English. Easytv Play is the featured app: an IPTV player for the 
 ## Apps
 
 - [Apps](https://soneraltin.com/apps/): The iPhone apps, Easytv Play, Baseline - Sleep Debt, and Kelime Düello, with a short description of each.
-- [Kelime Düello](https://soneraltin.com/apps/kelimeduelo/): Turkish and Dutch word game. Two players search for the same word. Friend, random match, or the computer. Daily race. No ads. Dutch page: [nl](https://soneraltin.com/apps/kelimeduelo/nl/).
+- [Kelime Düello](https://soneraltin.com/apps/kelimeduelo/): Turkish and Dutch word game. Two players search for the same word. Friend, random match, or the computer. Daily race. No ads. Dutch page: [nl](https://soneraltin.com/apps/kelimeduelo/nl/). Support: [tr](https://soneraltin.com/apps/kelimeduelo/support/), [nl](https://soneraltin.com/apps/kelimeduelo/nl/support/).
 - [Easytv Play](https://soneraltin.com/apps/easytv/): iPhone IPTV player for the user’s own M3U or Xtream playlists, with Picture in Picture and an on-device Apple Intelligence chat (iOS 26, Apple Intelligence turned on). It does not provide channels, subscriptions, or content, and it has no third-party tracking.
 - [Easytv Play (Español)](https://soneraltin.com/apps/easytv/es/): The same player page in Spanish.
 - [Easytv Play (العربية)](https://soneraltin.com/apps/easytv/ar/): The same player page in Arabic.
