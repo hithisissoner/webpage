@@ -366,19 +366,15 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
-    <loc>https://soneraltin.com/apps/kelimeduelo/challenge/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
     <loc>https://soneraltin.com/apps/kelimeduelo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://soneraltin.com/apps/kelimeduelo/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://soneraltin.com/apps/kelimeduelo/nl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://soneraltin.com/apps/kelimeduelo/"/>
   </url>
   <url>
     <loc>https://soneraltin.com/apps/kelimeduelo/nl/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://soneraltin.com/apps/kelimeduelo/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://soneraltin.com/apps/kelimeduelo/nl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://soneraltin.com/apps/kelimeduelo/"/>
@@ -427,6 +423,6 @@
   </url>
   <url>
     <loc>https://soneraltin.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
