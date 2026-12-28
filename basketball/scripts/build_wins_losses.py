@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Forensic Win/Loss Play-by-Play Analysis for Fenerbahce Tarfin (ULK) 2026-27 EuroLeague.
-Uses cached official raw JSONs in /workspace/fb-euroleague-advanced/raw/ and data.json.
-Produces /workspace/fb-euroleague-advanced/wins_losses_analysis.json.
+Uses cached official raw JSONs in basketball/raw/ and basketball/data.json.
+Produces basketball/wins_losses_analysis.json.
 """
 
 import json
@@ -18,7 +18,17 @@ BASE_DIR = os.path.dirname(SCRIPT_DIR)
 RAW_DIR = os.path.join(BASE_DIR, "raw")
 DATA_JSON = os.path.join(BASE_DIR, "data.json")
 OUT_JSON = os.path.join(BASE_DIR, "wins_losses_analysis.json")
-NARRATIVES_JSON = os.path.join(BASE_DIR, "narratives.json")
+NARRATIVES_CANDIDATES = [
+    os.path.join(SCRIPT_DIR, "narratives.json"),
+    os.path.join(BASE_DIR, "narratives.json"),
+]
+
+
+def find_narratives_json():
+    for path in NARRATIVES_CANDIDATES:
+        if os.path.exists(path):
+            return path
+    return NARRATIVES_CANDIDATES[0]
 
 TEAM_CODE = "ULK"
 
@@ -1515,8 +1525,9 @@ def main():
 
     # Merge bespoke Turkish narratives if narratives.json exists
     key_drivers = {"winBlueprint": [], "lossAnatomy": []}
-    if os.path.exists(NARRATIVES_JSON):
-        narr = json.load(open(NARRATIVES_JSON))
+    narratives_json = find_narratives_json()
+    if os.path.exists(narratives_json):
+        narr = json.load(open(narratives_json))
         key_drivers = narr.get("keyDrivers", key_drivers)
         game_narr = narr.get("games", {})
         for g in wins_list + losses_list:
