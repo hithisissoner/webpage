@@ -31,6 +31,8 @@ The site is in English. Easytv Play is the featured app: an IPTV player for the 
 ## Basketball
 
 - [Fenerbahçe Tarfin 2026-27 EuroLeague](https://soneraltin.com/basketball/): Turkish analytics page for Fenerbahçe Tarfin's 2026-27 EuroLeague season after 19 completed games. Team record, efficiency, shot profile, assist network, On/Off, lineups, clutch, and shot chart, rendered from official play-by-play, box scores, and shot coordinates.
+- [14 Galibiyeti Nasıl Kazandık?](https://soneraltin.com/basketball/wins/): Forensic win analysis for the 14 EuroLeague victories, with win-versus-loss comparison, player and lineup splits, and game-by-game lead charts.
+- [5 Mağlubiyeti Neden Kaybettik?](https://soneraltin.com/basketball/losses/): Forensic loss analysis for the 5 EuroLeague defeats, with collapse windows, player drop-offs, and game-by-game lead charts.
 
 ## Privacy
 
