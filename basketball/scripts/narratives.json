@@ -1,0 +1,363 @@
+{
+  "keyDrivers": {
+    "winBlueprint": [
+      {
+        "id": "elite-defense-threshold",
+        "title": "98.9 DRtg Duvarı: Savunma 110 Altında Kalınca 11-0",
+        "metricHighlight": "98.94 vs 123.53 DRtg (-24.59 fark)",
+        "summary": "Fenerbahçe Tarfin'in galibiyet formülü her şeyden önce savunma şiddetine dayanıyor. Kazanılan 14 maçta rakipler 100 hücumda sadece 98.94 sayı ve maç başına 73.1 sayı üretebildi; kaybedilen 5 maçta ise bu rakam 123.53 DRtg ve 92.4 sayıya fırladı. Savunma Rating'i 110'un altında kalınan 11 maçın tamamını kazanan Sarı-Lacivertliler, rakibi %50 eFG altında tuttuğu 11 maçta 10-1'lik derece yakaladı.",
+        "evidence": [
+          "DRtg < 110 olduğunda: 11-0 (%100.0)",
+          "Rakip eFG% galibiyetlerde %46.54, mağlubiyetlerde %53.53 (-6.99 puan)",
+          "Rakip 2P% galibiyetlerde %47.62, mağlubiyetlerde %55.24 (-7.62 puan)",
+          "Rakip 80 sayı altında tutulduğunda: 10-1 (%90.9)"
+        ]
+      },
+      {
+        "id": "ulker-arena-fortress",
+        "title": "Ülker Arena Kalesi: Evinde 11-0 Namağlup Dominasyon",
+        "metricHighlight": "Evinde 11-0 (%100) | Deplasmanda 3-5 (%37.5)",
+        "summary": "Fenerbahçe bu sezon Ataşehir'de oynadığı 11 EuroLeague maçının tamamını kazandı ve taraftarı önünde kusursuz bir iç saha duvarı kurdu. Kazanılan maçların tam %77.4'ünde (ortalama 30.9 dakika) önde oynayan takım, 5 galibiyeti neredeyse baştan sona lider (geride kalma süresi 60 saniye ve altı) tamamladı ve ortalama +18.3 maksimum fark yakaladı.",
+        "evidence": [
+          "Ev sahibi derecesi: 11-0 (%100), deplasman derecesi: 3-5 (%37.5)",
+          "Galibiyetlerde önde oynanan süre: %77.4 (ortalama 1857 sn)",
+          "Galibiyetlerde ortalama maksimum fark: +18.3 sayı (mağlubiyetlerde +5.8)",
+          "5 maçta 1 dakikadan az geride kalarak baştan sona kontrol"
+        ]
+      },
+      {
+        "id": "q1-q3-blitz",
+        "title": "1. ve 3. Çeyrek Şokları: Toplam +175 Sayı Farkı",
+        "metricHighlight": "Q1 +6.4/maç (+90) | Q3 +6.1/maç (+85)",
+        "summary": "Saras Jasikevicius'un en belirgin oyun imzası maç başlangıçları ve devre arası dönüşleri. Kazanılan 14 maçta 1. çeyreklerde ortalama 23.9 sayı atıp (%47.3 üçlük isabeti) +6.4 fark yaratan Fenerbahçe, 3. çeyreklerde de 22.9-16.9 (+6.1) üstünlük kuruyor. 1. çeyreği kazandığı maçlarda 11-1 (%91.7), 3. çeyreği kazandığı maçlarda 12-2 (%85.7) ile parkeyi domine ediyor.",
+        "evidence": [
+          "Galibiyetlerde Q1: 23.9-17.4 (+6.4/maç, +90 toplam, %47.3 3P%)",
+          "Galibiyetlerde Q3: 22.9-16.9 (+6.1/maç, +85 toplam, %37.4 3P%)",
+          "1. çeyreği kazandığında 11-1 (%91.7), 3. çeyreği kazandığında 12-2 (%85.7)",
+          "3 büyük geri dönüş (Partizan -11, Olympiacos -16, Barcelona -12) 3. ve 4. çeyrek savunma bloklarıyla geldi"
+        ]
+      },
+      {
+        "id": "ball-movement-and-threes",
+        "title": "Paylaşımlı Hücum, %37.9 Üçlük ve Geçiş Patlaması",
+        "metricHighlight": "%55.2 Asistli Basket | %37.9 3P% | 17.0 POT/maç",
+        "summary": "Top dolaşımı hızlandığında Fenerbahçe hücumu durdurulamıyor. Galibiyetlerde isabetlerin %55.18'i asist üzerinden gelirken üçlük yüzdesi %37.87'ye (maç başına 10.9 isabet) ve çember dibi bitiriciliği %75.11'e ulaşıyor. Savunmanın yarattığı top kayıpları maç başına 17.0 top kaybı sonrası sayı (1.37 PPP) ve 13.5 hızlı hücum sayısına dönüşüyor.",
+        "evidence": [
+          "Asistli isabet oranı: Galibiyetlerde %55.18 vs Mağlubiyetlerde %44.67 (+10.51 puan)",
+          "3P%: Galibiyetlerde %37.87 (10.9/28.9) vs Mağlubiyetlerde %27.03 (8.0/29.6)",
+          "Top kaybı sonrası sayı (POT): 17.0/maç vs 11.2/maç (+5.8 sayı)",
+          "Hızlı hücum (Fastbreak): 13.5/maç vs 8.4/maç (+5.1 sayı)"
+        ]
+      },
+      {
+        "id": "saras-ato-and-clutch-wall",
+        "title": "Mola Dönüşü (1.20 PPP) ve Son 2 Dakika Kilidi (+18)",
+        "metricHighlight": "ATO 1.20 PPP (%53.1 FG) | Clutch 21-3 (+18)",
+        "summary": "Kafa kafaya giden maçlarda Saras'ın mola dönüşü setleri ve son 2 dakika savunması sonucu belirliyor. Galibiyetlerde 40 mola dönüşü hücumunda 48 sayı (1.20 PPP, %53.1 saha içi isabet) üretildi. Son 2 dakikada fark 5 sayı ve altındayken oynanan 5 galibiyette (323 saniye) Fenerbahçe rakiplerine sadece 3 sayı izni verip 21-3 (+18) ile maçları kapattı.",
+        "evidence": [
+          "Galibiyetlerde ATO: 48 sayı / 40 hücum (1.20 PPP, %53.12 FG%)",
+          "Galibiyetlerde Clutch (son 2 dk, <=5 fark): 5 maçta 21-3 (+18), sadece 1 top kaybı",
+          "Olympiacos deplasmanında son 2 dakikada 8-0, Barcelona deplasmanında 9-3 clutch kapanışı",
+          "Serbest atış çizgisinde clutch bölümünde 13/17 (%76.5) soğukkanlı bitiriş"
+        ]
+      },
+      {
+        "id": "shields-larkin-powell-axis",
+        "title": "Shields + Larkin + Powell Verimlilik Ekseni",
+        "metricHighlight": "Larkin %77.6 TS | Shields %71.3 TS | Powell +23.7 Net",
+        "summary": "Kadro derinliği içinde üç oyuncunun verimliliği galibiyetleri kilitliyor: Shavon Shields galibiyetlerde %71.3 TS% ile 13.4 sayı, Shane Larkin %77.6 TS% ve %54.8 3P% ile 10.8 sayı üretirken Dwight Powell (+23.7 NetRtg) ve Nicolo Melli (+21.9 NetRtg) savunma omurgasını kuruyor. Larkin-Shields-Forrest-Juzang-Powell beşlisi 9.1 dakikada +25 (37-12), Clyburn-Larkin-Shields-Tucker-Powell beşlisi ise 21.8 dakikada +21 (+46.6 NetRtg) üretiyor.",
+        "evidence": [
+          "Shields + Powell ikilisi: 114.8 dk, +74 (+/-), +32.8 NetRtg (130.9 ORtg / 98.1 DRtg)",
+          "Melli + Baldwin IV ikilisi: 113.7 dk, +73 (+/-), +32.6 NetRtg (85.6 DRtg)",
+          "Larkin + Shields ikilisi: 142.4 dk, +85 (+/-), +26.4 NetRtg",
+          "Sertaç Şanlı galibiyetlerde %52.2 üçlük (%66.1 TS%), mağlubiyetlerde %0.0 üçlük (%20.0 TS%)"
+        ]
+      }
+    ],
+    "lossAnatomy": [
+      {
+        "id": "road-defensive-meltdown",
+        "title": "Deplasmanda Savunma Çöküşü: 123.5 DRtg ve 92.4 Yenen Sayı",
+        "metricHighlight": "5 Mağlubiyetin 5'i Deplasmanda | DRtg 123.53",
+        "summary": "Tüm 5 mağlubiyet deplasmanda geldi (Panathinaikos, Valencia, Real Madrid, Paris, Milan) ve ortak payda savunmanın tamamen kırılmasıydı. 5 mağlubiyetin 4'ünde DRtg 115'in üzerine çıktı (DRtg >= 115 iken 0-4). Rakipler boyalı alanda %55.2 iki sayılık isabet bulurken serbest atış çizgisinde de %81.0 ile 88/108 isabet yakaladı.",
+        "evidence": [
+          "DRtg >= 115 olduğunda: 0-4 (%0.0) [PAN 127.8, PRS 126.1, MAD 125.0, PAM 122.9]",
+          "Mağlubiyetlerde ortalama 92.4 sayı yendi (galibiyetlerden +19.3 sayı fazla)",
+          "Rakip TS%: Mağlubiyetlerde %58.74 vs Galibiyetlerde %51.00 (+7.74 puan)",
+          "Rakip serbest atış oranı (FTr) %35.59 ve %80.99 FT% ile çizgiden cezalandırma"
+        ]
+      },
+      {
+        "id": "defensive-glass-bleed",
+        "title": "Savunma Ribaundu Kanaması: Rakiplere %37.7 Hücum Ribaundu",
+        "metricHighlight": "Rakip ORB% %37.70 (+8.97 puan artış)",
+        "summary": "Mağlubiyetlerde ilk atışı savunmak yetmedi; rakipler kaçan topların %37.7'sini yeniden topladı. Özellikle Valencia deplasmanında rakibe verilen %47.7 ORB% ve Real Madrid maçındaki %40.0 ORB%, Fenerbahçe'nin savunma enerjisini tüketti. Panathinaikos (%36.7) ve Paris (%36.6) maçlarında da ikinci şans sayıları farkı açtı.",
+        "evidence": [
+          "Rakip ORB%: Mağlubiyetlerde %37.70 vs Galibiyetlerde %28.73 (+8.97 puan)",
+          "Valencia mağlubiyetinde rakip %47.73 ORB% ile Q1 ve Q2 serilerini besledi",
+          "Real Madrid (%40.0), Panathinaikos (%36.67) ve Paris (%36.59) deplasmanlarında çember altı kontrol kaybı",
+          "Dwight Powell 5 mağlubiyetin 3'ünde forma giyemedi; oynadığı 2 mağlubiyette dahi +24.7 NetRtg üretti"
+        ]
+      },
+      {
+        "id": "three-point-drought-and-iso",
+        "title": "Üçlük Kuraklığı (%27.0) ve İzolasyona Saplanma (%44.7 Asist)",
+        "metricHighlight": "3P% %27.03 (-10.84 puan) | Asist% %44.67 (-10.51 puan)",
+        "summary": "Mağlubiyetlerde dış şut hacmi değişmedi (maç başına 29.6 deneme) ama isabet oranı %37.87'den %27.03'e çakıldı. Bu durum özellikle ilk yarılarda dramatik: kaybedilen maçlarda Q1 üçlük yüzdesi %23.7, Q2 üçlük yüzdesi ise sadece %15.6. Şutlar girmeyince top paylaşımı durdu, asistli basket oranı %44.67'ye geriledi ve hücum %20.21 TOV% ile top kaybı makinesine dönüştü.",
+        "evidence": [
+          "Mağlubiyetlerde 3P%: 40/148 (%27.03), Q2'de sadece %15.62",
+          "Real Madrid (%21.2), Valencia (%25.0) ve Milan (%25.8) maçlarında dış şut iflası",
+          "Asistli basket oranı Real Madrid'de %33.3, Milan'da %34.6'ya düştü",
+          "Top kaybı oranı (TOV%) %16.98'den %20.21'e çıktı (Real 18, Paris 20, Panathinaikos 16 TOV)"
+        ]
+      },
+      {
+        "id": "early-holes-and-q4-fade",
+        "title": "Deplasmanda Erken Çukurlar (Q1 -4.8) ve 4. Çeyrek Çöküşü (Q4 -3.6)",
+        "metricHighlight": "%73.0 Süre Geride | Ort. Maks. Geri Düşme -15.6",
+        "summary": "Kaybedilen 5 maçın %73.0'ünde geride oynayan Fenerbahçe, 1. çeyrekleri ortalama 18.0-22.8 (-4.8) kaybetti ve ortalama -15.6 sayılık çukurlara düştü (Valencia -16, Paris -15, Panathinaikos -20, Real Madrid -19). Geri dönüp öne geçtiği iki maçta ise (Valencia Q4 02:31'de 76-75; Milan Q4 09:14'te 66-55) 4. çeyrek kapanışlarında yıkıldı.",
+        "evidence": [
+          "Mağlubiyetlerde Q1: 18.0-22.8 (-4.8/maç, %39.8 FG%), Q4: 20.2-23.8 (-3.6/maç)",
+          "Valencia'da 16 sayıdan dönüp 76-75 öne geçtikten sonra son 2:26'da 11-2 yedi",
+          "Milan'da Q4 09:14'te 66-55 (+11) öndeyken son 9 dakikada 23-4'lük çöküş yaşadı",
+          "Paris'te uzatmada 102-97 (+5) öndeyken son 2:17'yi 14-7 kaybederek 109-111 yenildi"
+        ]
+      },
+      {
+        "id": "star-efficiency-cliff",
+        "title": "Larkin, Shields ve Uzun Rotasyonunda Verimlilik Uçurumu",
+        "metricHighlight": "Larkin %8.3 3P (-30.4 Net) | Shields %50.9 TS | Bingham -34.1 Net",
+        "summary": "Mağlubiyetlerde yük Baldwin IV (14.0 PPG) ve Horton-Tucker'ın (15.8 PPG) sırtına binse de yardımcı ve kritik şut rollerinde sert düşüş yaşandı. Shane Larkin 4 mağlubiyette %8.3 üçlük (1/12) ve -30.4 NetRtg ile 52.8 puanlık düşüş gösterdi; Shavon Shields'in TS% değeri %71.3'ten %50.9'a indi. Uzunlarda Marcus Bingham -34.1 NetRtg ile savunmada ağır hasar alırken Sertaç Şanlı ve Ignas Sargiunas 1.0 PPG ortalamada kaldı.",
+        "evidence": [
+          "Shane Larkin: Galibiyetlerde %77.6 TS / %54.8 3P / +22.4 Net -> Mağlubiyetlerde %47.1 TS / %8.3 3P / -30.4 Net",
+          "Shavon Shields: Galibiyetlerde 13.4p / %71.3 TS -> Mağlubiyetlerde 8.6p / %50.9 TS (-20.4 puan)",
+          "Marcus Bingham: Mağlubiyetlerde -34.1 NetRtg (Bingham + Tucker ikilisi 54 dk'da -39, 140.6 DRtg)",
+          "Braxton Key: %57.0 TS / +15.1 Net -> %44.5 TS / -26.2 Net"
+        ]
+      },
+      {
+        "id": "vulnerable-lineup-clusters",
+        "title": "Mağlubiyetlerde Kanayan Beşliler: Çember Korumasız Kısa-Kanat Yığılması",
+        "metricHighlight": "Clyburn-Larkin-Shields-Baldwin-Key: -11 (158.3 DRtg)",
+        "summary": "Mağlubiyetlerdeki en ağır kanamalar, çember koruyucusu eksik veya kısa savunmada eşleşme kaybeden beşlerde yaşandı. Clyburn-Larkin-Shields-Baldwin-Key beşlisi 5.2 dakikada -11 (158.3 DRtg), Clyburn-Larkin-Baldwin-Bingham-Tucker beşlisi ise 4.6 dakikada -10 (2-12, 171.4 DRtg) yedi. İkili bazda Bingham-Tucker (-39), Clyburn-Baldwin (-37) ve Larkin-Baldwin (-33) kombinasyonları mağlubiyetlerin ana negatif eksenini oluşturdu.",
+        "evidence": [
+          "Clyburn-Larkin-Baldwin-Bingham-Tucker: 4.6 dk, 2-12 (-10), 22.2 ORtg / 171.4 DRtg",
+          "Clyburn-Larkin-Shields-Baldwin-Key: 5.2 dk, 8-19 (-11), 66.7 ORtg / 158.3 DRtg",
+          "Bingham + Tucker ikilisi mağlubiyetlerde 54.0 dk'da -39 (+/-), 140.59 DRtg",
+          "Larkin + Baldwin IV ikilisi mağlubiyetlerde 56.0 dk'da -33 (+/-), 86.27 ORtg"
+        ]
+      }
+    ]
+  },
+  "games": {
+    "9": {
+      "headline": "Dış Şutlar Susunca Savunma ve 34 Serbest Atış İşi Bitirdi",
+      "howItHappened": "Sezon açılışında Virtus Bologna karşısında dış şutlar hiç işlemedi (3/21, %14.3 3P%), ancak Fenerbahçe fizikselliği ve 90.67 DRtg savunmasıyla kontrolü elinde tuttu. 2. çeyrek sonu ve 3. çeyrek başında yenen 16-7'lik seriyle 46-53 (-7) geriye düşüldüğünde, Saras'ın Melli-Clyburn-Sargiunas-Baldwin-Forrest beşlisi 3. çeyrekte 13-0'lık bir savunma ve geçiş serisiyle skoru 59-53'e çevirdi.\n\nSon çeyrekte Virtus 63-64 öne geçse de Fenerbahçe çemberi zorlamaya devam etti; maçta tam 34 serbest atış (27/34, %79.4) kullanarak ve rakibi %15.4 üçlükte (4/26) kilitleyerek son periyodu 19-13 alıp 78-68 kazandı. Braxton Key 11 sayı, 10 ribaund, 3 asist (22 PIR) ile çift hane ribaundla sahanın en değerlisi oldu.",
+      "turningPoint": "3. çeyrek 04:22 ile 00:34 arasında gelen 13-0'lık Fenerbahçe serisi (46-53'ten 59-53'e): Clyburn 6, Baldwin IV 5, Sargiunas 2 sayı üretirken Virtus 3 dakika 48 saniye boyunca sayı bulamadı.",
+      "tacticalFactors": [
+        "Dış şutta %14.3 (3/21) kalınmasına rağmen boyalı alanda %60.0 2P% ve 60.7 FTr (27/34 FT) ile faul problemine sürükleme",
+        "Virtus'u %42.4 eFG% ve %15.4 3P% (4/26) seviyesinde tutan 90.67 DRtg savunması",
+        "Mola dönüşlerinde 3 hücumda 4 sayı (1.33 PPP) ve top kaybı sonrası 14 sayı ile kritik anlarda kolay skor",
+        "Braxton Key (11p/10r, 22 PIR) ve Talen Horton-Tucker (13p, %70.7 TS%) ile fiziki üstünlük"
+      ]
+    },
+    "17": {
+      "headline": "İlk Çeyrekte 31-15 Şok, %67.9 eFG% ile Bayern'e Hücum Dersi",
+      "howItHappened": "Bayern Münih karşısında Fenerbahçe maçın %97.3'ünü önde geçirerek sezonun en akıcı hücum performanslarından birini sergiledi (133.33 ORtg, %67.91 eFG%). 1. çeyrek 06:25'ten itibaren Shields-Forrest-Bingham-Tucker-Key beşlisinin ateşlediği 23-8'lik seriyle periyot 31-15 bitti ve maç fiilen erken koptu.\n\nDış şutta 15/30 (%50.0 3P%) ve 25 asist (%65.8 asistli basket) ile topu kusursuz paylaşan Sarı-Lacivertliler, Bayern'in 14 top kaybından tam 23 sayı ve 22 hızlı hücum sayısı çıkardı. 3. çeyrekte fark 72-44 ile +28'e kadar çıktı; Horton-Tucker (19p/5r/4a, 25 PIR) ve Baldwin IV (13p/8a, %92.9 TS%, +25) hücumu yönetti.",
+      "turningPoint": "1. çeyrek 06:25 ile 00:35 arasındaki 23-8'lik seri (8-5'ten 31-13'e): Marcus Bingham 8 sayıyla pota altını açarken Horton-Tucker 3 sayı, 2 asistle tempoyu yükseltti.",
+      "tacticalFactors": [
+        "133.33 ORtg, %67.91 eFG% ve %50.0 3P% (15/30) ile elit şut verimliliği",
+        "25 asist (%65.8 asistli basket) karşılığında sadece 11 top kaybı (%14.7 TOV%)",
+        "Rakip top kayıplarından 23 sayı ve hızlı hücumdan 22 sayı ile geçiş dominasyonu",
+        "Mola dönüşlerinde 3 hücumda 5 sayı (1.67 PPP) ve %37.5 hücum ribaundu oranı"
+      ]
+    },
+    "29": {
+      "headline": "65.5 Tempolu Satrançta 7 Top Kaybı ve Marcus Bingham Resitali",
+      "howItHappened": "Dubai karşısında 0-6 geriye düşülmesine rağmen Fenerbahçe ilk çeyrekte 19-4'lük sert bir cevapla kontrolü aldı ve 2. çeyrek başında farkı 33-17 (+16) yaptı. Ancak 2. çeyrek sonu ve 3. çeyrek başında Dubai'nin 18-4'lük geri dönüşüyle skor 49-49'da dengelendi.\n\nMaçın kilidini düşük tempoda (65.5 Pace) sadece 7 top kaybı (%12.3 TOV%) yapmak ve %40.0 hücum ribaundu oranıyla 13 ikinci şans sayısı üretmek açtı. 4. çeyreği 21-15 kazanan Fenerbahçe, son 47 saniyelik clutch bölümünde sayı yemeyip (1-0) 76-66 galip geldi. Marcus Bingham 20 sayı, 8 ribaund ve %103.7 TS% (25 PIR) ile maçın yıldızı oldu.",
+      "turningPoint": "1. çeyrek 08:15'te 0-6 gerideyken başlayan 19-4'lük seri ve ardından 49-49 eşitlikten sonra 4. çeyrekte Dubai'yi %44.4 eFG% altında tutan savunma disiplini.",
+      "tacticalFactors": [
+        "Sadece 7 top kaybı (%12.31 TOV%) yapıp Dubai'nin 13 top kaybından 18 sayı çıkarma",
+        "%40.0 hücum ribaundu (ORB%) ile 13 ikinci şans sayısı ve 100.0 DRtg savunması",
+        "Marcus Bingham'ın %103.7 TS% ile 20 sayı, 8 ribaundluk kusursuz bitiriciliği",
+        "Wade Baldwin IV'ün 14 sayı, 5 asist ve +18 (+/-) ile yarı saha kontrolü"
+      ]
+    },
+    "36": {
+      "headline": "Atina'da 127.8 DRtg ve 16 Top Kaybı: Lessort Boyalı Alanı Yıktı",
+      "howItHappened": "Sezonun ilk mağlubiyeti Atina'da geldi ve maçın %84.0'ü geride geçildi. 1. çeyrekte 16-7'lik seriyle 16-11 öne geçilse de 1. çeyrek sonu ile 2. çeyrek 05:21 arasında Sylvain Francisco'nun (10 sayı) ateşlediği 16-7'lik Panathinaikos serisi üstünlüğü ev sahibine verdi.\n\nMaçın tamamen koptuğu bölüm 3. çeyrek 08:32 ile 02:43 arasındaki 18-6'lık Panathinaikos serisi (43-46'dan 49-64'e) oldu; bu sekansta Fenerbahçe 3 top kaybı ve 8 kaçan şutla kitlendi. Panathinaikos %62.5 2P%, %58.2 eFG% ve 21/32 serbest atışla 127.78 DRtg üretirken Mathias Lessort (19p/8r, 30 PIR) çember altında durdurulamadı. Fenerbahçe 16 top kaybı (%22.7 TOV%) yapıp mola dönüşlerinde sadece 0.50 PPP (2/4) üretebildi.",
+      "turningPoint": "3. çeyrek 08:32 ile 02:43 arasındaki 18-6'lık Panathinaikos serisi (43-46'dan 49-64'e): Shields-Forrest-Bingham-Tucker-Key beşlisi 3 top kaybı ve 8 isabetsiz şutla 5 dakika 49 saniye boyunca tıkanırken Rogkavopoulos 8 sayısıyla farkı 15'e çıkardı.",
+      "tacticalFactors": [
+        "127.78 DRtg savunma çöküşü: Panathinaikos %62.50 2P% ve %58.20 eFG% ile boyalı alanı domine etti",
+        "16 top kaybı (%22.67 TOV%) karşılığında Panathinaikos'a sadece 7 top kaybı yaptırabildi (POT 9 sayı)",
+        "Rakibe verilen %36.67 ORB% ve 32 serbest atış denemesi (21/32)",
+        "Mola dönüşlerinde (ATO) 4 hücumda sadece 2 sayı (0.50 PPP) ve 98.67 ORtg ile hücum tıkanıklığı"
+      ]
+    },
+    "46": {
+      "headline": "Zalgiris'in 25-8'lik Geri Dönüşüne 28-13'lük 3. Çeyrek Cevabı",
+      "howItHappened": "Atina mağlubiyetinin hemen ardından Ülker Arena'da Zalgiris'i ağırlayan Fenerbahçe, 1. çeyrekte 18-3'lük ve 2. çeyrek başında 15-2'lik serilerle skoru 42-20 (+22) yaptı. Ancak Carsen Edwards'ın (11 sayı) ateşlediği 25-8'lik Zalgiris serisiyle 3. çeyrek başında fark 50-45'e kadar eridi.\n\nBu tehlikeye Saras'ın takımı 3. çeyreği 28-13 domine ederek cevap verdi. Maç boyunca 133.78 ORtg, %67.97 eFG%, %68.6 2P% ve %44.8 3P% (13/29) ile inanılmaz verimli hücum eden Fenerbahçe, sadece 9 top kaybı (%12.2 TOV%) yaparak 99-80 kazandı. Shavon Shields 17 sayı (%82.4 TS%), Wade Baldwin IV ise 6 sayı, 7 asist, %100 TS% ve +19 ile oynadı.",
+      "turningPoint": "50-45'e inen farkın ardından gelen 28-13'lük 3. çeyrek patlaması: Melli-Shields-Baldwin-Forrest-Bingham beşlisi savunmayı kilitleyerek Zalgiris'in ivmesini tamamen kırdı.",
+      "tacticalFactors": [
+        "133.78 ORtg ve %67.97 eFG% (%68.6 2P%, %44.8 3P%) ile sezonun en yüksek verimliliklerinden biri",
+        "23 asiste karşılık sadece 9 top kaybı (%12.16 TOV%)",
+        "1. çeyrek (+13) ve 3. çeyrek (+15) toplam +28'lik periyot dominasyonu",
+        "Shavon Shields (17p, %82.4 TS%), Braxton Key (15p, %68.9 TS%) ve Baldwin IV (7a, +19) dengeli üretimi"
+      ]
+    },
+    "54": {
+      "headline": "-11'den Dönüş: 34-16'lık 3. Çeyrek Fırtınası ve 87.8 DRtg Kilidi",
+      "howItHappened": "Partizan maçta ilk çeyrekte 4 üçlükle 16-6'lık seri bulup farkı 7-18 (-11) yaptı. İlk yarıda dış şutta tıkanan Fenerbahçe (maçta 4/20, %20.0 3P%) ve 19 top kaybıyla zorlanmasına rağmen savunmada hiç düşmedi ve 2. çeyrekte Partizan'ı 9 sayıda tuttu.\n\nDevre sonu 01:43'te 21-28 gerideyken başlayan ve 3. çeyrek 06:17'ye kadar süren 22-5'lik seri (43-33) maçın tüm karakterini değiştirdi. 3. çeyreği 34-16 kazanan Fenerbahçe, Partizan'ı %39.4 eFG% ve %37.0 2P% seviyesinde boğarak 87.84 DRtg ile 74-65 kazandı. Shavon Shields 17 sayı, 8 ribaund (25 PIR) ile maçı sırtladı.",
+      "turningPoint": "2. çeyrek 01:43 ile 3. çeyrek 06:17 arasındaki 22-5'lik seri (21-28'den 43-33'e): Shields 7 sayı, Horton-Tucker 6 sayı ve 3 asistle Shields-Forrest-Bingham-Tucker-Key beşlisini uçurdu.",
+      "tacticalFactors": [
+        "Partizan'ı %39.39 eFG% ve %36.96 2P% ile 87.84 DRtg'de kilitleyen elit savunma",
+        "Üçlükler %20.0'de kalırken %61.1 2P% ve %35.3 ORB% ile pota altından skor üretimi",
+        "Mola dönüşlerinde 2/2 ile 4 sayı (2.00 PPP) ve top kaybı sonrası 18 sayı",
+        "Shavon Shields (17p/8r, 25 PIR), Horton-Tucker (14p/6r/5a) ve Bingham (9 ribaund) çok yönlü katkısı"
+      ]
+    },
+    "70": {
+      "headline": "Pire'de -16'dan Tarihi Geri Dönüş: Son 2 Dakikada 8-0 Savunma Duvarı",
+      "howItHappened": "Olympiacos deplasmanında 1. çeyrekte yenen 17-0'lık seriyle 5-18 geriye düşen ve 2. çeyrek 02:38'de 14-30 (-16) ile uçurumun kenarına gelen Fenerbahçe, maçın %90.3'ünü geride oynamasına rağmen inanılmaz bir karakter koydu. 2. çeyrek 02:18'den 3. çeyrek 06:49'a kadar Melli-Clyburn-Larkin-Shields-Baldwin beşlisiyle gelen 20-6'lık seri skoru 34-36'ya getirdi.\n\n4. çeyrek 05:08'de skor hala 51-59 (-8) iken Fenerbahçe maçı 13-2'lik bir savunma destanıyla bitirdi. Son 2 dakikalık clutch bölümünde Olympiacos'a tek bir sayı bile vermeyen (8-0) Sarı-Lacivertliler, sadece 7 top kaybı (%11.8 TOV%) ve 92.42 DRtg ile Pire'den 64-61 galip çıktı. Shields 17 sayı (%79.0 TS%, 25 PIR), Larkin 13 sayı, 5 asist (+13) ile parıldadı.",
+      "turningPoint": "4. çeyrek 05:08 ile 00:04 arasındaki 13-2'lik kapanış (51-59'dan 64-61'e) ve özellikle son 2:00 dakikalık clutch bölümünde Olympiacos'u 0 sayıda tutan 8-0'lık seri.",
+      "tacticalFactors": [
+        "Olympiacos'u %40.83 eFG% ve %40.0 2P% seviyesinde boğarak 92.42 DRtg üreten deplasman savunması",
+        "Tüm maçta sadece 7 top kaybı (%11.76 TOV%) yapıp rakip top kayıplarından 17 sayı çıkarma",
+        "Melli-Clyburn-Larkin-Shields-Baldwin beşlisinin 6.0 dakikada +8 (18-10) ile geri dönüşü başlatması",
+        "Shavon Shields (17p/7r, %79.0 TS%, 25 PIR) ve Shane Larkin (13p/5a, +13) soğukkanlı liderliği"
+      ]
+    },
+    "75": {
+      "headline": "Valencia'ya %47.7 Hücum Ribaundu Hediyesi: -16'dan Dönüş Son 2:26'da Eridi",
+      "howItHappened": "Valencia deplasmanında Fenerbahçe maçın %97.8'ini geride oynadı. İlk çeyrekte sadece 9 sayı atabilip 16-6'lık seriyle geri düşen takım, 2. çeyrekte de 14-5 yiyerek 3. çeyrek 00:58'de 44-60 (-16) geriye düştü. Bunun ana sebebi Valencia'nın inanılmaz %47.73 hücum ribaundu oranıydı (sadece Q1 ve Q2'deki iki seride 9 rakip hücum ribaundu).\n\nYine de Fenerbahçe 3. çeyrek sonundan itibaren 13-5 ve 19-8'lik iki dev seriyle (Shavon Shields 11 sayı) Q4 02:31'de 76-75 ile maçın tek üstünlüğünü yakaladı. Ancak hemen ardından son 2:26'da TJ Shorts (23p, 25 PIR) liderliğinde 11-2'lik seri yiyen Sarı-Lacivertliler 78-86 kaybetti; son 108 saniyelik clutch bölümü 2-7 ile gitti.",
+      "turningPoint": "Q4 02:31'de 76-75 öne geçildikten hemen sonra son 2:26'da yenen 11-2'lik Valencia kapanış serisi (76-75'ten 78-86'ya) ve tüm maç boyunca kontrol edilemeyen %47.7 rakip ORB%.",
+      "tacticalFactors": [
+        "Valencia'ya verilen %47.73 hücum ribaundu (ORB%): rakibin %46.7 eFG%'sine rağmen 122.86 DRtg yenmesinin temel sebebi",
+        "İlk çeyrekte 9 sayıda kalınması ve maçta 7/28 (%25.0) üçlük isabeti",
+        "Clutch bölümünde (son 1:48) 2-7 geride kalınması ve TJ Shorts'un (23p, 25 PIR) delici driveları",
+        "Sadece 9 top kaybı (%12.3 TOV%) yapılmasına ve Baldwin IV'ün 19p (%84.8 TS%) performansına rağmen savunma ribaundu iflası"
+      ]
+    },
+    "83": {
+      "headline": "Madrid'de 19-2 ve 19-6'lık İki Çöküş: %21.2 Üçlük, 18 Top Kaybı, %33.3 Asist",
+      "howItHappened": "Valencia'dan 48 saat sonra Real Madrid deplasmanına çıkan Fenerbahçe, 1. çeyrekte 11-4 öne geçse de 1. çeyrek sonu 00:05 ile 2. çeyrek 04:49 arasında Theo Maledon'un (11 sayı) sürüklediği 19-2'lik bir yıkımla 24-20'den 26-39 geriye düştü.\n\n3. çeyrek başında fark 44-47'ye inse de bu kez 06:38 ile 01:00 arasında 4 Real Madrid üçlüğü ve 9 kaçan Fenerbahçe şutuyla 19-6'lık ikinci bir çöküş yaşandı (50-68). Maçta %21.2 üçlük (7/33), 18 top kaybı (%24.4 TOV%) ve sadece %33.3 asistli basket oranıyla izolasyona saplanan Fenerbahçe, 125.0 DRtg verip 76-95 kaybetti. Clyburn-Larkin-Shields-Baldwin-Key beşlisi 5.2 dakikada -11 (8-19) oldu.",
+      "turningPoint": "1. çeyrek 00:05 ile 2. çeyrek 04:49 arasındaki 19-2'lik Real Madrid serisi (24-20'den 26-39'a, 4 FB top kaybı, 7 kaçan şut, 8 Real serbest atışı) ve 3. çeyrekteki 19-6'lık ikinci darbe.",
+      "tacticalFactors": [
+        "18 top kaybı (%24.36 TOV%) ve sadece %33.33 asistli basket oranıyla top dolaşımının durması",
+        "7/33 (%21.21) üçlük ve %43.57 eFG% ile 97.44 ORtg'ye düşen hücum verimi",
+        "Real Madrid'e verilen %55.30 eFG%, %40.0 ORB% ve 22/23 (%95.7) serbest atış (125.0 DRtg)",
+        "Theo Maledon (26p/7r, 35 PIR) ve Facundo Campazzo (10p/10a, 25 PIR) kısa ikilisini durduramama"
+      ]
+    },
+    "92": {
+      "headline": "Baskonia'ya İlk Çeyrekte 23-4 Şok ve 83.33 DRtg Savunma Resitali",
+      "howItHappened": "Valencia ve Real Madrid mağlubiyetlerinin ardından Ülker Arena'ya dönen Fenerbahçe, Baskonia karşısında sezonun en sert savunma performansını ortaya koydu (83.33 DRtg). 1. çeyrekte 10-14 gerideyken 05:16'dan periyot sonuna kadar gelen 23-4'lük seri (33-18) maçın tonunu belirledi.\n\n2. çeyrekte 15-5'lik bir seriyle farkı açan Sarı-Lacivertliler, 4. çeyrekte 79-49 (+30) üstünlüğe ulaştı. Baskonia'yı %39.39 eFG% ve sadece 4/25 (%16.0) üçlükte tutan Fenerbahçe, 18 ikinci şans sayısıyla 84-65 kazandı. Horton-Tucker 19 sayı, 5 ribaund, 4 asist (22 PIR), Braxton Key ise 13 sayı (%73.2 TS%) ve +17 ile öne çıktı.",
+      "turningPoint": "1. çeyrek 05:16 ile 00:03 arasındaki 23-4'lük Fenerbahçe serisi (10-14'ten 33-18'e): Will Clyburn 8 sayısıyla fitili ateşledi, Melli-Clyburn-Baldwin-Tucker-Key beşlisi Baskonia'yı kilitledi.",
+      "tacticalFactors": [
+        "83.33 DRtg ile sezonun en iyi savunma verimliliği: Baskonia %39.4 eFG% ve %16.0 3P% (4/25)",
+        "18 ikinci şans sayısı ve 19 asist (%57.6 asistli basket) karşılığında sadece 11 top kaybı",
+        "Larkin-Shields-Forrest-Bingham-Key beşlisinin 9.2 dakikada +7 (20-13) kontrolü",
+        "Horton-Tucker (19p/5r/4a, 22 PIR) ve Braxton Key (13p, +17) skor ve enerji liderliği"
+      ]
+    },
+    "101": {
+      "headline": "Paris'te 122.5 ORtg Yetmedi: 20 Top Kaybı ve 14 Rakip Üçlüğüyle Uzatma Yenilgisi",
+      "howItHappened": "Sezonun en yüksek tempolu (78.67 Pace) maçında Fenerbahçe hücumda 122.47 ORtg, %63.19 eFG%, %69.6 2P% ve %47.2 ORB% ile harika üretmesine rağmen 109-111 kaybetti. İlk yarıda Paris'in 19-6 ve 18-8'lik hızlı serileriyle 35-50 (-15) geriye düşen takım, 3. çeyrekte Baldwin IV (12p) ve Horton-Tucker'ın (10p) 24-10'luk patlamasıyla 72-70 öne geçti.\n\nUzatmada 02:17 kala 102-97 (+5) üstünlüğü yakalayan Fenerbahçe, son 2 dakikada savunma duruşu bulamadı ve 14-7 geride kalarak 109-111 yenildi. Horton-Tucker (32p/10r, 33 PIR) ve Baldwin IV'ün (22p) dev oyununa ve 2.00 ATO PPP'ye rağmen 20 top kaybı (%22.5 TOV%), 126.14 DRtg ve Paris'in 14/37 (%37.8) üçlüğü mağlubiyeti getirdi.",
+      "turningPoint": "Uzatmada 02:17 kala 102-97 (+5) öndeyken son bölümde savunma kilidi vurulamaması ve tüm maç boyunca Paris'in geçiş oyununu besleyen 20 Fenerbahçe top kaybı.",
+      "tacticalFactors": [
+        "122.47 ORtg ve %63.19 eFG%'ye rağmen 126.14 DRtg ve Paris'in 14 üçlüğüyle (14/37) savunmada teslimiyet",
+        "20 top kaybı (%22.47 TOV%), Paris'in yüksek tempolu (78.7 Pace) koşusunu sürekli besledi",
+        "Rakibe verilen %57.50 eFG% ve %36.59 ORB% (Bingham 14p atmasına rağmen -12 ile sahada kaldı)",
+        "Horton-Tucker (32p/10r, 33 PIR) ve mola dönüşlerindeki 2.00 PPP (10p/5pos) savunma açığını kapatamadı"
+      ]
+    },
+    "117": {
+      "headline": "22 Üçlükle Tarihi Resital: 147.4 ORtg ve 115-81'lik ASVEL Yıkımı",
+      "howItHappened": "Paris uzatma mağlubiyetinin hemen ardından ASVEL'i ağırlayan Fenerbahçe, EuroLeague tarihine geçecek bir hücum gösterisi sundu: 147.44 ORtg, %77.42 eFG%, 22/36 (%61.1) üçlük ve 31 asist (%70.3 asistli basket). İlk çeyrekte 19-4'lük seriyle 32-12 öne fırlayan takım, maçın %98.2'sini önde geçirdi.\n\n3. çeyrek 09:38 ile 04:08 arasında Shane Larkin'in tek başına 20 sayı attığı 27-8'lik seriyle skor 81-47'ye geldi ve fark 4. çeyrekte +40'a (113-73) ulaştı. Larkin 25 sayı (%122.6 TS%, +26), Johnny Juzang 15 sayı, 11 ribaund, 5 asist (25 PIR) ve Dwight Powell +30 (+/-) ile geceye damga vurdu.",
+      "turningPoint": "3. çeyrek 09:38 ile 04:08 arasındaki 27-8'lik kasırga (54-39'dan 81-47'ye): Larkin-Shields-Forrest-Juzang-Powell beşlisi sahadayken Larkin tek başına 20 sayı attı.",
+      "tacticalFactors": [
+        "22/36 (%61.11) üçlük, %77.42 eFG% ve 147.44 ORtg ile olağanüstü hücum zirvesi",
+        "31 asist (%70.27 asistli basket), 27 top kaybı sonrası sayı ve 23 hızlı hücum sayısı",
+        "Larkin-Shields-Forrest-Juzang-Powell beşlisinin 9.1 dakikada +25 (37-12, 205.6 ORtg) üretimi",
+        "Serbest atış çizgisinde 19/20 (%95.0) ve 102.53 DRtg ile iki yönlü dominasyon"
+      ]
+    },
+    "123": {
+      "headline": "Milano'da +11'den Son Çeyrekte 23-4'lük Kabus: %25.8 Üçlük ve 9 Sayılık Q4",
+      "howItHappened": "Kaybedilen 5 maç içinde Fenerbahçe'nin kontrolü en çok elinde tuttuğu (%65.2 önde) maç Milano deplasmanıydı. 2. çeyrek sonu ve 3. çeyrek başındaki 16-5'lik seri, ardından 3. çeyrek sonu ile 4. çeyrek 09:14 arasındaki 15-5'lik seriyle skor 66-55 (+11) oldu.\n\nAncak 4. çeyrek 09:14'ten maç sonuna kadar Fenerbahçe tamamen dondu ve son 9 dakikayı 4-23 kaybetti (Q4 skoru 9-23). Q4 08:07 ile 02:52 arasındaki 16-2'lik Milano serisinde hücum %34.6 asistli basket oranıyla tamamen durdu; maçta 8/31 (%25.8) üçlük atıldı, mola dönüşlerinde 0.50 PPP (2p/4pos) çıktı ve Clyburn-Larkin-Baldwin-Bingham-Tucker beşlisi 2.9 dakikada 0-8 (-8) yedi. Milano çizgiden 20/23 (%87.0) ile maçı bitirdi.",
+      "turningPoint": "4. çeyrek 09:14'te 66-55 (+11) öndeyken başlayan ve 08:07-02:52 arasında 16-2'lik darbeyle (68-71) zirve yapan toplam 23-4'lük Milano kapanış serisi.",
+      "tacticalFactors": [
+        "4. çeyrekte sadece 9 sayı atılabilmesi (9-23): sezonun tek 8+ sayı öndeyken kaybedilen (blown lead) maçı",
+        "8/31 (%25.81) üçlük, %34.62 asistli basket oranı (sadece 10 asist) ve 98.59 ORtg ile hücum kitlenmesi",
+        "Milano'nun 20/23 (%87.0) serbest atış isabeti karşısında Fenerbahçe'nin sadece 10/11 çizgiye gidebilmesi",
+        "Shields-Baldwin-Tucker-Juzang-Powell beşlisi +8 (16-8) üretirken Clyburn-Larkin-Baldwin-Bingham-Tucker beşlisinin 0-8 (-8) çöküşü"
+      ]
+    },
+    "133": {
+      "headline": "Palau Blaugrana'da -12'den 19-1'lik Çığ ve 30-16'lık Son Çeyrek Zaferi",
+      "howItHappened": "Barcelona deplasmanında 1. çeyrek sonu yenen 20-7'lik seri ve 3. çeyrek 02:52'de 47-59 (-12) geriye düşülmesiyle zor duruma düşen Fenerbahçe, 3. çeyrek 01:21'den itibaren tarihi bir geri dönüşe imza attı. 3. çeyrek sonu ve 4. çeyrek başını kapsayan 19-1'lik seri (50-61'den 69-62'ye) Palau Blaugrana'yı sessizliğe boğdu.\n\nBarcelona 02:47 kala 71-71'de eşitliği yakalasa da son 1:49'luk clutch bölümünü 9-3 domine eden Fenerbahçe, 4. çeyreği 30-16 alıp 83-77 kazandı. Shavon Shields 26 sayı (%79.1 TS%, 28 PIR) ve Shane Larkin 19 sayı (%96.2 TS%, +20) ile geceyi çözdü; Larkin-Shields-Baldwin-Juzang-Powell beşlisi 8.6 dakikada +18 (24-6) üretti.",
+      "turningPoint": "3. çeyrek 01:21 ile 4. çeyrek 05:44 arasındaki 19-1'lik Fenerbahçe serisi (50-61'den 69-62'ye) ve ardından son 1:49'daki 9-3'lük clutch kapanışı.",
+      "tacticalFactors": [
+        "14/35 (%40.0) üçlük ve 17/19 (%89.5) serbest atışla deplasmanda yüksek verimli bitiriş",
+        "Barcelona'ya 17 top kaybı yaptırıp 22 top kaybı sonrası sayı üretme",
+        "Larkin-Shields-Baldwin-Juzang-Powell kapanış beşlisinin 8.6 dakikada +18 (24-6) üstünlüğü",
+        "Shavon Shields (26p, %79.1 TS%) ve Shane Larkin (19p/4a, %96.2 TS%, +20) ikilisinin 45 sayılık performansı"
+      ]
+    },
+    "144": {
+      "headline": "37 Serbest Atış, %42.3 Hücum Ribaundu ve Will Clyburn'ün 31 PIR Gecesi",
+      "howItHappened": "Crvena Zvezda karşısında maçın %92.9'unu önde geçiren Fenerbahçe, hücumda boyalı alanı ve serbest atış çizgisini domine etti. 2. çeyrek sonunda Zvezda'nın 11-1'lik serisiyle 41-42 geriye düşülse de, 3. çeyrek 08:11 ile 02:32 arasında Clyburn-Larkin-Shields-Tucker-Powell beşlisinin ürettiği 19-7'lik seri skoru 67-53 (+14) yaptı.\n\n121.79 ORtg, %64.5 2P%, 31/37 serbest atış (%83.8) ve %42.3 ORB% (14 ikinci şans sayısı) ile Zvezda'nın 11 üçlüğüne karşılık veren Fenerbahçe, 95-85 kazandı. Will Clyburn 24 sayı, 5 ribaund, 3 asist (%82.6 TS%, 31 PIR, +14) ile sahanın lideriydi.",
+      "turningPoint": "3. çeyrek 08:11 ile 02:32 arasındaki 19-7'lik seri (48-46'dan 67-53'e): Horton-Tucker 6 sayı/2 asist, Clyburn 6 sayı/1 asist, Shields 4 sayısıyla maçı kırdı.",
+      "tacticalFactors": [
+        "31/37 serbest atış (%83.8) ve %64.52 2P% ile boyalı alan ve temas üstünlüğü",
+        "%42.31 hücum ribaundu (ORB%) ile 14 ikinci şans sayısı ve 121.79 ORtg",
+        "Clyburn-Larkin-Shields-Tucker-Powell çekirdek beşlisinin 14.6 dakikada +12 (42-30) dominasyonu",
+        "Will Clyburn'ün 24 sayı, %82.6 TS% ve 31 PIR ile iki yönlü liderliği"
+      ]
+    },
+    "155": {
+      "headline": "Derbide Hiç Geride Kalmadan Kontrol: 8 Top Kaybı ve 2.33 ATO PPP",
+      "howItHappened": "Anadolu Efes derbisinde tek bir saniye bile geriye düşmeyen (%93.2 önde, %0.0 geride) Fenerbahçe, maçı baştan sona kontrol etti. 3. çeyrek ortasında Efes 47-45'e kadar yaklaşsa da 05:18 ile 00:25 arasında Şanlı-Shields-Baldwin-Tucker-Juzang beşlisinin 19-7'lik serisi farkı 66-52 (+14) yaptı.\n\nSon 1:27'de Efes 3 üçlükle 11-4 yakalayıp 84-79'a gelse de son 14 saniyede Fenerbahçe 2-0 ile kapıyı kapattı. Tüm maçta sadece 8 top kaybı (%11.7 TOV%) yapan, Efes'e 17 top kaybı yaptıran ve 22 hızlı hücum sayısı üreten Fenerbahçe 86-79 kazandı.",
+      "turningPoint": "3. çeyrek 05:18 ile 00:25 arasındaki 19-7'lik seri (47-45'ten 66-52'ye): Wade Baldwin IV 7 sayı, 2 asistle tempoyu kontrol ederken Horton-Tucker 4, Sertaç Şanlı 3 sayı ekledi.",
+      "tacticalFactors": [
+        "Sadece 8 top kaybı (%11.69 TOV%) karşılığında Efes'e 17 top kaybı yaptırma ve 22 hızlı hücum sayısı",
+        "Mola dönüşlerinde (ATO) 3 hücumda 7 sayı (2.33 PPP) ile Saras'ın kusursuz set verimi",
+        "Şanlı-Clyburn-Shields-Baldwin-Tucker beşlisinin 7.5 dakikada +11 (22-11) üstünlüğü",
+        "Will Clyburn (14p/7r, %75.1 TS%), Shavon Shields (14p, +14) ve Horton-Tucker (11p/7r/5a) dengeli katkısı"
+      ]
+    },
+    "164": {
+      "headline": "Hapoel'i 90.28 DRtg ve %22.9 Rakip ORB% ile Boğan Savunma Galibiyeti",
+      "howItHappened": "Hapoel Tel Aviv karşısında hücumda %44.3 eFG% ve %28.6 3P% ile zorlanan Fenerbahçe, maçı tamamen savunma disiplini ve ribaund kontrolüyle kazandı (90.28 DRtg). 2. çeyrek 03:53'ten devre sonuna kadar gelen 10-0'lık seri (28-24'ten 38-24'e) takıma güvenli bir yastık verdi.\n\n3. çeyrekte Hapoel 17-7'lik seriyle 51-48'e yaklaşsa da Fenerbahçe savunmada geri adım atmadı, 4. çeyrekte rakibi 13 sayıda tutarak 75-65 kazandı. Rakibin 14 top kaybından 21 sayı çıkaran Sarı-Lacivertliler, Hapoel'i sadece %22.9 ORB% ve %44.0 eFG% seviyesinde bıraktı.",
+      "turningPoint": "2. çeyrek 03:53 ile 00:17 arasındaki 10-0'lık seri (28-24'ten 38-24'e): Clyburn 5, Shields 3, Horton-Tucker 2 sayı üretirken Hapoel son 4 dakikada sayı atamadı.",
+      "tacticalFactors": [
+        "90.28 DRtg, %43.97 rakip eFG% ve sadece %22.86 rakip ORB% ile tam savunma kilidi",
+        "Kendi %40.91 hücum ribaundu oranı ve rakip top kayıplarından 21 sayı üretimi",
+        "Will Clyburn'ün 12 ribaundla pota altını temizlemesi (12p/12r) ve Shields (14p, %70 TS%) verimliliği",
+        "Şanlı-Baldwin-Bingham-Tucker-Juzang beşlisinin 2.1 dakikada 7-0 (+7) ile 3. çeyrek ivmesini kesmesi"
+      ]
+    },
+    "173": {
+      "headline": "Horton-Tucker (28p) ve Shields (22p) Şov: 4. Çeyrekte 31-20 ile Maccabi Nakavt",
+      "howItHappened": "Maccabi Tel Aviv karşısında maçın %96.0'ını önde götüren Fenerbahçe, 128.95 ORtg ve 15/35 (%42.9) üçlük isabetiyle hücumda rakibini ezdi. Maccabi 2. çeyrekte 25/28 serbest atış avantajı ve dış şutlarla farkı eritip 4. çeyrek başında 70-68'e kadar yaklaşsa da, 08:53 ile 05:31 arasındaki 14-5'lik seri (84-73) maçı kırdı.\n\nSon çeyreği 31-20 domine eden Sarı-Lacivertliler, Maccabi'yi 2 sayılık atışlarda %35.7'de tuttu ve 16 ikinci şans sayısı üretti. Talen Horton-Tucker 28 sayı, 5 ribaund, 5 asist (%71.3 TS%, 27 PIR, +16) ve Shavon Shields 22 sayı (%79.9 TS%, 25 PIR, +15) ile 50 sayılık dev bir ikili performans verdi; Dwight Powell 10 ribaund (+13) ile çemberi korudu.",
+      "turningPoint": "4. çeyrek 08:53 ile 05:31 arasındaki 14-5'lik seri (70-68'den 84-73'e): Sargiunas 5, Horton-Tucker 3, Larkin 2 sayı ve 1 asistle Clyburn-Sargiunas-Larkin-Shields-Powell beşlisini uçurdu.",
+      "tacticalFactors": [
+        "128.95 ORtg, %63.11 eFG% ve 15/35 (%42.86) üçlük isabeti + 21/25 serbest atış",
+        "Maccabi'yi iki sayılık atışlarda %35.71'de (15/42) kilitleyen çember koruması (Powell 10 ribaund)",
+        "Mola dönüşlerinde 3 hücumda 6 sayı (2.00 PPP) ve 16 ikinci şans sayısı",
+        "Clyburn-Sargiunas-Shields-Tucker-Powell beşlisinin 8.3 dakikada +12 (25-13) dominasyonu"
+      ]
+    },
+    "181": {
+      "headline": "Beşiktaş Deplasmanında Baştan Sona Ders: 27 Asist, 91.0 DRtg ve +26 Fark",
+      "howItHappened": "Beşiktaş derbisinde deplasmanda tek bir saniye bile geriye düşmeden (%96.1 önde, %0.0 geride) sahayı domine eden Fenerbahçe, 1. çeyreği 31-20 ve ilk yarıyı 52-37 önde tamamladı. 2. çeyrek 05:45 ile 00:10 arasındaki 19-7'lik seri (33-30'dan 52-37'ye) ve 22-12'lik 3. çeyrek üstünlüğü ile fark 4. çeyrek başında 77-51 (+26) oldu.\n\n27 asist (%75.9 asistli basket), 12/31 (%38.7) üçlük, 20/21 (%95.2) serbest atış ve 22 hızlı hücum sayısıyla derbiyi 90-71 kazanan Fenerbahçe, Beşiktaş'ı %22.2 üçlükte (6/27) ve 91.03 DRtg'de boğdu. Johnny Juzang 16 sayı, 8 ribaund (%88.9 TS%, 21 PIR) ve Dwight Powell 6 sayı, 7 ribaund, 2 asist (18 PIR, +10) ile öne çıktı.",
+      "turningPoint": "2. çeyrek 05:45 ile 00:10 arasındaki 19-7'lik seri (33-30'dan 52-37'ye): Baldwin IV 3 asist ve 3 sayısıyla hücumu orkestra gibi yönetti, devreye 15 sayı farkla girildi.",
+      "tacticalFactors": [
+        "27 asist (%75.86 asistli basket, sezonun en yüksek paylaşım oranı) ve 20/21 (%95.2) serbest atış",
+        "91.03 DRtg ile deplasman savunma kilidi: Beşiktaş %44.29 eFG% ve %22.22 3P% (6/27)",
+        "22 hızlı hücum sayısı, 16 top kaybı sonrası sayı ve 13 ikinci şans sayısı",
+        "Clyburn-Sargiunas-Shields-Baldwin-Powell beşlisinin 8.3 dakikada +9 (22-13) kontrolü"
+      ]
+    }
+  }
+}

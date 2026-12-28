@@ -121,7 +121,12 @@
   function th(table, key, label, left) {
     var spec = sortState(table, key);
     var sorted = spec.key === key ? " sorted" : "";
-    return '<th class="' + (left ? "left " : "") + sorted + '" data-table="' + table + '" data-key="' + key + '">' + label + "</th>";
+    var content = window.BB ? BB.head(label) : label;
+    return '<th class="' + (left ? "left " : "") + sorted + '" data-table="' + table + '" data-key="' + key + '">' + content + "</th>";
+  }
+
+  function metric(text, key) {
+    return window.BB ? BB.label(text, key) : text;
   }
 
   function playerBtn(player) {
@@ -133,7 +138,7 @@
   }
 
   function kpi(label, value) {
-    return '<div class="kpi"><b>' + value + "</b><span>" + label + "</span></div>";
+    return '<div class="kpi"><b>' + value + "</b><span>" + metric(label) + "</span></div>";
   }
 
   function renderHero() {
@@ -198,18 +203,18 @@
       "<h2>Takım Özeti ve 19 Maçlık Sezon</h2>" +
       '<p class="hint">Hücum ve savunma reytingleri 100 pozisyon başınadır. Clutch tanımı: 4. çeyreğin son 2 dakikası ve tüm uzatmalar, skor farkı 5 sayı veya daha az.</p>' +
       '<div class="grid-3">' +
-      kpiCard("Maç başı sayı", n(d.team.ppg, 1), "Rakip " + n(d.team.oppPpg, 1)) +
-      kpiCard("Maç başı fark", signed(d.team.marginPg, 1), "Toplam +/- " + signed(s.plusMinus, 0)) +
-      kpiCard("Pozisyon", ni(s.possOff) + " / " + ni(s.possDef), "Hücum / savunma") +
+      kpiCard(metric("Maç başı sayı"), n(d.team.ppg, 1), "Rakip " + n(d.team.oppPpg, 1)) +
+      kpiCard(metric("Maç başı fark"), signed(d.team.marginPg, 1), "Toplam +/- " + signed(s.plusMinus, 0)) +
+      kpiCard(metric("Pozisyon"), ni(s.possOff) + " / " + ni(s.possDef), "Hücum / savunma") +
       "</div>" +
       '<div class="grid-2" style="margin-top:1rem">' +
-      '<div class="card"><h3>Çeyrek +/- dağılımı</h3>' + quarterBars(d.team.quarters) +
+      '<div class="card"><h3>Çeyrek ' + metric("+/-") + " dağılımı</h3>" + quarterBars(d.team.quarters) +
       '<p class="note">Q1 ' + signed(d.team.quarters.Q1.plusMinus, 0) +
       ", Q2 " + signed(d.team.quarters.Q2.plusMinus, 0) +
       ", Q3 " + signed(d.team.quarters.Q3.plusMinus, 0) +
       ", Q4 " + signed(d.team.quarters.Q4.plusMinus, 0) +
       ", OT " + signed(d.team.quarters.OT.plusMinus, 0) + ".</p></div>" +
-      '<div class="card"><h3>Clutch özeti</h3>' +
+      '<div class="card"><h3>' + metric("Clutch") + " özeti</h3>" +
       "<p>" + c.games + " maçta clutch süresi oluştu. " + n(c.min, 1) + " dakikada " + ni(c.pts) +
       " sayı, TS% " + pct(c.tsPct) + ", +/- " + signed(c.plusMinus, 0) + ".</p>" +
       "<p>FG " + ni(c.fgm) + "/" + ni(c.fga) + " (" + pct(c.fgPct) + "), 3P " + ni(c.fg3m) + "/" + ni(c.fg3a) +
@@ -358,8 +363,8 @@
 
     var tf = state.data.team.summary.teamFourFactors;
     var of = state.data.team.summary.oppFourFactors;
-    function ffRow(label, a, b) {
-      return "<tr><td class=\"left\">" + label + "</td><td>" + pct(a) + "</td><td>" + pct(b) + "</td></tr>";
+    function ffRow(label, a, b, oppKey) {
+      return "<tr><td class=\"left\">" + metric(label) + "</td><td>" + pct(a) + "</td><td>" + pct(b) + "</td></tr>";
     }
 
     return (
@@ -370,8 +375,8 @@
       th("onoff", "onOrtg", "On ORtg") + th("onoff", "offOrtg", "Off ORtg") + th("onoff", "onDrtg", "On DRtg") +
       th("onoff", "offDrtg", "Off DRtg") + th("onoff", "netDiff", "Net fark") + th("onoff", "paceOn", "On Pace") +
       th("onoff", "paceOff", "Off Pace") + "</tr></thead><tbody>" + rows + "</tbody></table></div>" +
-      '<div class="card" style="margin-top:1rem"><h3>Takım ve rakip dört faktör</h3>' +
-      '<div class="table-wrap"><table><thead><tr><th class="left">Faktör</th><th>Fenerbahçe</th><th>Rakip</th></tr></thead><tbody>' +
+      '<div class="card" style="margin-top:1rem"><h3>Takım ve rakip ' + metric("Four Factors") + "</h3>" +
+      '<div class="table-wrap"><table><thead><tr><th class="left">' + metric("Faktör") + "</th><th>Fenerbahçe</th><th>Rakip</th></tr></thead><tbody>" +
       ffRow("eFG%", tf.efgPct, of.efgPct) + ffRow("TOV%", tf.tovPct, of.tovPct) +
       ffRow("ORB%", tf.orbPct, of.orbPct) + ffRow("FTr", tf.ftr, of.ftr) +
       "</tbody></table></div></div></section>"
@@ -521,7 +526,7 @@
   function courtSvg(shots, svgId) {
     var marks = shots.map(function (item) {
       var s = item.shot;
-      var color = s.made ? "#3dd68c" : "#ff8a4c";
+      var color = s.made ? "#10B981" : "#F43F5E";
       var r = s.made ? 7 : 6;
       return '<circle cx="' + s.x + '" cy="' + (-s.y) + '" r="' + r + '" fill="' + color +
         '" fill-opacity="0.82" data-made="' + s.made + '"><title>' + escapeHtml(item.player.name) + " · " +
@@ -530,14 +535,14 @@
 
     return (
       '<svg id="' + svgId + '" viewBox="-780 -1280 1560 1480" role="img" aria-label="FIBA yarı saha şut haritası">' +
-      '<rect x="-750" y="-1242.5" width="1500" height="1400" fill="#0d2244" stroke="#d7c56a" stroke-width="4"/>' +
-      '<path d="M -660 157.5 L -660 -141.5 A 675 675 0 0 1 660 -141.5 L 660 157.5" fill="none" stroke="#d7c56a" stroke-width="4"/>' +
-      '<rect x="-245" y="-422.5" width="490" height="580" fill="none" stroke="#d7c56a" stroke-width="4"/>' +
-      '<circle cx="0" cy="-422.5" r="180" fill="none" stroke="#d7c56a" stroke-width="4"/>' +
-      '<path d="M -125 0 A 125 125 0 0 0 125 0" fill="none" stroke="#d7c56a" stroke-width="4"/>' +
-      '<line x1="-90" y1="37.5" x2="90" y2="37.5" stroke="#f4f7fb" stroke-width="5"/>' +
-      '<circle cx="0" cy="0" r="22.5" fill="none" stroke="#FFED00" stroke-width="4"/>' +
-      '<path d="M -180 -1242.5 A 180 180 0 0 0 180 -1242.5" fill="none" stroke="#d7c56a" stroke-width="4"/>' +
+      '<rect x="-750" y="-1242.5" width="1500" height="1400" fill="#111114" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>' +
+      '<path d="M -660 157.5 L -660 -141.5 A 675 675 0 0 1 660 -141.5 L 660 157.5" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>' +
+      '<rect x="-245" y="-422.5" width="490" height="580" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>' +
+      '<circle cx="0" cy="-422.5" r="180" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>' +
+      '<path d="M -125 0 A 125 125 0 0 0 125 0" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>' +
+      '<line x1="-90" y1="37.5" x2="90" y2="37.5" stroke="#FAFAFA" stroke-width="5"/>' +
+      '<circle cx="0" cy="0" r="22.5" fill="none" stroke="#6366F1" stroke-width="4"/>' +
+      '<path d="M -180 -1242.5 A 180 180 0 0 0 180 -1242.5" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4"/>' +
       marks +
       "</svg>"
     );
@@ -554,7 +559,7 @@
     return Object.keys(zones).map(function (k) {
       var z = zones[k];
       var p = z.a ? (z.m / z.a) * 100 : 0;
-      return '<div class="zone-row"><span>' + labels[k] + '</span><div class="bar"><i style="width:' + p +
+      return '<div class="zone-row"><span>' + metric(labels[k]) + '</span><div class="bar"><i style="width:' + p +
         '%"></i></div><span>' + ni(z.m) + "/" + ni(z.a) + " · " + pct(p) + "</span></div>";
     }).join("");
   }
@@ -595,12 +600,13 @@
       '<label>Bölge <select id="shot-zone"><option value="all">Tümü</option><option value="rim">Rim</option><option value="paint">Paint</option><option value="midRange">Mid-Range</option><option value="three">3P</option></select></label>' +
       "</div>" +
       '<div class="court-layout"><div class="court-box">' + courtSvg(shots, "team-court") +
-      '<div class="legend"><span><i class="dot" style="background:#3dd68c"></i>İsabet</span><span><i class="dot" style="background:#ff8a4c"></i>Kaçan</span></div></div>' +
+      '<div class="legend"><span><i class="dot" style="background:#10B981"></i>İsabet</span><span><i class="dot" style="background:#F43F5E"></i>Kaçan</span></div></div>' +
       '<div class="zone-list">' + zoneSummary(shots) + "</div></div></div></section>"
     );
   }
 
   function renderPanels() {
+    if (window.BB) BB.hide();
     els.panels.innerHTML =
       renderOverview() + renderEfficiency() + renderPlaymaking() + renderOnOff() +
       renderLineups() + renderClutch() + renderDefense() + renderImpact();
@@ -653,18 +659,18 @@
       " · " + escapeHtml(positionTr(p.position)) + " · " + ni(p.heightCm) + " cm · " + escapeHtml(p.country) + "</p></div>" +
       '<button type="button" class="close" id="drawer-close">Kapat</button></div>' +
       '<div class="stat-pills">' +
-      "<div><b>" + n(p.traditional.ppg, 1) + "</b><span>PPG</span></div>" +
-      "<div><b>" + n(p.traditional.mpg, 1) + "</b><span>MPG</span></div>" +
-      "<div><b>" + pct(p.efficiency.tsPct) + "</b><span>TS%</span></div>" +
-      "<div><b>" + pct(p.efficiency.usgPct) + "</b><span>USG%</span></div>" +
-      "<div><b>" + n(p.composite.pie, 2) + "</b><span>PIE</span></div>" +
-      "<div><b>" + signed(p.composite.totalRapm, 2) + "</b><span>RAPM</span></div></div>" +
-      "<h3>On/Off</h3><p>On ORtg " + n(p.onOff.on.ortg, 2) + ", Off ORtg " + n(p.onOff.off.ortg, 2) +
-      ", On DRtg " + n(p.onOff.on.drtg, 2) + ", Off DRtg " + n(p.onOff.off.drtg, 2) +
-      ", Net fark " + signed(p.onOff.diff.netRtg, 2) + ".</p>" +
-      "<h3>Clutch</h3><p>" + ni(p.clutch.games) + " maç, " + n(p.clutch.min, 1) + " dk, " + ni(p.clutch.pts) +
-      " sayı, TS% " + pct(p.clutch.tsPct) + ", +/- " + signed(p.clutch.plusMinus, 0) + ".</p>" +
-      "<h3>Çeyrek +/-</h3>" + quarterBars(p.quarters) +
+      "<div><b>" + n(p.traditional.ppg, 1) + "</b><span>" + metric("PPG") + "</span></div>" +
+      "<div><b>" + n(p.traditional.mpg, 1) + "</b><span>" + metric("MPG") + "</span></div>" +
+      "<div><b>" + pct(p.efficiency.tsPct) + "</b><span>" + metric("TS%") + "</span></div>" +
+      "<div><b>" + pct(p.efficiency.usgPct) + "</b><span>" + metric("USG%") + "</span></div>" +
+      "<div><b>" + n(p.composite.pie, 2) + "</b><span>" + metric("PIE") + "</span></div>" +
+      "<div><b>" + signed(p.composite.totalRapm, 2) + "</b><span>" + metric("RAPM") + "</span></div></div>" +
+      "<h3>" + metric("On/Off") + "</h3><p>" + metric("On ORtg") + " " + n(p.onOff.on.ortg, 2) + ", " + metric("Off ORtg") + " " + n(p.onOff.off.ortg, 2) +
+      ", " + metric("On DRtg") + " " + n(p.onOff.on.drtg, 2) + ", " + metric("Off DRtg") + " " + n(p.onOff.off.drtg, 2) +
+      ", " + metric("Net fark") + " " + signed(p.onOff.diff.netRtg, 2) + ".</p>" +
+      "<h3>" + metric("Clutch") + "</h3><p>" + ni(p.clutch.games) + " maç, " + n(p.clutch.min, 1) + " dk, " + ni(p.clutch.pts) +
+      " sayı, " + metric("TS%") + " " + pct(p.clutch.tsPct) + ", " + metric("+/-") + " " + signed(p.clutch.plusMinus, 0) + ".</p>" +
+      "<h3>Çeyrek " + metric("+/-") + "</h3>" + quarterBars(p.quarters) +
       "<h3>Asist ortakları</h3><ul>" + partnerHtml + "</ul>" +
       "<h3>Kişisel şut haritası</h3><div class=\"court-box\">" + courtSvg(shots, "player-court") + "</div>" +
       '<div class="zone-list" style="margin-top:0.7rem">' + zoneSummary(shots) + "</div>";
@@ -690,6 +696,7 @@
       setTab(tab.getAttribute("data-tab"));
       return;
     }
+    if (ev.target.closest(".metric-info")) return;
     var sortTh = ev.target.closest("th[data-table]");
     if (sortTh) {
       var table = sortTh.getAttribute("data-table");
