@@ -52,8 +52,14 @@
       .replace(/\u2014/g, ", ")
       .replace(/\u2013/g, "-");
   }
+  function metric(text, key) {
+    return window.BB ? BB.label(text, key) : text;
+  }
+  function metricHead(text, key) {
+    return window.BB ? BB.head(text, key) : text;
+  }
   function kpi(label, value) {
-    return '<div class="kpi"><b>' + value + "</b><span>" + label + "</span></div>";
+    return '<div class="kpi"><b>' + value + "</b><span>" + metric(label) + "</span></div>";
   }
   function faces(players) {
     return '<span class="faces">' + players.map(function (p) {
@@ -64,12 +70,12 @@
     return players.map(function (p) { return p.name; }).join(", ");
   }
 
-  function compareRow(label, winVal, lossVal, digits, suffix) {
+  function compareRow(label, winVal, lossVal, digits, suffix, metricKey) {
     var w = Number(winVal) || 0;
     var l = Number(lossVal) || 0;
     var max = Math.max(Math.abs(w), Math.abs(l), 0.01);
     var suf = suffix || "";
-    return '<div class="compare-row"><span>' + label + '</span><div class="compare-track"><i class="w" style="width:' +
+    return '<div class="compare-row"><span>' + metric(label, metricKey || label) + '</span><div class="compare-track"><i class="w" style="width:' +
       (Math.abs(w) / max * 100) + '%"></i></div><strong>' + n(w, digits) + suf +
       '</strong><strong>' + n(l, digits) + suf + "</strong></div>";
   }
@@ -113,7 +119,7 @@
     var l = state.data.macroComparison.losses;
     var qKeys = ["Q1", "Q2", "Q3", "Q4"];
     var html = '<section class="section"><h2>Galibiyet ve Mağlubiyet Karşılaştırması</h2>' +
-      '<p class="hint">Sarı çubuk galibiyet, kırmızı çubuk mağlubiyet değeridir. Dört faktör, şut bölgeleri, çeyrek farkı ve durumsal üretim yan yana durur.</p>' +
+      '<p class="hint">İndigo çubuk galibiyet, gül çubuk mağlubiyet değeridir. Dört faktör, şut bölgeleri, çeyrek farkı ve durumsal üretim yan yana durur.</p>' +
       '<p class="callout">Galibiyetlerde DRtg ' + n(w.drtg, 2) + ', mağlubiyetlerde ' + n(l.drtg, 2) +
       '. DRtg 110 altında 11-0. Galibiyetlerde önde süre ' + pct(w.gameFlow.avgTimeLeadingPct) +
       ', Q1 ' + signed(w.quarters.Q1.avgPlusMinus, 1) + '/maç, Q3 ' + signed(w.quarters.Q3.avgPlusMinus, 1) +
@@ -135,10 +141,10 @@
       compareRow("ORB%", w.teamFourFactors.orbPct, l.teamFourFactors.orbPct, 1, "%") +
       compareRow("FTr", w.teamFourFactors.ftr, l.teamFourFactors.ftr, 1, "%") +
       "</div><div class=\"card\"><h3>Dört faktör: Rakip</h3>" +
-      compareRow("eFG%", w.oppFourFactors.efgPct, l.oppFourFactors.efgPct, 1, "%") +
-      compareRow("TOV%", w.oppFourFactors.tovPct, l.oppFourFactors.tovPct, 1, "%") +
-      compareRow("ORB%", w.oppFourFactors.orbPct, l.oppFourFactors.orbPct, 1, "%") +
-      compareRow("FTr", w.oppFourFactors.ftr, l.oppFourFactors.ftr, 1, "%") +
+      compareRow("eFG%", w.oppFourFactors.efgPct, l.oppFourFactors.efgPct, 1, "%", "Rakip eFG%") +
+      compareRow("TOV%", w.oppFourFactors.tovPct, l.oppFourFactors.tovPct, 1, "%", "Rakip TOV%") +
+      compareRow("ORB%", w.oppFourFactors.orbPct, l.oppFourFactors.orbPct, 1, "%", "Rakip ORB%") +
+      compareRow("FTr", w.oppFourFactors.ftr, l.oppFourFactors.ftr, 1, "%", "Rakip FTr") +
       "</div><div class=\"card\"><h3>Şut bölgeleri FG%</h3>" +
       compareRow("Rim", w.shotZones.rim.fgPct, l.shotZones.rim.fgPct, 1, "%") +
       compareRow("Paint", w.shotZones.paint.fgPct, l.shotZones.paint.fgPct, 1, "%") +
@@ -160,7 +166,7 @@
       compareRow("Asistli %", w.shooting.assistedPct, l.shooting.assistedPct, 1, "%") +
       "</div></div>";
 
-    html += '<div class="card" style="margin-top:1rem"><h3>Eşik tablosu</h3><div class="table-wrap"><table class="mini-table"><thead><tr><th class="left">Durum</th><th>G</th><th>M</th><th>Galibiyet %</th></tr></thead><tbody>' +
+    html += '<div class="card" style="margin-top:1rem"><h3>Eşik tablosu</h3><div class="table-wrap"><table class="mini-table"><thead><tr><th class="left">' + metricHead("Durum") + "</th><th>" + metricHead("G") + "</th><th>" + metricHead("M") + "</th><th>" + metricHead("Galibiyet %") + "</th></tr></thead><tbody>" +
       state.data.macroComparison.thresholds.map(function (t) {
         return "<tr><td class=\"left\">" + escapeHtml(t.label) + "</td><td>" + ni(t.wins) + "</td><td>" + ni(t.losses) + "</td><td>" + pct(t.winPct) + "</td></tr>";
       }).join("") + "</tbody></table></div></div></section>";
@@ -204,7 +210,7 @@
 
   function th(key, label, left) {
     var sorted = state.sort.key === key ? " sorted" : "";
-    return '<th class="' + (left ? "left " : "") + sorted + '" data-sort="' + key + '">' + label + "</th>";
+    return '<th class="' + (left ? "left " : "") + sorted + '" data-sort="' + key + '">' + metricHead(label) + "</th>";
   }
 
   function renderPlayers() {
@@ -271,7 +277,7 @@
       '<button type="button" class="switch" data-lineup-size="3" aria-pressed="' + (state.lineupSize === "3" && !(mode === "losses" && state.lineupView === "best")) + '">3\'lü</button>' +
       '<button type="button" class="switch" data-lineup-size="5" aria-pressed="' + (state.lineupSize === "5" && !(mode === "losses" && state.lineupView === "best")) + '">5\'li</button>' +
       extra + "</div>" +
-      '<div class="table-wrap"><table><thead><tr><th class="left">Kadro</th><th>MIN</th><th>ORtg</th><th>DRtg</th><th>Net Rating</th><th>+/-</th></tr></thead><tbody>' +
+      '<div class="table-wrap"><table><thead><tr><th class="left">Kadro</th><th>' + metricHead("MIN") + "</th><th>" + metricHead("ORtg") + "</th><th>" + metricHead("DRtg") + "</th><th>" + metricHead("Net Rating") + "</th><th>" + metricHead("+/-") + "</th></tr></thead><tbody>" +
       rows + "</tbody></table></div></section>";
   }
 
@@ -300,19 +306,19 @@
     var marks = [10, 20, 30, 40];
     if (tmax > 40) marks.push(45);
     var qlines = marks.filter(function (m) { return m <= tmax + 0.01; }).map(function (m) {
-      return '<line x1="' + x(m) + '" y1="' + T + '" x2="' + x(m) + '" y2="' + (H - B) + '" stroke="rgba(255,255,255,0.18)"/>' +
-        '<text x="' + x(m) + '" y="' + (H - 8) + '" fill="#b7c3d4" font-size="10" text-anchor="middle">' + (m === 45 ? "OT" : "Q" + (m / 10)) + "</text>";
+      return '<line x1="' + x(m) + '" y1="' + T + '" x2="' + x(m) + '" y2="' + (H - B) + '" stroke="rgba(255,255,255,0.12)"/>' +
+        '<text x="' + x(m) + '" y="' + (H - 8) + '" fill="#A1A1AA" font-size="10" text-anchor="middle">' + (m === 45 ? "OT" : "Q" + (m / 10)) + "</text>";
     }).join("");
     return '<svg class="flow-chart" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' +
       escapeHtml(game.opponent) + ' skor akışı">' +
-      '<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#0a1730"/>' +
+      '<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#111114"/>' +
       qlines +
-      '<line x1="' + L + '" y1="' + zero + '" x2="' + (W - R) + '" y2="' + zero + '" stroke="rgba(255,237,0,0.45)"/>' +
-      '<path d="' + areaPos + '" fill="rgba(255,237,0,0.22)"/>' +
-      '<path d="' + areaNeg + '" fill="rgba(255,107,122,0.28)"/>' +
-      '<polyline points="' + pts + '" fill="none" stroke="#f4f7fb" stroke-width="2"/>' +
-      '<text x="8" y="' + (y(maxAbs) + 4) + '" fill="#3dd68c" font-size="10">+' + maxAbs + "</text>" +
-      '<text x="8" y="' + (y(-maxAbs) + 4) + '" fill="#ff6b7a" font-size="10">-' + maxAbs + "</text>" +
+      '<line x1="' + L + '" y1="' + zero + '" x2="' + (W - R) + '" y2="' + zero + '" stroke="rgba(99,102,241,0.55)"/>' +
+      '<path d="' + areaPos + '" fill="rgba(16,185,129,0.22)"/>' +
+      '<path d="' + areaNeg + '" fill="rgba(244,63,94,0.24)"/>' +
+      '<polyline points="' + pts + '" fill="none" stroke="#FAFAFA" stroke-width="2"/>' +
+      '<text x="8" y="' + (y(maxAbs) + 4) + '" fill="#10B981" font-size="10">+' + maxAbs + "</text>" +
+      '<text x="8" y="' + (y(-maxAbs) + 4) + '" fill="#F43F5E" font-size="10">-' + maxAbs + "</text>" +
       "</svg>";
   }
 
@@ -346,19 +352,19 @@
     var opp = game.fourFactors.opp;
     var z = game.shotZones;
     var s = game.situational;
-    return '<div class="grid-2"><div class="card"><h3>Four Factors ve şut</h3>' +
-      "<p>ORtg " + n(game.fourFactors.ortg, 2) + ", DRtg " + n(game.fourFactors.drtg, 2) +
-      ", Net " + signed(game.fourFactors.netRtg, 2) + ", Pace " + n(game.fourFactors.pace, 1) + ".</p>" +
-      "<p>FB eFG% " + pct(fb.efgPct) + ", TOV% " + pct(fb.tovPct) + ", ORB% " + pct(fb.orbPct) + ", FTr " + pct(fb.ftr) +
-      ". Rakip eFG% " + pct(opp.efgPct) + ", TOV% " + pct(opp.tovPct) + ", ORB% " + pct(opp.orbPct) + ", FTr " + pct(opp.ftr) + ".</p>" +
-      "<p>Rim " + ni(z.rim.fgm) + "/" + ni(z.rim.fga) + " (" + pct(z.rim.fgPct) + "), Paint " + ni(z.paint.fgm) + "/" + ni(z.paint.fga) +
-      " (" + pct(z.paint.fgPct) + "), Mid " + ni(z.midRange.fgm) + "/" + ni(z.midRange.fga) + " (" + pct(z.midRange.fgPct) +
-      "), 3P " + ni(z.three.fgm) + "/" + ni(z.three.fga) + " (" + pct(z.three.fgPct) + ").</p></div>" +
+    return '<div class="grid-2"><div class="card"><h3>' + metric("Four Factors") + " ve şut</h3>" +
+      "<p>" + metric("ORtg") + " " + n(game.fourFactors.ortg, 2) + ", " + metric("DRtg") + " " + n(game.fourFactors.drtg, 2) +
+      ", " + metric("Net") + " " + signed(game.fourFactors.netRtg, 2) + ", " + metric("Pace") + " " + n(game.fourFactors.pace, 1) + ".</p>" +
+      "<p>FB " + metric("eFG%") + " " + pct(fb.efgPct) + ", " + metric("TOV%") + " " + pct(fb.tovPct) + ", " + metric("ORB%") + " " + pct(fb.orbPct) + ", " + metric("FTr") + " " + pct(fb.ftr) +
+      ". " + metric("Rakip eFG%", "Rakip eFG%") + " " + pct(opp.efgPct) + ", " + metric("TOV%", "Rakip TOV%") + " " + pct(opp.tovPct) + ", " + metric("ORB%", "Rakip ORB%") + " " + pct(opp.orbPct) + ", " + metric("FTr", "Rakip FTr") + " " + pct(opp.ftr) + ".</p>" +
+      "<p>" + metric("Rim") + " " + ni(z.rim.fgm) + "/" + ni(z.rim.fga) + " (" + pct(z.rim.fgPct) + "), " + metric("Paint") + " " + ni(z.paint.fgm) + "/" + ni(z.paint.fga) +
+      " (" + pct(z.paint.fgPct) + "), " + metric("Mid") + " " + ni(z.midRange.fgm) + "/" + ni(z.midRange.fga) + " (" + pct(z.midRange.fgPct) +
+      "), " + metric("3P") + " " + ni(z.three.fgm) + "/" + ni(z.three.fga) + " (" + pct(z.three.fgPct) + ").</p></div>" +
       '<div class="card"><h3>Durumsal ve clutch</h3>' +
-      "<p>ATO " + ni(s.ato.pts) + " sayı / " + ni(s.ato.poss) + " pozisyon, PPP " + n(s.ato.ppp, 2) +
-      ". 2. şans " + ni(s.secondChancePts) + " sayı. Top kaybından " + ni(s.potPts) +
+      "<p>" + metric("ATO") + " " + ni(s.ato.pts) + " sayı / " + ni(s.ato.poss) + " pozisyon, " + metric("PPP") + " " + n(s.ato.ppp, 2) +
+      ". " + metric("2. Şans") + " " + ni(s.secondChancePts) + " sayı. " + metric("POT") + " " + ni(s.potPts) +
       " sayı. Hızlı hücum " + ni(s.fastbreakPts) + " sayı.</p>" +
-      "<p>Clutch: " + (s.clutch.hasClutch ? (ni(s.clutch.ptsFor) + "-" + ni(s.clutch.ptsAgainst) + ", +/- " + signed(s.clutch.plusMinus, 0)) : "bu maçta clutch penceresi yok") +
+      "<p>" + metric("Clutch") + ": " + (s.clutch.hasClutch ? (ni(s.clutch.ptsFor) + "-" + ni(s.clutch.ptsAgainst) + ", " + metric("+/-") + " " + signed(s.clutch.plusMinus, 0)) : "bu maçta clutch penceresi yok") +
       ".</p></div></div>";
   }
 
@@ -451,7 +457,7 @@
     var filters = mode === "wins"
       ? '<div class="toolbar">' +
         '<label>Saha <select id="filter-venue"><option value="all">Tümü</option><option value="H">Ev</option><option value="A">Deplasman</option></select></label>' +
-        '<label>Fark <select id="filter-margin"><option value="all">Tümü</option><option value="close">Tek haneli</option><option value="wide">Çift haneli</option></select></label>' +
+        '<label>' + metric("Fark") + ' <select id="filter-margin"><option value="all">Tümü</option><option value="close">Tek haneli</option><option value="wide">Çift haneli</option></select></label>' +
         '<label>Rakip <input id="filter-query" type="search" placeholder="Rakip ara" value="' + escapeHtml(state.query) + '"></label>' +
         '<span class="note">' + games.length + " maç</span></div>"
       : "";
@@ -462,6 +468,7 @@
   }
 
   function render() {
+    if (window.BB) BB.hide();
     els.app.innerHTML = renderMacro() + renderDrivers() + renderPlayers() + renderLineups() + renderGames();
     var venue = document.getElementById("filter-venue");
     var margin = document.getElementById("filter-margin");
@@ -470,6 +477,7 @@
   }
 
   function onClick(ev) {
+    if (ev.target.closest(".metric-info")) return;
     var sortTh = ev.target.closest("th[data-sort]");
     if (sortTh) {
       var key = sortTh.getAttribute("data-sort");
