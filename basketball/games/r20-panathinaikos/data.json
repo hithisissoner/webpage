@@ -1,0 +1,4125 @@
+{
+  "meta": {
+    "gameCode": 193,
+    "seasonCode": "E2026",
+    "round": 20,
+    "date": "2026-12-29",
+    "dateLabel": "29 Aralık 2026",
+    "homeAway": "H",
+    "venueLabel": "İç saha",
+    "opponent": "Panathinaikos AKTOR Athens",
+    "opponentShort": "Panathinaikos",
+    "opponentCode": "PAN",
+    "team": "Fenerbahçe Tarfin",
+    "scoreFb": 76,
+    "scoreOpp": 72,
+    "result": "W",
+    "record": {
+      "wins": 15,
+      "losses": 5,
+      "label": "15-5",
+      "before": "14-5"
+    },
+    "status": {
+      "live": false,
+      "code": "final",
+      "badge": "Maç sonu",
+      "window": "full",
+      "completedQuarters": 4,
+      "liveFlag": false
+    },
+    "previousGames": 19,
+    "sampleGames": 20,
+    "window": "full",
+    "generatedAt": "2026-12-29T19:58:44",
+    "slug": "r20-panathinaikos",
+    "attendance": "12572"
+  },
+  "insights": [
+    "İlk beş +/- 1,2, 19 maç ortalaması 4,9 (-3,7, daha düşük).",
+    "Rakip Q2 sayısı 7,0, 19 maç ortalaması 19,7 (-12,7, daha düşük).",
+    "Yedek +/- 2,8, 19 maç ortalaması 1,8 (+1,0, daha yüksek).",
+    "Maç farkı 4,0, 19 maç ortalaması 7,3 (-3,3, daha düşük).",
+    "FTr 45,6%, 19 maç ortalaması 31,8% (+13,8%, daha yüksek).",
+    "Q4 sayısı 13,0, 19 maç ortalaması 21,2 (-8,2, daha düşük).",
+    "Yedek sayısı 25,0, 19 maç ortalaması 40,5 (-15,5, daha düşük).",
+    "Rakip Q3 sayısı 25,0, 19 maç ortalaması 18,1 (+6,9, daha yüksek)."
+  ],
+  "comparisons": [
+    {
+      "key": "pts",
+      "label": "Sayı",
+      "game": 76,
+      "season": 85.47,
+      "delta": -9.5,
+      "digits": 1,
+      "suffix": "",
+      "direction": "higher",
+      "rank": 13,
+      "of": 20,
+      "percentile": 26.3
+    },
+    {
+      "key": "oppPts",
+      "label": "Yenilen sayı",
+      "game": 72,
+      "season": 78.21,
+      "delta": -6.2,
+      "digits": 1,
+      "suffix": "",
+      "direction": "lower",
+      "rank": 8,
+      "of": 20,
+      "percentile": 63.2
+    },
+    {
+      "key": "margin",
+      "label": "Maç farkı",
+      "game": 4,
+      "season": 7.26,
+      "delta": -3.3,
+      "digits": 1,
+      "suffix": "",
+      "direction": "higher",
+      "rank": 14,
+      "of": 20,
+      "percentile": 31.6
+    },
+    {
+      "key": "ortg",
+      "label": "ORtg",
+      "game": 116.14,
+      "season": 114.77,
+      "delta": 1.37,
+      "digits": 2,
+      "suffix": "",
+      "direction": "higher",
+      "rank": 8,
+      "of": 20,
+      "percentile": 63.2
+    },
+    {
+      "key": "drtg",
+      "label": "DRtg",
+      "game": 108.89,
+      "season": 104.61,
+      "delta": 4.28,
+      "digits": 2,
+      "suffix": "",
+      "direction": "lower",
+      "rank": 12,
+      "of": 20,
+      "percentile": 42.1
+    },
+    {
+      "key": "netRtg",
+      "label": "Net Rating",
+      "game": 7.25,
+      "season": 10.16,
+      "delta": -2.91,
+      "digits": 2,
+      "suffix": "",
+      "direction": "higher",
+      "rank": 14,
+      "of": 20,
+      "percentile": 31.6
+    },
+    {
+      "key": "pace",
+      "label": "Pace",
+      "game": 65.78,
+      "season": 73.96,
+      "delta": -8.18,
+      "digits": 2,
+      "suffix": "",
+      "direction": "context",
+      "rank": 20,
+      "of": 20,
+      "percentile": 0.0
+    },
+    {
+      "key": "efgPct",
+      "label": "eFG%",
+      "game": 47.4,
+      "season": 54.38,
+      "delta": -7.0,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 16,
+      "of": 20,
+      "percentile": 21.1
+    },
+    {
+      "key": "tsPct",
+      "label": "TS%",
+      "game": 55.5,
+      "season": 58.75,
+      "delta": -3.2,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 9,
+      "of": 20,
+      "percentile": 57.9
+    },
+    {
+      "key": "threePar",
+      "label": "3PAr",
+      "game": 43.9,
+      "season": 45.46,
+      "delta": -1.6,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "context",
+      "rank": 12,
+      "of": 20,
+      "percentile": 42.1
+    },
+    {
+      "key": "ftr",
+      "label": "FTr",
+      "game": 45.6,
+      "season": 31.77,
+      "delta": 13.8,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 3,
+      "of": 20,
+      "percentile": 89.5
+    },
+    {
+      "key": "tovPct",
+      "label": "TOV%",
+      "game": 15.3,
+      "season": 17.96,
+      "delta": -2.7,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "lower",
+      "rank": 7,
+      "of": 20,
+      "percentile": 63.2
+    },
+    {
+      "key": "orbPct",
+      "label": "ORB%",
+      "game": 40.6,
+      "season": 33.51,
+      "delta": 7.1,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 5,
+      "of": 20,
+      "percentile": 78.9
+    },
+    {
+      "key": "astRate",
+      "label": "Asist oranı",
+      "game": 45.8,
+      "season": 59.75,
+      "delta": -13.9,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 17,
+      "of": 20,
+      "percentile": 15.8
+    },
+    {
+      "key": "oppEfgPct",
+      "label": "Rakip eFG%",
+      "game": 47.3,
+      "season": 48.48,
+      "delta": -1.2,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "lower",
+      "rank": 10,
+      "of": 20,
+      "percentile": 52.6
+    },
+    {
+      "key": "oppTovPct",
+      "label": "Rakip TOV%",
+      "game": 18.1,
+      "season": 17.45,
+      "delta": 0.7,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 9,
+      "of": 20,
+      "percentile": 57.9
+    },
+    {
+      "key": "oppOrbPct",
+      "label": "Rakip ORB%",
+      "game": 34.3,
+      "season": 30.86,
+      "delta": 3.4,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "lower",
+      "rank": 15,
+      "of": 20,
+      "percentile": 26.3
+    },
+    {
+      "key": "oppFtr",
+      "label": "Rakip FTr",
+      "game": 41.1,
+      "season": 32.83,
+      "delta": 8.2,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "lower",
+      "rank": 18,
+      "of": 20,
+      "percentile": 10.5
+    }
+  ],
+  "fourFactors": {
+    "team": [
+      {
+        "key": "efgPct",
+        "label": "eFG%",
+        "game": 47.4,
+        "season": 54.38,
+        "delta": -7.0,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "higher",
+        "rank": 16,
+        "of": 20,
+        "percentile": 21.1
+      },
+      {
+        "key": "tovPct",
+        "label": "TOV%",
+        "game": 15.3,
+        "season": 17.96,
+        "delta": -2.7,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "lower",
+        "rank": 7,
+        "of": 20,
+        "percentile": 63.2
+      },
+      {
+        "key": "orbPct",
+        "label": "ORB%",
+        "game": 40.6,
+        "season": 33.51,
+        "delta": 7.1,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "higher",
+        "rank": 5,
+        "of": 20,
+        "percentile": 78.9
+      },
+      {
+        "key": "ftr",
+        "label": "FTr",
+        "game": 45.6,
+        "season": 31.77,
+        "delta": 13.8,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "higher",
+        "rank": 3,
+        "of": 20,
+        "percentile": 89.5
+      }
+    ],
+    "opp": [
+      {
+        "key": "oppEfgPct",
+        "label": "eFG%",
+        "game": 47.3,
+        "season": 48.48,
+        "delta": -1.2,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "lower",
+        "rank": 10,
+        "of": 20,
+        "percentile": 52.6
+      },
+      {
+        "key": "oppTovPct",
+        "label": "TOV%",
+        "game": 18.1,
+        "season": 17.45,
+        "delta": 0.7,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "higher",
+        "rank": 9,
+        "of": 20,
+        "percentile": 57.9
+      },
+      {
+        "key": "oppOrbPct",
+        "label": "ORB%",
+        "game": 34.3,
+        "season": 30.86,
+        "delta": 3.4,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "lower",
+        "rank": 15,
+        "of": 20,
+        "percentile": 26.3
+      },
+      {
+        "key": "oppFtr",
+        "label": "FTr",
+        "game": 41.1,
+        "season": 32.83,
+        "delta": 8.2,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "lower",
+        "rank": 18,
+        "of": 20,
+        "percentile": 10.5
+      }
+    ]
+  },
+  "splits": {
+    "starters": {
+      "game": {
+        "min": 116.77,
+        "pts": 51,
+        "plusMinus": 1.2,
+        "players": 5
+      },
+      "season": {
+        "min": 104.11,
+        "pts": 44.95,
+        "plusMinus": 4.89
+      },
+      "delta": {
+        "min": 12.66,
+        "pts": 6.05,
+        "plusMinus": -3.69
+      },
+      "rankPts": {
+        "rank": 5,
+        "of": 20,
+        "percentile": 78.9
+      }
+    },
+    "bench": {
+      "game": {
+        "min": 83.23,
+        "pts": 25,
+        "plusMinus": 2.8,
+        "players": 5
+      },
+      "season": {
+        "min": 97.21,
+        "pts": 40.53,
+        "plusMinus": 1.82
+      },
+      "delta": {
+        "min": -13.98,
+        "pts": -15.53,
+        "plusMinus": 0.98
+      },
+      "rankPts": {
+        "rank": 18,
+        "of": 20,
+        "percentile": 10.5
+      }
+    }
+  },
+  "quarters": [
+    {
+      "q": "Q1",
+      "played": true,
+      "fb": 16,
+      "opp": 20,
+      "margin": -4,
+      "seasonFb": 22.32,
+      "seasonOpp": 18.84,
+      "deltaFb": -6.32,
+      "deltaOpp": 1.16,
+      "rankFb": {
+        "rank": 16,
+        "of": 20,
+        "percentile": 21.1
+      },
+      "rankOpp": {
+        "rank": 13,
+        "of": 20,
+        "percentile": 26.3
+      }
+    },
+    {
+      "q": "Q2",
+      "played": true,
+      "fb": 18,
+      "opp": 7,
+      "margin": 11,
+      "seasonFb": 18.95,
+      "seasonOpp": 19.68,
+      "deltaFb": -0.95,
+      "deltaOpp": -12.68,
+      "rankFb": {
+        "rank": 11,
+        "of": 20,
+        "percentile": 36.8
+      },
+      "rankOpp": {
+        "rank": 1,
+        "of": 20,
+        "percentile": 100.0
+      }
+    },
+    {
+      "q": "Q3",
+      "played": true,
+      "fb": 29,
+      "opp": 25,
+      "margin": 4,
+      "seasonFb": 22.16,
+      "seasonOpp": 18.11,
+      "deltaFb": 6.84,
+      "deltaOpp": 6.89,
+      "rankFb": {
+        "rank": 3,
+        "of": 20,
+        "percentile": 84.2
+      },
+      "rankOpp": {
+        "rank": 19,
+        "of": 20,
+        "percentile": 5.3
+      }
+    },
+    {
+      "q": "Q4",
+      "played": true,
+      "fb": 13,
+      "opp": 20,
+      "margin": -7,
+      "seasonFb": 21.16,
+      "seasonOpp": 20.58,
+      "deltaFb": -8.16,
+      "deltaOpp": -0.58,
+      "rankFb": {
+        "rank": 18,
+        "of": 20,
+        "percentile": 5.3
+      },
+      "rankOpp": {
+        "rank": 6,
+        "of": 20,
+        "percentile": 57.9
+      }
+    }
+  ],
+  "players": [
+    {
+      "id": "P004888",
+      "name": "Will Clyburn",
+      "slug": "will-clyburn",
+      "game": {
+        "min": 29.63,
+        "minLabel": "29:38",
+        "pts": 15,
+        "tsPct": 57.87,
+        "usgPct": 24.02,
+        "plusMinus": 1,
+        "dnp": false,
+        "starter": true,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 19,
+        "min": 22.62,
+        "pts": 10.68,
+        "tsPct": 54.83,
+        "usgPct": 21.55,
+        "plusMinus": 4.0
+      },
+      "windowSeason": {
+        "gp": 19,
+        "min": 22.62,
+        "pts": 10.68,
+        "tsPct": 54.83,
+        "usgPct": 21.55,
+        "plusMinus": 4.0
+      },
+      "delta": {
+        "min": 7.01,
+        "pts": 4.32,
+        "tsPct": 3.04,
+        "usgPct": 2.47,
+        "plusMinus": -3.0
+      }
+    },
+    {
+      "id": "P007831",
+      "name": "Shavon Shields",
+      "slug": "shavon-shields",
+      "game": {
+        "min": 28.15,
+        "minLabel": "28:09",
+        "pts": 10,
+        "tsPct": 51.87,
+        "usgPct": 19.27,
+        "plusMinus": 2,
+        "dnp": false,
+        "starter": true,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 19,
+        "min": 24.72,
+        "pts": 12.16,
+        "tsPct": 64.36,
+        "usgPct": 19.08,
+        "plusMinus": 5.95
+      },
+      "windowSeason": {
+        "gp": 19,
+        "min": 24.72,
+        "pts": 12.16,
+        "tsPct": 64.36,
+        "usgPct": 19.08,
+        "plusMinus": 5.95
+      },
+      "delta": {
+        "min": 3.43,
+        "pts": -2.16,
+        "tsPct": -12.49,
+        "usgPct": 0.19,
+        "plusMinus": -3.95
+      }
+    },
+    {
+      "id": "P006896",
+      "name": "Ignas Sargiunas",
+      "slug": "ignas-sargiunas",
+      "game": {
+        "min": 22.87,
+        "minLabel": "22:52",
+        "pts": 4,
+        "tsPct": 51.55,
+        "usgPct": 10.88,
+        "plusMinus": 4,
+        "dnp": false,
+        "starter": true,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 14,
+        "min": 13.34,
+        "pts": 4.71,
+        "tsPct": 52.56,
+        "usgPct": 15.4,
+        "plusMinus": 2.14
+      },
+      "windowSeason": {
+        "gp": 14,
+        "min": 13.34,
+        "pts": 4.71,
+        "tsPct": 52.56,
+        "usgPct": 15.4,
+        "plusMinus": 2.14
+      },
+      "delta": {
+        "min": 9.53,
+        "pts": -0.71,
+        "tsPct": -1.01,
+        "usgPct": -4.52,
+        "plusMinus": 1.86
+      }
+    },
+    {
+      "id": "P009863",
+      "name": "Wade Baldwin IV",
+      "slug": "wade-baldwin-iv",
+      "game": {
+        "min": 20.0,
+        "minLabel": "20:00",
+        "pts": 13,
+        "tsPct": 54.17,
+        "usgPct": 33.15,
+        "plusMinus": 0,
+        "dnp": false,
+        "starter": true,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 18,
+        "min": 23.89,
+        "pts": 11.67,
+        "tsPct": 60.99,
+        "usgPct": 24.08,
+        "plusMinus": 5.17
+      },
+      "windowSeason": {
+        "gp": 18,
+        "min": 23.89,
+        "pts": 11.67,
+        "tsPct": 60.99,
+        "usgPct": 24.08,
+        "plusMinus": 5.17
+      },
+      "delta": {
+        "min": -3.89,
+        "pts": 1.33,
+        "tsPct": -6.82,
+        "usgPct": 9.07,
+        "plusMinus": -5.17
+      }
+    },
+    {
+      "id": "P013506",
+      "name": "Marcus Bingham",
+      "slug": "marcus-bingham",
+      "game": {
+        "min": 16.12,
+        "minLabel": "16:07",
+        "pts": 9,
+        "tsPct": 101.35,
+        "usgPct": 17.21,
+        "plusMinus": -1,
+        "dnp": false,
+        "starter": true,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 18,
+        "min": 15.83,
+        "pts": 6.56,
+        "tsPct": 60.63,
+        "usgPct": 19.99,
+        "plusMinus": -1.89
+      },
+      "windowSeason": {
+        "gp": 18,
+        "min": 15.83,
+        "pts": 6.56,
+        "tsPct": 60.63,
+        "usgPct": 19.99,
+        "plusMinus": -1.89
+      },
+      "delta": {
+        "min": 0.29,
+        "pts": 2.44,
+        "tsPct": 40.72,
+        "usgPct": -2.78,
+        "plusMinus": 0.89
+      }
+    },
+    {
+      "id": "P015405",
+      "name": "Dwight Powell",
+      "slug": "dwight-powell",
+      "game": {
+        "min": 23.88,
+        "minLabel": "23:53",
+        "pts": 8,
+        "tsPct": 84.03,
+        "usgPct": 10.16,
+        "plusMinus": 5,
+        "dnp": false,
+        "starter": false,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 10,
+        "min": 18.41,
+        "pts": 3.4,
+        "tsPct": 62.38,
+        "usgPct": 8.96,
+        "plusMinus": 8.6
+      },
+      "windowSeason": {
+        "gp": 10,
+        "min": 18.41,
+        "pts": 3.4,
+        "tsPct": 62.38,
+        "usgPct": 8.96,
+        "plusMinus": 8.6
+      },
+      "delta": {
+        "min": 5.47,
+        "pts": 4.6,
+        "tsPct": 21.65,
+        "usgPct": 1.2,
+        "plusMinus": -3.6
+      }
+    },
+    {
+      "id": "P013367",
+      "name": "Trent Forrest",
+      "slug": "trent-forrest",
+      "game": {
+        "min": 18.88,
+        "minLabel": "18:53",
+        "pts": 6,
+        "tsPct": 60.0,
+        "usgPct": 16.2,
+        "plusMinus": 4,
+        "dnp": false,
+        "starter": false,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 17,
+        "min": 17.05,
+        "pts": 3.94,
+        "tsPct": 46.48,
+        "usgPct": 13.88,
+        "plusMinus": 1.41
+      },
+      "windowSeason": {
+        "gp": 17,
+        "min": 17.05,
+        "pts": 3.94,
+        "tsPct": 46.48,
+        "usgPct": 13.88,
+        "plusMinus": 1.41
+      },
+      "delta": {
+        "min": 1.83,
+        "pts": 2.06,
+        "tsPct": 13.52,
+        "usgPct": 2.32,
+        "plusMinus": 2.59
+      }
+    },
+    {
+      "id": "P014124",
+      "name": "Talen Horton Tucker",
+      "slug": "talen-horton-tucker",
+      "game": {
+        "min": 16.65,
+        "minLabel": "16:39",
+        "pts": 6,
+        "tsPct": 30.36,
+        "usgPct": 39.45,
+        "plusMinus": 2,
+        "dnp": false,
+        "starter": false,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 19,
+        "min": 20.48,
+        "pts": 13.47,
+        "tsPct": 54.74,
+        "usgPct": 31.32,
+        "plusMinus": 4.16
+      },
+      "windowSeason": {
+        "gp": 19,
+        "min": 20.48,
+        "pts": 13.47,
+        "tsPct": 54.74,
+        "usgPct": 31.32,
+        "plusMinus": 4.16
+      },
+      "delta": {
+        "min": -3.83,
+        "pts": -7.47,
+        "tsPct": -24.38,
+        "usgPct": 8.13,
+        "plusMinus": -2.16
+      }
+    },
+    {
+      "id": "P014733",
+      "name": "Johnny Juzang",
+      "slug": "johnny-juzang",
+      "game": {
+        "min": 12.38,
+        "minLabel": "12:23",
+        "pts": 0,
+        "tsPct": 0.0,
+        "usgPct": 12.35,
+        "plusMinus": 0,
+        "dnp": false,
+        "starter": false,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 13,
+        "min": 13.99,
+        "pts": 6.54,
+        "tsPct": 61.9,
+        "usgPct": 18.67,
+        "plusMinus": 3.85
+      },
+      "windowSeason": {
+        "gp": 13,
+        "min": 13.99,
+        "pts": 6.54,
+        "tsPct": 61.9,
+        "usgPct": 18.67,
+        "plusMinus": 3.85
+      },
+      "delta": {
+        "min": -1.61,
+        "pts": -6.54,
+        "tsPct": -61.9,
+        "usgPct": -6.32,
+        "plusMinus": -3.85
+      }
+    },
+    {
+      "id": "P007929",
+      "name": "Onuralp Bitim",
+      "slug": "onuralp-bitim",
+      "game": {
+        "min": 11.43,
+        "minLabel": "11:26",
+        "pts": 5,
+        "tsPct": 86.81,
+        "usgPct": 12.85,
+        "plusMinus": 3,
+        "dnp": false,
+        "starter": false,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 3,
+        "min": 8.77,
+        "pts": 1.0,
+        "tsPct": 8.33,
+        "usgPct": 5.94,
+        "plusMinus": -0.33
+      },
+      "windowSeason": {
+        "gp": 3,
+        "min": 8.77,
+        "pts": 1.0,
+        "tsPct": 8.33,
+        "usgPct": 5.94,
+        "plusMinus": -0.33
+      },
+      "delta": {
+        "min": 2.66,
+        "pts": 4.0,
+        "tsPct": 78.48,
+        "usgPct": 6.91,
+        "plusMinus": 3.33
+      }
+    },
+    {
+      "id": "P014168",
+      "name": "Braxton Key",
+      "slug": "braxton-key",
+      "game": {
+        "min": 0.0,
+        "minLabel": "0:00",
+        "pts": 0,
+        "tsPct": 0.0,
+        "usgPct": 0.0,
+        "plusMinus": 0,
+        "dnp": true,
+        "starter": false,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 11,
+        "min": 21.85,
+        "pts": 7.82,
+        "tsPct": 50.96,
+        "usgPct": 20.09,
+        "plusMinus": 0.73
+      },
+      "windowSeason": {
+        "gp": 11,
+        "min": 21.85,
+        "pts": 7.82,
+        "tsPct": 50.96,
+        "usgPct": 20.09,
+        "plusMinus": 0.73
+      },
+      "delta": {
+        "min": -21.85,
+        "pts": -7.82,
+        "tsPct": -50.96,
+        "usgPct": -20.09,
+        "plusMinus": -0.73
+      }
+    },
+    {
+      "id": "P002969",
+      "name": "Melih Mahmutoglu",
+      "slug": "melih-mahmutoglu",
+      "game": {
+        "min": 0.0,
+        "minLabel": "0:00",
+        "pts": 0,
+        "tsPct": 0.0,
+        "usgPct": 0.0,
+        "plusMinus": 0,
+        "dnp": true,
+        "starter": false,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 2,
+        "min": 6.83,
+        "pts": 4.0,
+        "tsPct": 50.0,
+        "usgPct": 30.5,
+        "plusMinus": 1.5
+      },
+      "windowSeason": {
+        "gp": 2,
+        "min": 6.83,
+        "pts": 4.0,
+        "tsPct": 50.0,
+        "usgPct": 30.5,
+        "plusMinus": 1.5
+      },
+      "delta": {
+        "min": -6.83,
+        "pts": -4.0,
+        "tsPct": -50.0,
+        "usgPct": -30.5,
+        "plusMinus": -1.5
+      }
+    }
+  ],
+  "starters": [
+    {
+      "id": "P013506",
+      "name": "Marcus Bingham",
+      "rawName": "BINGHAM, MARCUS",
+      "slug": "marcus-bingham",
+      "dorsal": "1"
+    },
+    {
+      "id": "P009863",
+      "name": "Wade Baldwin IV",
+      "rawName": "BALDWIN IV, WADE",
+      "slug": "wade-baldwin-iv",
+      "dorsal": "2"
+    },
+    {
+      "id": "P004888",
+      "name": "Will Clyburn",
+      "rawName": "CLYBURN, WILL",
+      "slug": "will-clyburn",
+      "dorsal": "21"
+    },
+    {
+      "id": "P007831",
+      "name": "Shavon Shields",
+      "rawName": "SHIELDS, SHAVON",
+      "slug": "shavon-shields",
+      "dorsal": "31"
+    },
+    {
+      "id": "P006896",
+      "name": "Ignas Sargiunas",
+      "rawName": "SARGIUNAS, IGNAS",
+      "slug": "ignas-sargiunas",
+      "dorsal": "43"
+    }
+  ],
+  "lineups": [
+    {
+      "round": 1,
+      "gameCode": 9,
+      "opponent": "Virtus Bologna",
+      "homeAway": "H",
+      "score": "78-68",
+      "starters": [
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 2,
+      "gameCode": 17,
+      "opponent": "FC Bayern Munich",
+      "homeAway": "H",
+      "score": "100-76",
+      "starters": [
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 3,
+      "gameCode": 29,
+      "opponent": "Dubai Basketball",
+      "homeAway": "H",
+      "score": "76-66",
+      "starters": [
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 4,
+      "gameCode": 36,
+      "opponent": "Panathinaikos AKTOR Athens",
+      "homeAway": "A",
+      "score": "74-92",
+      "starters": [
+        {
+          "id": "P013506",
+          "name": "Marcus Bingham",
+          "rawName": "BINGHAM, MARCUS",
+          "slug": "marcus-bingham",
+          "dorsal": "1"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 5,
+      "gameCode": 46,
+      "opponent": "Zalgiris Kaunas",
+      "homeAway": "H",
+      "score": "99-80",
+      "starters": [
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 6,
+      "gameCode": 54,
+      "opponent": "Partizan Mozzart Bet Belgrade",
+      "homeAway": "H",
+      "score": "74-65",
+      "starters": [
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 7,
+      "gameCode": 70,
+      "opponent": "Olympiacos Piraeus",
+      "homeAway": "A",
+      "score": "64-61",
+      "starters": [
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 8,
+      "gameCode": 75,
+      "opponent": "Valencia Basket",
+      "homeAway": "A",
+      "score": "78-86",
+      "starters": [
+        {
+          "id": "P013506",
+          "name": "Marcus Bingham",
+          "rawName": "BINGHAM, MARCUS",
+          "slug": "marcus-bingham",
+          "dorsal": "1"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 9,
+      "gameCode": 83,
+      "opponent": "Real Madrid",
+      "homeAway": "A",
+      "score": "76-95",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P009863",
+          "name": "Wade Baldwin IV",
+          "rawName": "BALDWIN IV, WADE",
+          "slug": "wade-baldwin-iv",
+          "dorsal": "2"
+        },
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 10,
+      "gameCode": 92,
+      "opponent": "Kosner Baskonia Vitoria-Gasteiz",
+      "homeAway": "H",
+      "score": "84-65",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P013506",
+          "name": "Marcus Bingham",
+          "rawName": "BINGHAM, MARCUS",
+          "slug": "marcus-bingham",
+          "dorsal": "1"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 11,
+      "gameCode": 101,
+      "opponent": "Paris Basketball",
+      "homeAway": "A",
+      "score": "109-111",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P013506",
+          "name": "Marcus Bingham",
+          "rawName": "BINGHAM, MARCUS",
+          "slug": "marcus-bingham",
+          "dorsal": "1"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 12,
+      "gameCode": 117,
+      "opponent": "LDLC ASVEL Villeurbanne",
+      "homeAway": "H",
+      "score": "115-81",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014733",
+          "name": "Johnny Juzang",
+          "rawName": "JUZANG, JOHNNY",
+          "slug": "johnny-juzang",
+          "dorsal": "9"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 13,
+      "gameCode": 123,
+      "opponent": "Armani Olimpia Milan",
+      "homeAway": "A",
+      "score": "70-78",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P014733",
+          "name": "Johnny Juzang",
+          "rawName": "JUZANG, JOHNNY",
+          "slug": "johnny-juzang",
+          "dorsal": "9"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 14,
+      "gameCode": 133,
+      "opponent": "FC Barcelona",
+      "homeAway": "A",
+      "score": "83-77",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 15,
+      "gameCode": 144,
+      "opponent": "Crvena Zvezda Meridianbet Belgrade",
+      "homeAway": "H",
+      "score": "95-85",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 16,
+      "gameCode": 155,
+      "opponent": "Anadolu Efes Istanbul",
+      "homeAway": "H",
+      "score": "86-79",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 17,
+      "gameCode": 164,
+      "opponent": "Hapoel IBI Tel Aviv",
+      "homeAway": "H",
+      "score": "75-65",
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 18,
+      "gameCode": 173,
+      "opponent": "Maccabi Rapyd Tel Aviv",
+      "homeAway": "H",
+      "score": "98-85",
+      "starters": [
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        },
+        {
+          "id": "P006896",
+          "name": "Ignas Sargiunas",
+          "rawName": "SARGIUNAS, IGNAS",
+          "slug": "ignas-sargiunas",
+          "dorsal": "43"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 19,
+      "gameCode": 181,
+      "opponent": "Besiktas Fuzul Istanbul",
+      "homeAway": "A",
+      "score": "90-71",
+      "starters": [
+        {
+          "id": "P009863",
+          "name": "Wade Baldwin IV",
+          "rawName": "BALDWIN IV, WADE",
+          "slug": "wade-baldwin-iv",
+          "dorsal": "2"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        },
+        {
+          "id": "P006896",
+          "name": "Ignas Sargiunas",
+          "rawName": "SARGIUNAS, IGNAS",
+          "slug": "ignas-sargiunas",
+          "dorsal": "43"
+        }
+      ],
+      "sameAsToday": false,
+      "current": false
+    },
+    {
+      "round": 20,
+      "gameCode": 193,
+      "opponent": "Panathinaikos AKTOR Athens",
+      "homeAway": "H",
+      "score": "76-72",
+      "starters": [
+        {
+          "id": "P013506",
+          "name": "Marcus Bingham",
+          "rawName": "BINGHAM, MARCUS",
+          "slug": "marcus-bingham",
+          "dorsal": "1"
+        },
+        {
+          "id": "P009863",
+          "name": "Wade Baldwin IV",
+          "rawName": "BALDWIN IV, WADE",
+          "slug": "wade-baldwin-iv",
+          "dorsal": "2"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        },
+        {
+          "id": "P006896",
+          "name": "Ignas Sargiunas",
+          "rawName": "SARGIUNAS, IGNAS",
+          "slug": "ignas-sargiunas",
+          "dorsal": "43"
+        }
+      ],
+      "sameAsToday": true,
+      "current": true
+    }
+  ],
+  "lineupFrequency": [
+    {
+      "starters": [
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Sertac Sanli",
+        "Talen Horton Tucker",
+        "Trent Forrest",
+        "Braxton Key",
+        "Shavon Shields"
+      ],
+      "count": 6,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P013506",
+          "name": "Marcus Bingham",
+          "rawName": "BINGHAM, MARCUS",
+          "slug": "marcus-bingham",
+          "dorsal": "1"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Marcus Bingham",
+        "Talen Horton Tucker",
+        "Trent Forrest",
+        "Braxton Key",
+        "Shavon Shields"
+      ],
+      "count": 2,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P013506",
+          "name": "Marcus Bingham",
+          "rawName": "BINGHAM, MARCUS",
+          "slug": "marcus-bingham",
+          "dorsal": "1"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Shane Larkin",
+        "Marcus Bingham",
+        "Trent Forrest",
+        "Braxton Key",
+        "Shavon Shields"
+      ],
+      "count": 2,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Shane Larkin",
+        "Talen Horton Tucker",
+        "Dwight Powell",
+        "Will Clyburn",
+        "Shavon Shields"
+      ],
+      "count": 2,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P013506",
+          "name": "Marcus Bingham",
+          "rawName": "BINGHAM, MARCUS",
+          "slug": "marcus-bingham",
+          "dorsal": "1"
+        },
+        {
+          "id": "P009863",
+          "name": "Wade Baldwin IV",
+          "rawName": "BALDWIN IV, WADE",
+          "slug": "wade-baldwin-iv",
+          "dorsal": "2"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        },
+        {
+          "id": "P006896",
+          "name": "Ignas Sargiunas",
+          "rawName": "SARGIUNAS, IGNAS",
+          "slug": "ignas-sargiunas",
+          "dorsal": "43"
+        }
+      ],
+      "names": [
+        "Marcus Bingham",
+        "Wade Baldwin IV",
+        "Will Clyburn",
+        "Shavon Shields",
+        "Ignas Sargiunas"
+      ],
+      "count": 1,
+      "sameAsToday": true
+    },
+    {
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P014733",
+          "name": "Johnny Juzang",
+          "rawName": "JUZANG, JOHNNY",
+          "slug": "johnny-juzang",
+          "dorsal": "9"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Shane Larkin",
+        "Johnny Juzang",
+        "Trent Forrest",
+        "Dwight Powell",
+        "Shavon Shields"
+      ],
+      "count": 1,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014733",
+          "name": "Johnny Juzang",
+          "rawName": "JUZANG, JOHNNY",
+          "slug": "johnny-juzang",
+          "dorsal": "9"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Shane Larkin",
+        "Sertac Sanli",
+        "Johnny Juzang",
+        "Trent Forrest",
+        "Shavon Shields"
+      ],
+      "count": 1,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Shane Larkin",
+        "Sertac Sanli",
+        "Trent Forrest",
+        "Will Clyburn",
+        "Shavon Shields"
+      ],
+      "count": 1,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P013367",
+          "name": "Trent Forrest",
+          "rawName": "FORREST, TRENT",
+          "slug": "trent-forrest",
+          "dorsal": "11"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Shane Larkin",
+        "Trent Forrest",
+        "Dwight Powell",
+        "Will Clyburn",
+        "Shavon Shields"
+      ],
+      "count": 1,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P007200",
+          "name": "Shane Larkin",
+          "rawName": "LARKIN, SHANE",
+          "slug": "shane-larkin",
+          "dorsal": "0"
+        },
+        {
+          "id": "P009863",
+          "name": "Wade Baldwin IV",
+          "rawName": "BALDWIN IV, WADE",
+          "slug": "wade-baldwin-iv",
+          "dorsal": "2"
+        },
+        {
+          "id": "P002968",
+          "name": "Sertac Sanli",
+          "rawName": "SANLI, SERTAC",
+          "slug": "sertac-sanli",
+          "dorsal": "5"
+        },
+        {
+          "id": "P014168",
+          "name": "Braxton Key",
+          "rawName": "KEY, BRAXTON",
+          "slug": "braxton-key",
+          "dorsal": "12"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        }
+      ],
+      "names": [
+        "Shane Larkin",
+        "Wade Baldwin IV",
+        "Sertac Sanli",
+        "Braxton Key",
+        "Shavon Shields"
+      ],
+      "count": 1,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P014124",
+          "name": "Talen Horton Tucker",
+          "rawName": "HORTON TUCKER, TALEN",
+          "slug": "talen-horton-tucker",
+          "dorsal": "8"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        },
+        {
+          "id": "P006896",
+          "name": "Ignas Sargiunas",
+          "rawName": "SARGIUNAS, IGNAS",
+          "slug": "ignas-sargiunas",
+          "dorsal": "43"
+        }
+      ],
+      "names": [
+        "Talen Horton Tucker",
+        "Dwight Powell",
+        "Will Clyburn",
+        "Shavon Shields",
+        "Ignas Sargiunas"
+      ],
+      "count": 1,
+      "sameAsToday": false
+    },
+    {
+      "starters": [
+        {
+          "id": "P009863",
+          "name": "Wade Baldwin IV",
+          "rawName": "BALDWIN IV, WADE",
+          "slug": "wade-baldwin-iv",
+          "dorsal": "2"
+        },
+        {
+          "id": "P015405",
+          "name": "Dwight Powell",
+          "rawName": "POWELL, DWIGHT",
+          "slug": "dwight-powell",
+          "dorsal": "16"
+        },
+        {
+          "id": "P004888",
+          "name": "Will Clyburn",
+          "rawName": "CLYBURN, WILL",
+          "slug": "will-clyburn",
+          "dorsal": "21"
+        },
+        {
+          "id": "P007831",
+          "name": "Shavon Shields",
+          "rawName": "SHIELDS, SHAVON",
+          "slug": "shavon-shields",
+          "dorsal": "31"
+        },
+        {
+          "id": "P006896",
+          "name": "Ignas Sargiunas",
+          "rawName": "SARGIUNAS, IGNAS",
+          "slug": "ignas-sargiunas",
+          "dorsal": "43"
+        }
+      ],
+      "names": [
+        "Wade Baldwin IV",
+        "Dwight Powell",
+        "Will Clyburn",
+        "Shavon Shields",
+        "Ignas Sargiunas"
+      ],
+      "count": 1,
+      "sameAsToday": false
+    }
+  ],
+  "roster": {
+    "today": [
+      {
+        "id": "P013506",
+        "name": "Marcus Bingham",
+        "slug": "marcus-bingham",
+        "dorsal": "1",
+        "starter": true,
+        "dnp": false,
+        "minutes": "16:07"
+      },
+      {
+        "id": "P009863",
+        "name": "Wade Baldwin IV",
+        "slug": "wade-baldwin-iv",
+        "dorsal": "2",
+        "starter": true,
+        "dnp": false,
+        "minutes": "20:00"
+      },
+      {
+        "id": "P014124",
+        "name": "Talen Horton Tucker",
+        "slug": "talen-horton-tucker",
+        "dorsal": "8",
+        "starter": false,
+        "dnp": false,
+        "minutes": "16:39"
+      },
+      {
+        "id": "P014733",
+        "name": "Johnny Juzang",
+        "slug": "johnny-juzang",
+        "dorsal": "9",
+        "starter": false,
+        "dnp": false,
+        "minutes": "12:23"
+      },
+      {
+        "id": "P002969",
+        "name": "Melih Mahmutoglu",
+        "slug": "melih-mahmutoglu",
+        "dorsal": "10",
+        "starter": false,
+        "dnp": true,
+        "minutes": "DNP"
+      },
+      {
+        "id": "P013367",
+        "name": "Trent Forrest",
+        "slug": "trent-forrest",
+        "dorsal": "11",
+        "starter": false,
+        "dnp": false,
+        "minutes": "18:53"
+      },
+      {
+        "id": "P014168",
+        "name": "Braxton Key",
+        "slug": "braxton-key",
+        "dorsal": "12",
+        "starter": false,
+        "dnp": true,
+        "minutes": "DNP"
+      },
+      {
+        "id": "P015405",
+        "name": "Dwight Powell",
+        "slug": "dwight-powell",
+        "dorsal": "16",
+        "starter": false,
+        "dnp": false,
+        "minutes": "23:53"
+      },
+      {
+        "id": "P007929",
+        "name": "Onuralp Bitim",
+        "slug": "onuralp-bitim",
+        "dorsal": "17",
+        "starter": false,
+        "dnp": false,
+        "minutes": "11:26"
+      },
+      {
+        "id": "P004888",
+        "name": "Will Clyburn",
+        "slug": "will-clyburn",
+        "dorsal": "21",
+        "starter": true,
+        "dnp": false,
+        "minutes": "29:38"
+      },
+      {
+        "id": "P007831",
+        "name": "Shavon Shields",
+        "slug": "shavon-shields",
+        "dorsal": "31",
+        "starter": true,
+        "dnp": false,
+        "minutes": "28:09"
+      },
+      {
+        "id": "P006896",
+        "name": "Ignas Sargiunas",
+        "slug": "ignas-sargiunas",
+        "dorsal": "43",
+        "starter": true,
+        "dnp": false,
+        "minutes": "22:52"
+      }
+    ],
+    "absent": [
+      {
+        "id": "P007200",
+        "name": "Shane Larkin",
+        "slug": "shane-larkin",
+        "status": "kadroda yok"
+      },
+      {
+        "id": "P002968",
+        "name": "Sertac Sanli",
+        "slug": "sertac-sanli",
+        "status": "kadroda yok"
+      },
+      {
+        "id": "P002849",
+        "name": "Nicolo Melli",
+        "slug": "nicolo-melli",
+        "status": "kadroda yok"
+      }
+    ],
+    "dnp": [
+      {
+        "id": "P002969",
+        "name": "Melih Mahmutoglu",
+        "slug": "melih-mahmutoglu",
+        "status": "DNP"
+      },
+      {
+        "id": "P014168",
+        "name": "Braxton Key",
+        "slug": "braxton-key",
+        "status": "DNP"
+      }
+    ]
+  },
+  "shots": [
+    {
+      "x": -181,
+      "y": 25,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Ignas Sargiunas",
+      "playerId": "P006896",
+      "minute": 1
+    },
+    {
+      "x": -181,
+      "y": 784,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 3
+    },
+    {
+      "x": 313,
+      "y": -18,
+      "made": false,
+      "pts": 2,
+      "zone": "midRange",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 3
+    },
+    {
+      "x": -163,
+      "y": 81,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 3
+    },
+    {
+      "x": 671,
+      "y": 31,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Ignas Sargiunas",
+      "playerId": "P006896",
+      "minute": 4
+    },
+    {
+      "x": 69,
+      "y": 81,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 4
+    },
+    {
+      "x": 602,
+      "y": 464,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 6
+    },
+    {
+      "x": 514,
+      "y": 495,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 6
+    },
+    {
+      "x": 614,
+      "y": 407,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 6
+    },
+    {
+      "x": 94,
+      "y": 50,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 7
+    },
+    {
+      "x": -671,
+      "y": 213,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 7
+    },
+    {
+      "x": -18,
+      "y": 489,
+      "made": true,
+      "pts": 2,
+      "zone": "midRange",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 8
+    },
+    {
+      "x": -37,
+      "y": 897,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 10
+    },
+    {
+      "x": -545,
+      "y": 533,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Johnny Juzang",
+      "playerId": "P014733",
+      "minute": 11
+    },
+    {
+      "x": 690,
+      "y": 94,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Johnny Juzang",
+      "playerId": "P014733",
+      "minute": 12
+    },
+    {
+      "x": 470,
+      "y": 533,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 12
+    },
+    {
+      "x": -43,
+      "y": 12,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Marcus Bingham",
+      "playerId": "P013506",
+      "minute": 13
+    },
+    {
+      "x": 376,
+      "y": 232,
+      "made": false,
+      "pts": 2,
+      "zone": "midRange",
+      "player": "Trent Forrest",
+      "playerId": "P013367",
+      "minute": 13
+    },
+    {
+      "x": 94,
+      "y": 138,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Trent Forrest",
+      "playerId": "P013367",
+      "minute": 14
+    },
+    {
+      "x": 357,
+      "y": 652,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Onuralp Bitim",
+      "playerId": "P007929",
+      "minute": 15
+    },
+    {
+      "x": 457,
+      "y": 25,
+      "made": false,
+      "pts": 2,
+      "zone": "midRange",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 15
+    },
+    {
+      "x": -112,
+      "y": 752,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 15
+    },
+    {
+      "x": 552,
+      "y": 577,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Onuralp Bitim",
+      "playerId": "P007929",
+      "minute": 16
+    },
+    {
+      "x": -131,
+      "y": 62,
+      "made": false,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 16
+    },
+    {
+      "x": -125,
+      "y": 112,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Dwight Powell",
+      "playerId": "P015405",
+      "minute": 16
+    },
+    {
+      "x": -219,
+      "y": -18,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Ignas Sargiunas",
+      "playerId": "P006896",
+      "minute": 17
+    },
+    {
+      "x": 100,
+      "y": 69,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 18
+    },
+    {
+      "x": 464,
+      "y": 106,
+      "made": false,
+      "pts": 2,
+      "zone": "midRange",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 18
+    },
+    {
+      "x": 426,
+      "y": 589,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 19
+    },
+    {
+      "x": -169,
+      "y": 94,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Trent Forrest",
+      "playerId": "P013367",
+      "minute": 19
+    },
+    {
+      "x": -81,
+      "y": 131,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Marcus Bingham",
+      "playerId": "P013506",
+      "minute": 19
+    },
+    {
+      "x": -125,
+      "y": 69,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 20
+    },
+    {
+      "x": -263,
+      "y": 1022,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Dwight Powell",
+      "playerId": "P015405",
+      "minute": 20
+    },
+    {
+      "x": 112,
+      "y": 106,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 21
+    },
+    {
+      "x": 81,
+      "y": 765,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 23
+    },
+    {
+      "x": 0,
+      "y": 25,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 24
+    },
+    {
+      "x": -150,
+      "y": -6,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 25
+    },
+    {
+      "x": 12,
+      "y": 25,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Dwight Powell",
+      "playerId": "P015405",
+      "minute": 25
+    },
+    {
+      "x": -495,
+      "y": 533,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 26
+    },
+    {
+      "x": 583,
+      "y": 401,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 27
+    },
+    {
+      "x": 156,
+      "y": 94,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 27
+    },
+    {
+      "x": 12,
+      "y": 12,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Marcus Bingham",
+      "playerId": "P013506",
+      "minute": 27
+    },
+    {
+      "x": -87,
+      "y": 94,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Marcus Bingham",
+      "playerId": "P013506",
+      "minute": 28
+    },
+    {
+      "x": -476,
+      "y": 577,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 30
+    },
+    {
+      "x": -163,
+      "y": 94,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 30
+    },
+    {
+      "x": 175,
+      "y": 138,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Johnny Juzang",
+      "playerId": "P014733",
+      "minute": 31
+    },
+    {
+      "x": -100,
+      "y": 138,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Trent Forrest",
+      "playerId": "P013367",
+      "minute": 33
+    },
+    {
+      "x": 633,
+      "y": 376,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 34
+    },
+    {
+      "x": 426,
+      "y": 370,
+      "made": false,
+      "pts": 2,
+      "zone": "midRange",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 35
+    },
+    {
+      "x": -395,
+      "y": 652,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 35
+    },
+    {
+      "x": -144,
+      "y": 690,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 35
+    },
+    {
+      "x": -125,
+      "y": 131,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 36
+    },
+    {
+      "x": 495,
+      "y": 614,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 36
+    },
+    {
+      "x": 150,
+      "y": 163,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 37
+    },
+    {
+      "x": 282,
+      "y": 708,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 39
+    },
+    {
+      "x": -589,
+      "y": 370,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 40
+    },
+    {
+      "x": 175,
+      "y": 43,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Trent Forrest",
+      "playerId": "P013367",
+      "minute": 40
+    }
+  ],
+  "zones": [
+    {
+      "zone": "rim",
+      "label": "Rim",
+      "game": {
+        "fgm": 9,
+        "fga": 10,
+        "fgPct": 90.0,
+        "freqPct": 17.54
+      },
+      "season": {
+        "fgm": 220,
+        "fga": 297,
+        "fgPct": 74.07,
+        "freqPct": 24.38
+      },
+      "deltaFgPct": 15.93
+    },
+    {
+      "zone": "paint",
+      "label": "Paint",
+      "game": {
+        "fgm": 8,
+        "fga": 16,
+        "fgPct": 50.0,
+        "freqPct": 28.07
+      },
+      "season": {
+        "fgm": 95,
+        "fga": 241,
+        "fgPct": 39.42,
+        "freqPct": 19.79
+      },
+      "deltaFgPct": 10.58
+    },
+    {
+      "zone": "midRange",
+      "label": "Mid-Range",
+      "game": {
+        "fgm": 1,
+        "fga": 6,
+        "fgPct": 16.67,
+        "freqPct": 10.53
+      },
+      "season": {
+        "fgm": 57,
+        "fga": 128,
+        "fgPct": 44.53,
+        "freqPct": 10.51
+      },
+      "deltaFgPct": -27.86
+    },
+    {
+      "zone": "three",
+      "label": "3P",
+      "game": {
+        "fgm": 6,
+        "fga": 25,
+        "fgPct": 24.0,
+        "freqPct": 43.86
+      },
+      "season": {
+        "fgm": 193,
+        "fga": 552,
+        "fgPct": 34.96,
+        "freqPct": 45.32
+      },
+      "deltaFgPct": -10.96
+    }
+  ],
+  "timeline": [
+    {
+      "t": 19,
+      "q": "Q1",
+      "clock": "09:41",
+      "fb": 0,
+      "opp": 2,
+      "margin": -2
+    },
+    {
+      "t": 35,
+      "q": "Q1",
+      "clock": "09:25",
+      "fb": 2,
+      "opp": 2,
+      "margin": 0
+    },
+    {
+      "t": 167,
+      "q": "Q1",
+      "clock": "07:13",
+      "fb": 4,
+      "opp": 2,
+      "margin": 2
+    },
+    {
+      "t": 189,
+      "q": "Q1",
+      "clock": "06:51",
+      "fb": 4,
+      "opp": 4,
+      "margin": 0
+    },
+    {
+      "t": 189,
+      "q": "Q1",
+      "clock": "06:51",
+      "fb": 4,
+      "opp": 5,
+      "margin": -1
+    },
+    {
+      "t": 224,
+      "q": "Q1",
+      "clock": "06:16",
+      "fb": 4,
+      "opp": 7,
+      "margin": -3
+    },
+    {
+      "t": 236,
+      "q": "Q1",
+      "clock": "06:04",
+      "fb": 6,
+      "opp": 7,
+      "margin": -1
+    },
+    {
+      "t": 256,
+      "q": "Q1",
+      "clock": "05:44",
+      "fb": 6,
+      "opp": 9,
+      "margin": -3
+    },
+    {
+      "t": 270,
+      "q": "Q1",
+      "clock": "05:30",
+      "fb": 7,
+      "opp": 9,
+      "margin": -2
+    },
+    {
+      "t": 270,
+      "q": "Q1",
+      "clock": "05:30",
+      "fb": 8,
+      "opp": 9,
+      "margin": -1
+    },
+    {
+      "t": 351,
+      "q": "Q1",
+      "clock": "04:09",
+      "fb": 8,
+      "opp": 11,
+      "margin": -3
+    },
+    {
+      "t": 384,
+      "q": "Q1",
+      "clock": "03:36",
+      "fb": 10,
+      "opp": 11,
+      "margin": -1
+    },
+    {
+      "t": 426,
+      "q": "Q1",
+      "clock": "02:54",
+      "fb": 10,
+      "opp": 13,
+      "margin": -3
+    },
+    {
+      "t": 432,
+      "q": "Q1",
+      "clock": "02:48",
+      "fb": 11,
+      "opp": 13,
+      "margin": -2
+    },
+    {
+      "t": 432,
+      "q": "Q1",
+      "clock": "02:48",
+      "fb": 12,
+      "opp": 13,
+      "margin": -1
+    },
+    {
+      "t": 456,
+      "q": "Q1",
+      "clock": "02:24",
+      "fb": 12,
+      "opp": 15,
+      "margin": -3
+    },
+    {
+      "t": 476,
+      "q": "Q1",
+      "clock": "02:04",
+      "fb": 14,
+      "opp": 15,
+      "margin": -1
+    },
+    {
+      "t": 525,
+      "q": "Q1",
+      "clock": "01:15",
+      "fb": 14,
+      "opp": 18,
+      "margin": -4
+    },
+    {
+      "t": 571,
+      "q": "Q1",
+      "clock": "00:29",
+      "fb": 15,
+      "opp": 18,
+      "margin": -3
+    },
+    {
+      "t": 571,
+      "q": "Q1",
+      "clock": "00:29",
+      "fb": 16,
+      "opp": 18,
+      "margin": -2
+    },
+    {
+      "t": 592,
+      "q": "Q1",
+      "clock": "00:08",
+      "fb": 16,
+      "opp": 19,
+      "margin": -3
+    },
+    {
+      "t": 592,
+      "q": "Q1",
+      "clock": "00:08",
+      "fb": 16,
+      "opp": 20,
+      "margin": -4
+    },
+    {
+      "t": 705,
+      "q": "Q2",
+      "clock": "08:15",
+      "fb": 19,
+      "opp": 20,
+      "margin": -1
+    },
+    {
+      "t": 741,
+      "q": "Q2",
+      "clock": "07:39",
+      "fb": 21,
+      "opp": 20,
+      "margin": 1
+    },
+    {
+      "t": 755,
+      "q": "Q2",
+      "clock": "07:25",
+      "fb": 21,
+      "opp": 21,
+      "margin": 0
+    },
+    {
+      "t": 755,
+      "q": "Q2",
+      "clock": "07:25",
+      "fb": 21,
+      "opp": 22,
+      "margin": -1
+    },
+    {
+      "t": 755,
+      "q": "Q2",
+      "clock": "07:25",
+      "fb": 21,
+      "opp": 23,
+      "margin": -2
+    },
+    {
+      "t": 791,
+      "q": "Q2",
+      "clock": "06:49",
+      "fb": 21,
+      "opp": 25,
+      "margin": -4
+    },
+    {
+      "t": 807,
+      "q": "Q2",
+      "clock": "06:33",
+      "fb": 23,
+      "opp": 25,
+      "margin": -2
+    },
+    {
+      "t": 848,
+      "q": "Q2",
+      "clock": "05:52",
+      "fb": 26,
+      "opp": 25,
+      "margin": 1
+    },
+    {
+      "t": 946,
+      "q": "Q2",
+      "clock": "04:14",
+      "fb": 28,
+      "opp": 25,
+      "margin": 3
+    },
+    {
+      "t": 1002,
+      "q": "Q2",
+      "clock": "03:18",
+      "fb": 28,
+      "opp": 27,
+      "margin": 1
+    },
+    {
+      "t": 1026,
+      "q": "Q2",
+      "clock": "02:54",
+      "fb": 30,
+      "opp": 27,
+      "margin": 3
+    },
+    {
+      "t": 1128,
+      "q": "Q2",
+      "clock": "01:12",
+      "fb": 32,
+      "opp": 27,
+      "margin": 5
+    },
+    {
+      "t": 1175,
+      "q": "Q2",
+      "clock": "00:25",
+      "fb": 34,
+      "opp": 27,
+      "margin": 7
+    },
+    {
+      "t": 1215,
+      "q": "Q3",
+      "clock": "09:45",
+      "fb": 36,
+      "opp": 27,
+      "margin": 9
+    },
+    {
+      "t": 1261,
+      "q": "Q3",
+      "clock": "08:59",
+      "fb": 37,
+      "opp": 27,
+      "margin": 10
+    },
+    {
+      "t": 1261,
+      "q": "Q3",
+      "clock": "08:59",
+      "fb": 38,
+      "opp": 27,
+      "margin": 11
+    },
+    {
+      "t": 1283,
+      "q": "Q3",
+      "clock": "08:37",
+      "fb": 38,
+      "opp": 29,
+      "margin": 9
+    },
+    {
+      "t": 1325,
+      "q": "Q3",
+      "clock": "07:55",
+      "fb": 41,
+      "opp": 29,
+      "margin": 12
+    },
+    {
+      "t": 1385,
+      "q": "Q3",
+      "clock": "06:55",
+      "fb": 41,
+      "opp": 30,
+      "margin": 11
+    },
+    {
+      "t": 1385,
+      "q": "Q3",
+      "clock": "06:55",
+      "fb": 41,
+      "opp": 31,
+      "margin": 10
+    },
+    {
+      "t": 1398,
+      "q": "Q3",
+      "clock": "06:42",
+      "fb": 41,
+      "opp": 32,
+      "margin": 9
+    },
+    {
+      "t": 1398,
+      "q": "Q3",
+      "clock": "06:42",
+      "fb": 41,
+      "opp": 33,
+      "margin": 8
+    },
+    {
+      "t": 1419,
+      "q": "Q3",
+      "clock": "06:21",
+      "fb": 43,
+      "opp": 33,
+      "margin": 10
+    },
+    {
+      "t": 1455,
+      "q": "Q3",
+      "clock": "05:45",
+      "fb": 44,
+      "opp": 33,
+      "margin": 11
+    },
+    {
+      "t": 1487,
+      "q": "Q3",
+      "clock": "05:13",
+      "fb": 46,
+      "opp": 33,
+      "margin": 13
+    },
+    {
+      "t": 1487,
+      "q": "Q3",
+      "clock": "05:14",
+      "fb": 46,
+      "opp": 34,
+      "margin": 12
+    },
+    {
+      "t": 1498,
+      "q": "Q3",
+      "clock": "05:02",
+      "fb": 46,
+      "opp": 36,
+      "margin": 10
+    },
+    {
+      "t": 1539,
+      "q": "Q3",
+      "clock": "04:21",
+      "fb": 47,
+      "opp": 36,
+      "margin": 11
+    },
+    {
+      "t": 1539,
+      "q": "Q3",
+      "clock": "04:21",
+      "fb": 48,
+      "opp": 36,
+      "margin": 12
+    },
+    {
+      "t": 1552,
+      "q": "Q3",
+      "clock": "04:08",
+      "fb": 48,
+      "opp": 39,
+      "margin": 9
+    },
+    {
+      "t": 1571,
+      "q": "Q3",
+      "clock": "03:49",
+      "fb": 51,
+      "opp": 39,
+      "margin": 12
+    },
+    {
+      "t": 1595,
+      "q": "Q3",
+      "clock": "03:25",
+      "fb": 53,
+      "opp": 39,
+      "margin": 14
+    },
+    {
+      "t": 1618,
+      "q": "Q3",
+      "clock": "03:02",
+      "fb": 53,
+      "opp": 42,
+      "margin": 11
+    },
+    {
+      "t": 1640,
+      "q": "Q3",
+      "clock": "02:40",
+      "fb": 55,
+      "opp": 42,
+      "margin": 13
+    },
+    {
+      "t": 1640,
+      "q": "Q3",
+      "clock": "02:40",
+      "fb": 56,
+      "opp": 42,
+      "margin": 14
+    },
+    {
+      "t": 1664,
+      "q": "Q3",
+      "clock": "02:16",
+      "fb": 56,
+      "opp": 44,
+      "margin": 12
+    },
+    {
+      "t": 1680,
+      "q": "Q3",
+      "clock": "02:00",
+      "fb": 56,
+      "opp": 46,
+      "margin": 10
+    },
+    {
+      "t": 1711,
+      "q": "Q3",
+      "clock": "01:29",
+      "fb": 57,
+      "opp": 46,
+      "margin": 11
+    },
+    {
+      "t": 1711,
+      "q": "Q3",
+      "clock": "01:29",
+      "fb": 58,
+      "opp": 46,
+      "margin": 12
+    },
+    {
+      "t": 1725,
+      "q": "Q3",
+      "clock": "01:15",
+      "fb": 58,
+      "opp": 49,
+      "margin": 9
+    },
+    {
+      "t": 1744,
+      "q": "Q3",
+      "clock": "00:56",
+      "fb": 59,
+      "opp": 49,
+      "margin": 10
+    },
+    {
+      "t": 1744,
+      "q": "Q3",
+      "clock": "00:56",
+      "fb": 60,
+      "opp": 49,
+      "margin": 11
+    },
+    {
+      "t": 1763,
+      "q": "Q3",
+      "clock": "00:37",
+      "fb": 60,
+      "opp": 50,
+      "margin": 10
+    },
+    {
+      "t": 1763,
+      "q": "Q3",
+      "clock": "00:37",
+      "fb": 60,
+      "opp": 51,
+      "margin": 9
+    },
+    {
+      "t": 1776,
+      "q": "Q3",
+      "clock": "00:24",
+      "fb": 63,
+      "opp": 51,
+      "margin": 12
+    },
+    {
+      "t": 1792,
+      "q": "Q3",
+      "clock": "00:08",
+      "fb": 63,
+      "opp": 52,
+      "margin": 11
+    },
+    {
+      "t": 1817,
+      "q": "Q4",
+      "clock": "09:43",
+      "fb": 63,
+      "opp": 55,
+      "margin": 8
+    },
+    {
+      "t": 1925,
+      "q": "Q4",
+      "clock": "07:55",
+      "fb": 65,
+      "opp": 55,
+      "margin": 10
+    },
+    {
+      "t": 1947,
+      "q": "Q4",
+      "clock": "07:33",
+      "fb": 65,
+      "opp": 57,
+      "margin": 8
+    },
+    {
+      "t": 1966,
+      "q": "Q4",
+      "clock": "07:15",
+      "fb": 65,
+      "opp": 58,
+      "margin": 7
+    },
+    {
+      "t": 1966,
+      "q": "Q4",
+      "clock": "07:15",
+      "fb": 65,
+      "opp": 59,
+      "margin": 6
+    },
+    {
+      "t": 2015,
+      "q": "Q4",
+      "clock": "06:25",
+      "fb": 68,
+      "opp": 59,
+      "margin": 9
+    },
+    {
+      "t": 2121,
+      "q": "Q4",
+      "clock": "04:39",
+      "fb": 68,
+      "opp": 60,
+      "margin": 8
+    },
+    {
+      "t": 2164,
+      "q": "Q4",
+      "clock": "03:56",
+      "fb": 68,
+      "opp": 62,
+      "margin": 6
+    },
+    {
+      "t": 2200,
+      "q": "Q4",
+      "clock": "03:20",
+      "fb": 69,
+      "opp": 62,
+      "margin": 7
+    },
+    {
+      "t": 2221,
+      "q": "Q4",
+      "clock": "02:59",
+      "fb": 69,
+      "opp": 65,
+      "margin": 4
+    },
+    {
+      "t": 2232,
+      "q": "Q4",
+      "clock": "02:48",
+      "fb": 70,
+      "opp": 65,
+      "margin": 5
+    },
+    {
+      "t": 2232,
+      "q": "Q4",
+      "clock": "02:48",
+      "fb": 71,
+      "opp": 65,
+      "margin": 6
+    },
+    {
+      "t": 2250,
+      "q": "Q4",
+      "clock": "02:30",
+      "fb": 71,
+      "opp": 67,
+      "margin": 4
+    },
+    {
+      "t": 2270,
+      "q": "Q4",
+      "clock": "02:10",
+      "fb": 72,
+      "opp": 67,
+      "margin": 5
+    },
+    {
+      "t": 2270,
+      "q": "Q4",
+      "clock": "02:10",
+      "fb": 73,
+      "opp": 67,
+      "margin": 6
+    },
+    {
+      "t": 2331,
+      "q": "Q4",
+      "clock": "01:09",
+      "fb": 73,
+      "opp": 68,
+      "margin": 5
+    },
+    {
+      "t": 2331,
+      "q": "Q4",
+      "clock": "01:09",
+      "fb": 73,
+      "opp": 69,
+      "margin": 4
+    },
+    {
+      "t": 2353,
+      "q": "Q4",
+      "clock": "00:47",
+      "fb": 74,
+      "opp": 69,
+      "margin": 5
+    },
+    {
+      "t": 2383,
+      "q": "Q4",
+      "clock": "00:17",
+      "fb": 76,
+      "opp": 69,
+      "margin": 7
+    },
+    {
+      "t": 2399,
+      "q": "Q4",
+      "clock": "00:01",
+      "fb": 76,
+      "opp": 72,
+      "margin": 4
+    }
+  ],
+  "runs": [
+    {
+      "team": "Fenerbahçe",
+      "side": "ULK",
+      "pts": 10,
+      "fromScore": "28-27",
+      "toScore": "38-27",
+      "q": "Q3",
+      "clock": "08:59",
+      "t": 1261
+    },
+    {
+      "team": "Fenerbahçe",
+      "side": "ULK",
+      "pts": 7,
+      "fromScore": "21-25",
+      "toScore": "28-25",
+      "q": "Q2",
+      "clock": "04:14",
+      "t": 946
+    }
+  ],
+  "rates": {
+    "pts": 76,
+    "oppPts": 72,
+    "margin": 4,
+    "min": 40.0,
+    "poss": 65.44,
+    "oppPoss": 66.12,
+    "ortg": 116.14,
+    "drtg": 108.89,
+    "netRtg": 7.25,
+    "pace": 65.78,
+    "efgPct": 47.37,
+    "tsPct": 55.52,
+    "tovPct": 15.28,
+    "orbPct": 40.62,
+    "ftr": 45.61,
+    "threePar": 43.86,
+    "astRate": 45.83,
+    "fgPct": 42.11,
+    "fg3Pct": 24.0,
+    "ftPct": 84.62,
+    "oppEfgPct": 47.32,
+    "oppTsPct": 54.45,
+    "oppTovPct": 18.15,
+    "oppOrbPct": 34.29,
+    "oppFtr": 41.07,
+    "oppThreePar": 53.57,
+    "oppAstRate": 56.52,
+    "fgm": 24,
+    "fga": 57,
+    "fg3m": 6,
+    "fg3a": 25,
+    "ftm": 22,
+    "fta": 26,
+    "ast": 11,
+    "tov": 10,
+    "orb": 13,
+    "drb": 23
+  },
+  "seasonAverages": {
+    "pace": 73.96,
+    "ortg": 114.77,
+    "drtg": 104.61,
+    "netRtg": 10.16,
+    "efgPct": 54.38,
+    "tsPct": 58.75,
+    "tovPct": 17.96,
+    "orbPct": 33.51,
+    "ftr": 31.77,
+    "threePar": 45.46,
+    "astRate": 59.75,
+    "oppEfgPct": 48.48,
+    "oppTovPct": 17.45,
+    "oppOrbPct": 30.86,
+    "oppFtr": 32.83,
+    "oppTsPct": 53.14,
+    "pts": 85.47,
+    "oppPts": 78.21,
+    "margin": 7.26,
+    "q1Pts": 22.32,
+    "q2Pts": 18.95,
+    "q3Pts": 22.16,
+    "q4Pts": 21.16,
+    "oppQ1Pts": 18.84,
+    "oppQ2Pts": 19.68,
+    "oppQ3Pts": 18.11,
+    "oppQ4Pts": 20.58,
+    "starterPts": 44.95,
+    "benchPts": 40.53,
+    "starterPm": 4.89,
+    "benchPm": 1.82,
+    "starterMin": 104.11,
+    "benchMin": 97.21
+  }
+}

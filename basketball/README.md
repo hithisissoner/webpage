@@ -6,7 +6,8 @@ Fenerbahce Tarfin 2026-27 EuroLeague pages live under `/basketball/`. The public
 
 - `raw/`: official EuroLeague crawl. `games.json`, `people.json`, and one `boxscore`, `pbp`, and `points` JSON per game (`game_<code>_boxscore.json`, `game_<code>_pbp.json`, `game_<code>_points.json`).
 - `history/`: lightweight round snapshots such as `after-r19.json`. Each file stores team record, ORtg, DRtg, Net Rating, Pace, Four Factors, Clutch, and player GP/MIN/PPG/TS%/eFG%/USG%/AST%/TOV%/On-Off NetRtg/PIE/RAPM.
-- `scripts/`: rebuild tools. `build_stats.py` writes `data.json`. `build_wins_losses.py` writes `wins_losses_analysis.json`. `build_snapshot.py` writes `history/after-rN.json`. `narratives.json` holds the Turkish win/loss writeups.
+- `scripts/`: rebuild tools. `build_stats.py` writes `data.json`. `build_wins_losses.py` writes `wins_losses_analysis.json`. `build_snapshot.py` writes `history/after-rN.json`. `build_game_compare.py --gamecode 193` writes `games/r20-panathinaikos/data.json`. `narratives.json` holds the Turkish win/loss writeups.
+- `games/r20-panathinaikos/`: Round 20 game comparison page. The public page reads `data.json`.
 - `players/`: optimized WebP headshots used by the pages.
 - `data.json`: season dashboard payload for `/basketball/`.
 - `wins_losses_analysis.json`: forensic payload for `/basketball/wins/` and `/basketball/losses/`.
@@ -23,7 +24,10 @@ From `basketball/scripts/`:
 python3 build_stats.py
 python3 build_wins_losses.py
 python3 build_snapshot.py
+python3 build_game_compare.py --gamecode 193 --refresh
 ```
+
+The Round 20 comparison page is rebuilt with `python3 build_game_compare.py --gamecode 193 --refresh`. `--refresh` re-downloads that game's boxscore, play-by-play, and shot files. The script works on a live snapshot and on the final boxscore.
 
 `build_stats.py` reuses cached raw JSON and fetches only missing games, roster, boxscore, play-by-play, and shot files. Use `python3 build_stats.py --refresh` to re-download the full crawl.
 

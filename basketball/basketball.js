@@ -785,6 +785,15 @@
     }).catch(function (err) {
       els.status.textContent = "Veri yüklenemedi: " + err.message;
     });
+    var lastScore = document.getElementById("last-game-score");
+    if (lastScore) {
+      fetch("/basketball/games/r20-panathinaikos/data.json").then(function (res) {
+        return res.ok ? res.json() : null;
+      }).then(function (game) {
+        if (!game || !game.meta) return;
+        lastScore.textContent = game.meta.scoreFb + "-" + game.meta.scoreOpp;
+      }).catch(function () {});
+    }
   }
 
   boot();
