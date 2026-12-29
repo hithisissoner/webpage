@@ -141,7 +141,21 @@
     "M": entry("Mağlubiyet", "Eşik tablosunda kaybedilen maç sayısıdır.", LOWER),
     "Galibiyet %": entry("Galibiyet yüzdesi", "O eşik gerçekleştiğinde kazanılan maçların oranıdır.", HIGHER),
     "Durum": entry("Eşik durumu", "Belirli bir istatistik eşiğinin tuttuğu maç grubudur. Örneğin DRtg 110 altında kalınan maçlar.", CONTEXT),
-    "Faktör": entry("Dört faktör ölçüsü", "eFG%, TOV%, ORB% veya FTr satırıdır. Takım ve rakip değerleri yan yana okunur.", CONTEXT)
+    "Faktör": entry("Dört faktör ölçüsü", "eFG%, TOV%, ORB% veya FTr satırıdır. Takım ve rakip değerleri yan yana okunur.", CONTEXT),
+    "Bu maç": entry("Bu maçın değeri", "Karşılaştırılan maçtaki ölçümdür. Canlı kesitte yalnızca oynanan süreye aittir.", CONTEXT),
+    "Sezon": entry("Sezon ortalaması", "Önceki 19 maçın ortalamasıdır. Canlı ilk yarı karşılaştırmasında aynı pencere kullanılır.", CONTEXT),
+    "Delta": entry("Maç eksi sezon farkı", "Bu maçın değeri ile sezon ortalaması arasındaki farktır. İşaret, ölçünün yönüne göre okunur.", CONTEXT),
+    "Sıra": entry("20 maç içindeki sıra", "Bu maçın, sezonun 20 maçı içindeki sırasıdır. 1 en iyi veya en yüksek değerdir.", HIGHER),
+    "Yüzdelik": entry("Yüzdelik dilim", "Bu maçtan daha kötü kalan maçların yüzdesidir. 100, örneklemin en iyi ucudur.", HIGHER),
+    "Asist oranı": entry("Asist oranı", "İsabetli saha içi şutların yüzde kaçının asistle geldiğidir.", HIGHER),
+    "İlk beş": entry("Maça başlayan beş", "Maçın başında sahada olan beş oyuncudur.", CONTEXT),
+    "Yedekler": entry("Yedek oyuncular", "Maça yedekten giren oyunculardır. Dakika, sayı ve artı eksi bu grup için toplanır.", CONTEXT),
+    "Rakip sayı": entry("Rakibin attığı sayı", "Rakibin ilgili çeyrekte veya maçta ürettiği sayıdır.", LOWER),
+    "Sayı": entry("Atılan sayı", "Takımın ilgili kesitte ürettiği sayıdır.", HIGHER),
+    "Hafta": entry("EuroLeague haftası", "Normal sezon hafta numarasıdır.", CONTEXT),
+    "DNP": entry("Oynamadı", "Oyuncu kadroda yer alır ancak henüz süre almamıştır.", CONTEXT),
+    "Ölçü": entry("Karşılaştırılan ölçü", "Bu maç ile sezon ortalamasının yan yana okunduğu istatistiktir.", CONTEXT),
+    "Maç farkı": entry("Maç farkı", "Bu kesitte atılan sayı ile yenilen sayı arasındaki farktır.", HIGHER)
   };
 
   var ALIASES = {
