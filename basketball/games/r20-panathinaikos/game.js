@@ -97,11 +97,11 @@
     var efg = d.comparisons.find(function (c) { return c.key === "efgPct"; }) || {};
     els.heroKpis.innerHTML = [
       kpi("Skor", ni(m.scoreFb) + "-" + ni(m.scoreOpp), "Sayı"),
+      kpi("Derece", (m.record && m.record.label) || "-", "Derece"),
       kpi("ORtg", n(d.rates.ortg, 1), "ORtg"),
       kpi("DRtg", n(d.rates.drtg, 1), "DRtg"),
       kpi("Pace", n(d.rates.pace, 1), "Pace"),
-      kpi("eFG%", pct(d.rates.efgPct), "eFG%"),
-      kpi("Sıra", (ortg.rank || "-") + "/20", "Sıra")
+      kpi("eFG%", pct(d.rates.efgPct), "eFG%")
     ].join("");
     if (live) {
       els.heroLede.textContent += " Maç bitince aynı sayfa maç sonu verisiyle güncellenir.";

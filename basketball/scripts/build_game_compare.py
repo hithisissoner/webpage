@@ -253,8 +253,62 @@ def quarter_scores_from_box(bs, ulk_name_hint=None):
     return fb, opp
 
 
+def play_types(events):
+    return [(ev.get("PLAYTYPE") or "").strip() for ev in (events or [])]
+
+
+def period_has_end(events):
+    types = play_types(events)
+    return "EG" in types or "EP" in types
+
+
+def last_period_clock(events):
+    clocks = []
+    for ev in events or []:
+        pt = (ev.get("PLAYTYPE") or "").strip()
+        if pt in ("EG", "EP"):
+            clocks.append(0)
+            continue
+        clk = parse_clock(ev.get("MARKERTIME"))
+        if clk is not None:
+            clocks.append(clk)
+    return min(clocks) if clocks else None
+
+
+def game_clock_finished(bs, pbp):
+    """True when regulation or the last overtime has ended, even if Live lags."""
+    extra = pbp.get("ExtraTime") or []
+    q4 = pbp.get("ForthQuarter") or []
+    fb_q, opp_q = quarter_scores_from_box(bs)
+    if extra:
+        if period_has_end(extra):
+            return True
+        clock = last_period_clock(extra)
+        return clock is not None and clock <= 1
+    if any(pt == "EG" for pt in play_types(q4)):
+        return True
+    if period_has_end(q4) and not extra:
+        # EP alone can appear before OT is appended; require a decided score or a late clock.
+        clock = last_period_clock(q4)
+        tied = (fb_q["Q1"] + fb_q["Q2"] + fb_q["Q3"] + fb_q["Q4"]) == (
+            opp_q["Q1"] + opp_q["Q2"] + opp_q["Q3"] + opp_q["Q4"]
+        )
+        if not tied:
+            return True
+        return clock is not None and clock <= 1 and not tied
+    clock = last_period_clock(q4)
+    scored = (fb_q["Q4"] + opp_q["Q4"]) > 0 or bool(q4)
+    if scored and clock is not None and clock <= 1:
+        total_fb = fb_q["Q1"] + fb_q["Q2"] + fb_q["Q3"] + fb_q["Q4"]
+        total_opp = opp_q["Q1"] + opp_q["Q2"] + opp_q["Q3"] + opp_q["Q4"]
+        if total_fb != total_opp:
+            return True
+    return False
+
+
 def detect_status(bs, pbp):
-    live = bool(bs.get("Live"))
+    live_flag = bool(bs.get("Live"))
+    finished = (not live_flag) or game_clock_finished(bs, pbp)
     fb_q, opp_q = quarter_scores_from_box(bs)
     q3_events = pbp.get("ThirdQuarter") or []
     q4_events = pbp.get("ForthQuarter") or []
@@ -264,7 +318,7 @@ def detect_status(bs, pbp):
     )
     actual_q = int(pbp.get("ActualQuarter") or 0)
 
-    if not live:
+    if finished:
         return {
             "live": False,
             "code": "final",
@@ -273,6 +327,7 @@ def detect_status(bs, pbp):
             "completedQuarters": 4 if (fb_q["Q4"] or opp_q["Q4"] or q4_events) else max(
                 1, actual_q or 4
             ),
+            "liveFlag": live_flag,
         }
 
     halftime = (
@@ -308,6 +363,7 @@ def detect_status(bs, pbp):
         "badge": "Canlı veri",
         "window": "live",
         "completedQuarters": completed,
+        "liveFlag": True,
     }
 
 
@@ -950,6 +1006,12 @@ def build_insights(game_rates, season_avgs, quarters, splits, status):
         ("astRate", game_rates["astRate"], season_avgs["astRate"], 1, "%", "Asist oranı"),
         ("oppQ2Pts", quarters["opp"].get("Q2", 0), season_avgs.get("oppQ2Pts", 0), 1, "", "Rakip Q2 sayısı"),
         ("q2Pts", quarters["fb"].get("Q2", 0), season_avgs.get("q2Pts", 0), 1, "", "Q2 sayısı"),
+        ("q3Pts", quarters["fb"].get("Q3", 0), season_avgs.get("q3Pts", 0), 1, "", "Q3 sayısı"),
+        ("q4Pts", quarters["fb"].get("Q4", 0), season_avgs.get("q4Pts", 0), 1, "", "Q4 sayısı"),
+        ("oppQ3Pts", quarters["opp"].get("Q3", 0), season_avgs.get("oppQ3Pts", 0), 1, "", "Rakip Q3 sayısı"),
+        ("oppQ4Pts", quarters["opp"].get("Q4", 0), season_avgs.get("oppQ4Pts", 0), 1, "", "Rakip Q4 sayısı"),
+        ("pts", game_rates["pts"], season_avgs.get("pts", 0), 1, "", "Sayı"),
+        ("margin", game_rates["margin"], season_avgs.get("margin", 0), 1, "", "Maç farkı"),
         ("oppEfgPct", game_rates["oppEfgPct"], season_avgs["oppEfgPct"], 1, "%", "Rakip eFG%"),
         ("benchPts", splits["bench"]["pts"], season_avgs["benchPts"], 1, "", "Yedek sayısı"),
         ("starterPts", splits["starters"]["pts"], season_avgs["starterPts"], 1, "", "İlk beş sayısı"),
@@ -957,9 +1019,11 @@ def build_insights(game_rates, season_avgs, quarters, splits, status):
         ("starterPm", splits["starters"]["plusMinus"], season_avgs["starterPm"], 1, "", "İlk beş +/-"),
     ]
     for key, gval, sval, digits, suffix, label in pairs:
-        if key.startswith("q3") or key.startswith("oppQ3") or key.startswith("q4") or key.startswith("oppQ4"):
-            continue
         if status["window"] == "firstHalf" and key in ("q3Pts", "q4Pts", "oppQ3Pts", "oppQ4Pts"):
+            continue
+        if status.get("live") and status.get("completedQuarters", 4) < 3 and key in ("q3Pts", "oppQ3Pts"):
+            continue
+        if status.get("live") and status.get("completedQuarters", 4) < 4 and key in ("q4Pts", "oppQ4Pts"):
             continue
         direction = "yüksek" if gval > sval else "düşük"
         text = (
@@ -1004,6 +1068,27 @@ def ensure_raw(sess, gc, refresh=False):
     fetch_json(sess, BOXSCORE_URL.format(gc=gc), os.path.join(RAW_DIR, f"game_{gc}_boxscore.json"), refresh)
     fetch_json(sess, PBP_URL.format(gc=gc), os.path.join(RAW_DIR, f"game_{gc}_pbp.json"), refresh)
     fetch_json(sess, POINTS_URL.format(gc=gc), os.path.join(RAW_DIR, f"game_{gc}_points.json"), refresh)
+
+
+def refresh_until_final(sess, gc, attempts=15, wait_s=60):
+    """Re-fetch a live game until Live flips or the last period has ended."""
+    import time
+
+    ensure_raw(sess, gc, refresh=True)
+    for i in range(attempts):
+        bs = load_json(os.path.join(RAW_DIR, f"game_{gc}_boxscore.json"))
+        pbp = load_json(os.path.join(RAW_DIR, f"game_{gc}_pbp.json"))
+        if (not bs.get("Live")) or game_clock_finished(bs, pbp):
+            return bs, pbp
+        if i == attempts - 1:
+            break
+        print(f"Live flag still true and game clock not finished; retry {i + 1}/{attempts - 1}")
+        time.sleep(wait_s)
+        ensure_raw(sess, gc, refresh=True)
+    return (
+        load_json(os.path.join(RAW_DIR, f"game_{gc}_boxscore.json")),
+        load_json(os.path.join(RAW_DIR, f"game_{gc}_pbp.json")),
+    )
 
 
 def analyze_one(gc, games_data, window, max_quarter=None, max_minute=None):
@@ -1186,10 +1271,12 @@ def build_payload(gamecode, refresh=False, out_dir=None):
     games_data = fetch_json(sess, GAMES_URL, os.path.join(RAW_DIR, "games.json"), refresh=False)
     people = fetch_json(sess, PEOPLE_URL, os.path.join(RAW_DIR, "people.json"), refresh=False)
     # Always refresh the target game when asked; otherwise fetch if missing.
-    ensure_raw(sess, gamecode, refresh=refresh)
     if refresh:
+        refresh_until_final(sess, gamecode)
         # Keep schedule current so a just-finished game can be marked played later.
         games_data = fetch_json(sess, GAMES_URL, os.path.join(RAW_DIR, "games.json"), refresh=True)
+    else:
+        ensure_raw(sess, gamecode, refresh=False)
 
     meta = game_meta(games_data, gamecode)
     if not meta:
@@ -1491,6 +1578,19 @@ def build_payload(gamecode, refresh=False, out_dir=None):
         prev_full, prev, current["players"], live_window=(prev_window == "firstHalf")
     )
 
+    prev_wins = sum(1 for g in prev_full if g["scoreFb"] > g["scoreOpp"])
+    prev_losses = len(prev_full) - prev_wins
+    record_wins = prev_wins
+    record_losses = prev_losses
+    result = None
+    if status["code"] == "final":
+        if current["scoreFb"] > current["scoreOpp"]:
+            record_wins += 1
+            result = "W"
+        elif current["scoreFb"] < current["scoreOpp"]:
+            record_losses += 1
+            result = "L"
+
     is_home = current["homeAway"] == "H"
     opp_name = current["opponent"]
     slug = page_slug(target_round, opp_name, current["opponentCode"])
@@ -1512,6 +1612,13 @@ def build_payload(gamecode, refresh=False, out_dir=None):
             "team": "Fenerbahçe Tarfin",
             "scoreFb": current["scoreFb"],
             "scoreOpp": current["scoreOpp"],
+            "result": result,
+            "record": {
+                "wins": record_wins,
+                "losses": record_losses,
+                "label": f"{record_wins}-{record_losses}",
+                "before": f"{prev_wins}-{prev_losses}",
+            },
             "status": status,
             "previousGames": len(prev),
             "sampleGames": len(prev) + 1,

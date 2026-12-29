@@ -11,248 +11,229 @@
     "opponentShort": "Panathinaikos",
     "opponentCode": "PAN",
     "team": "Fenerbahçe Tarfin",
-    "scoreFb": 34,
-    "scoreOpp": 27,
+    "scoreFb": 76,
+    "scoreOpp": 72,
+    "result": "W",
+    "record": {
+      "wins": 15,
+      "losses": 5,
+      "label": "15-5",
+      "before": "14-5"
+    },
     "status": {
-      "live": true,
-      "code": "halftime",
-      "badge": "Devre arası verisi",
-      "window": "firstHalf",
-      "completedQuarters": 2
+      "live": false,
+      "code": "final",
+      "badge": "Maç sonu",
+      "window": "full",
+      "completedQuarters": 4,
+      "liveFlag": false
     },
     "previousGames": 19,
     "sampleGames": 20,
-    "window": "firstHalf",
-    "generatedAt": "2026-12-29T18:55:10",
+    "window": "full",
+    "generatedAt": "2026-12-29T19:58:44",
     "slug": "r20-panathinaikos",
     "attendance": "12572"
   },
   "insights": [
-    "Yedek +/- 6,0, 19 maç ortalaması 1,4 (+4,6, daha yüksek).",
+    "İlk beş +/- 1,2, 19 maç ortalaması 4,9 (-3,7, daha düşük).",
     "Rakip Q2 sayısı 7,0, 19 maç ortalaması 19,7 (-12,7, daha düşük).",
-    "Asist oranı 23,1%, 19 maç ortalaması 61,5% (-38,4%, daha düşük).",
-    "TOV% 11,9%, 19 maç ortalaması 18,9% (-7,0%, daha düşük).",
-    "FTr 18,2%, 19 maç ortalaması 26,2% (-8,0%, daha düşük).",
-    "Yedek sayısı 14,0, 19 maç ortalaması 19,5 (-5,5, daha düşük).",
-    "DRtg 80,3, 19 maç ortalaması 104,0 (-23,7, daha düşük).",
-    "eFG% 42,4%, 19 maç ortalaması 54,6% (-12,1%, daha düşük).",
-    "İlk yarı karşılaştırması, önceki 19 maçın ilk yarı ortalamasına göredir."
+    "Yedek +/- 2,8, 19 maç ortalaması 1,8 (+1,0, daha yüksek).",
+    "Maç farkı 4,0, 19 maç ortalaması 7,3 (-3,3, daha düşük).",
+    "FTr 45,6%, 19 maç ortalaması 31,8% (+13,8%, daha yüksek).",
+    "Q4 sayısı 13,0, 19 maç ortalaması 21,2 (-8,2, daha düşük).",
+    "Yedek sayısı 25,0, 19 maç ortalaması 40,5 (-15,5, daha düşük).",
+    "Rakip Q3 sayısı 25,0, 19 maç ortalaması 18,1 (+6,9, daha yüksek)."
   ],
   "comparisons": [
     {
       "key": "pts",
       "label": "Sayı",
-      "game": 34,
-      "season": 41.26,
-      "delta": -7.3,
+      "game": 76,
+      "season": 85.47,
+      "delta": -9.5,
       "digits": 1,
       "suffix": "",
       "direction": "higher",
-      "rank": 17,
+      "rank": 13,
       "of": 20,
-      "percentile": 15.8
+      "percentile": 26.3
     },
     {
       "key": "oppPts",
       "label": "Yenilen sayı",
-      "game": 27,
-      "season": 38.53,
-      "delta": -11.5,
+      "game": 72,
+      "season": 78.21,
+      "delta": -6.2,
       "digits": 1,
       "suffix": "",
       "direction": "lower",
-      "rank": 2,
+      "rank": 8,
       "of": 20,
-      "percentile": 94.7
+      "percentile": 63.2
     },
     {
       "key": "margin",
       "label": "Maç farkı",
-      "game": 7,
-      "season": 2.74,
-      "delta": 4.3,
+      "game": 4,
+      "season": 7.26,
+      "delta": -3.3,
       "digits": 1,
       "suffix": "",
-      "direction": "higher",
-      "rank": 6,
-      "of": 20,
-      "percentile": 68.4
-    },
-    {
-      "key": "ortg",
-      "label": "ORtg",
-      "game": 101.07,
-      "season": 111.55,
-      "delta": -10.48,
-      "digits": 2,
-      "suffix": "",
-      "direction": "higher",
-      "rank": 16,
-      "of": 20,
-      "percentile": 21.1
-    },
-    {
-      "key": "drtg",
-      "label": "DRtg",
-      "game": 80.26,
-      "season": 103.95,
-      "delta": -23.69,
-      "digits": 2,
-      "suffix": "",
-      "direction": "lower",
-      "rank": 3,
-      "of": 20,
-      "percentile": 89.5
-    },
-    {
-      "key": "netRtg",
-      "label": "Net Rating",
-      "game": 20.81,
-      "season": 7.6,
-      "delta": 13.21,
-      "digits": 2,
-      "suffix": "",
-      "direction": "higher",
-      "rank": 6,
-      "of": 20,
-      "percentile": 73.7
-    },
-    {
-      "key": "pace",
-      "label": "Pace",
-      "game": 67.28,
-      "season": 73.99,
-      "delta": -6.71,
-      "digits": 2,
-      "suffix": "",
-      "direction": "context",
-      "rank": 17,
-      "of": 20,
-      "percentile": 15.8
-    },
-    {
-      "key": "efgPct",
-      "label": "eFG%",
-      "game": 42.4,
-      "season": 54.57,
-      "delta": -12.1,
-      "digits": 1,
-      "suffix": "%",
-      "direction": "higher",
-      "rank": 17,
-      "of": 20,
-      "percentile": 15.8
-    },
-    {
-      "key": "tsPct",
-      "label": "TS%",
-      "game": 47.7,
-      "season": 58.73,
-      "delta": -11.0,
-      "digits": 1,
-      "suffix": "%",
-      "direction": "higher",
-      "rank": 17,
-      "of": 20,
-      "percentile": 15.8
-    },
-    {
-      "key": "threePar",
-      "label": "3PAr",
-      "game": 45.5,
-      "season": 44.47,
-      "delta": 1.0,
-      "digits": 1,
-      "suffix": "%",
-      "direction": "context",
-      "rank": 10,
-      "of": 20,
-      "percentile": 52.6
-    },
-    {
-      "key": "ftr",
-      "label": "FTr",
-      "game": 18.2,
-      "season": 26.22,
-      "delta": -8.0,
-      "digits": 1,
-      "suffix": "%",
       "direction": "higher",
       "rank": 14,
       "of": 20,
       "percentile": 31.6
     },
     {
-      "key": "tovPct",
-      "label": "TOV%",
-      "game": 11.9,
-      "season": 18.89,
-      "delta": -7.0,
-      "digits": 1,
-      "suffix": "%",
+      "key": "ortg",
+      "label": "ORtg",
+      "game": 116.14,
+      "season": 114.77,
+      "delta": 1.37,
+      "digits": 2,
+      "suffix": "",
+      "direction": "higher",
+      "rank": 8,
+      "of": 20,
+      "percentile": 63.2
+    },
+    {
+      "key": "drtg",
+      "label": "DRtg",
+      "game": 108.89,
+      "season": 104.61,
+      "delta": 4.28,
+      "digits": 2,
+      "suffix": "",
       "direction": "lower",
-      "rank": 1,
+      "rank": 12,
       "of": 20,
-      "percentile": 100.0
+      "percentile": 42.1
     },
     {
-      "key": "orbPct",
-      "label": "ORB%",
-      "game": 35.3,
-      "season": 30.27,
-      "delta": 5.0,
-      "digits": 1,
-      "suffix": "%",
+      "key": "netRtg",
+      "label": "Net Rating",
+      "game": 7.25,
+      "season": 10.16,
+      "delta": -2.91,
+      "digits": 2,
+      "suffix": "",
       "direction": "higher",
-      "rank": 6,
+      "rank": 14,
       "of": 20,
-      "percentile": 73.7
+      "percentile": 31.6
     },
     {
-      "key": "astRate",
-      "label": "Asist oranı",
-      "game": 23.1,
-      "season": 61.51,
-      "delta": -38.4,
-      "digits": 1,
-      "suffix": "%",
-      "direction": "higher",
+      "key": "pace",
+      "label": "Pace",
+      "game": 65.78,
+      "season": 73.96,
+      "delta": -8.18,
+      "digits": 2,
+      "suffix": "",
+      "direction": "context",
       "rank": 20,
       "of": 20,
       "percentile": 0.0
     },
     {
-      "key": "oppEfgPct",
-      "label": "Rakip eFG%",
-      "game": 37.5,
-      "season": 48.46,
-      "delta": -11.0,
+      "key": "efgPct",
+      "label": "eFG%",
+      "game": 47.4,
+      "season": 54.38,
+      "delta": -7.0,
       "digits": 1,
       "suffix": "%",
-      "direction": "lower",
+      "direction": "higher",
+      "rank": 16,
+      "of": 20,
+      "percentile": 21.1
+    },
+    {
+      "key": "tsPct",
+      "label": "TS%",
+      "game": 55.5,
+      "season": 58.75,
+      "delta": -3.2,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 9,
+      "of": 20,
+      "percentile": 57.9
+    },
+    {
+      "key": "threePar",
+      "label": "3PAr",
+      "game": 43.9,
+      "season": 45.46,
+      "delta": -1.6,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "context",
+      "rank": 12,
+      "of": 20,
+      "percentile": 42.1
+    },
+    {
+      "key": "ftr",
+      "label": "FTr",
+      "game": 45.6,
+      "season": 31.77,
+      "delta": 13.8,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
       "rank": 3,
       "of": 20,
       "percentile": 89.5
     },
     {
-      "key": "oppTovPct",
-      "label": "Rakip TOV%",
-      "game": 23.8,
-      "season": 15.55,
-      "delta": 8.2,
+      "key": "tovPct",
+      "label": "TOV%",
+      "game": 15.3,
+      "season": 17.96,
+      "delta": -2.7,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "lower",
+      "rank": 7,
+      "of": 20,
+      "percentile": 63.2
+    },
+    {
+      "key": "orbPct",
+      "label": "ORB%",
+      "game": 40.6,
+      "season": 33.51,
+      "delta": 7.1,
       "digits": 1,
       "suffix": "%",
       "direction": "higher",
-      "rank": 1,
+      "rank": 5,
       "of": 20,
-      "percentile": 100.0
+      "percentile": 78.9
     },
     {
-      "key": "oppOrbPct",
-      "label": "Rakip ORB%",
-      "game": 29.4,
-      "season": 28.18,
-      "delta": 1.2,
+      "key": "astRate",
+      "label": "Asist oranı",
+      "game": 45.8,
+      "season": 59.75,
+      "delta": -13.9,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 17,
+      "of": 20,
+      "percentile": 15.8
+    },
+    {
+      "key": "oppEfgPct",
+      "label": "Rakip eFG%",
+      "game": 47.3,
+      "season": 48.48,
+      "delta": -1.2,
       "digits": 1,
       "suffix": "%",
       "direction": "lower",
@@ -261,17 +242,43 @@
       "percentile": 52.6
     },
     {
-      "key": "oppFtr",
-      "label": "Rakip FTr",
-      "game": 21.4,
-      "season": 30.14,
-      "delta": -8.7,
+      "key": "oppTovPct",
+      "label": "Rakip TOV%",
+      "game": 18.1,
+      "season": 17.45,
+      "delta": 0.7,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "higher",
+      "rank": 9,
+      "of": 20,
+      "percentile": 57.9
+    },
+    {
+      "key": "oppOrbPct",
+      "label": "Rakip ORB%",
+      "game": 34.3,
+      "season": 30.86,
+      "delta": 3.4,
       "digits": 1,
       "suffix": "%",
       "direction": "lower",
-      "rank": 8,
+      "rank": 15,
       "of": 20,
-      "percentile": 63.2
+      "percentile": 26.3
+    },
+    {
+      "key": "oppFtr",
+      "label": "Rakip FTr",
+      "game": 41.1,
+      "season": 32.83,
+      "delta": 8.2,
+      "digits": 1,
+      "suffix": "%",
+      "direction": "lower",
+      "rank": 18,
+      "of": 20,
+      "percentile": 10.5
     }
   ],
   "fourFactors": {
@@ -279,89 +286,63 @@
       {
         "key": "efgPct",
         "label": "eFG%",
-        "game": 42.4,
-        "season": 54.57,
-        "delta": -12.1,
+        "game": 47.4,
+        "season": 54.38,
+        "delta": -7.0,
         "digits": 1,
         "suffix": "%",
         "direction": "higher",
-        "rank": 17,
+        "rank": 16,
         "of": 20,
-        "percentile": 15.8
+        "percentile": 21.1
       },
       {
         "key": "tovPct",
         "label": "TOV%",
-        "game": 11.9,
-        "season": 18.89,
-        "delta": -7.0,
+        "game": 15.3,
+        "season": 17.96,
+        "delta": -2.7,
         "digits": 1,
         "suffix": "%",
         "direction": "lower",
-        "rank": 1,
+        "rank": 7,
         "of": 20,
-        "percentile": 100.0
+        "percentile": 63.2
       },
       {
         "key": "orbPct",
         "label": "ORB%",
-        "game": 35.3,
-        "season": 30.27,
-        "delta": 5.0,
+        "game": 40.6,
+        "season": 33.51,
+        "delta": 7.1,
         "digits": 1,
         "suffix": "%",
         "direction": "higher",
-        "rank": 6,
+        "rank": 5,
         "of": 20,
-        "percentile": 73.7
+        "percentile": 78.9
       },
       {
         "key": "ftr",
         "label": "FTr",
-        "game": 18.2,
-        "season": 26.22,
-        "delta": -8.0,
+        "game": 45.6,
+        "season": 31.77,
+        "delta": 13.8,
         "digits": 1,
         "suffix": "%",
         "direction": "higher",
-        "rank": 14,
+        "rank": 3,
         "of": 20,
-        "percentile": 31.6
+        "percentile": 89.5
       }
     ],
     "opp": [
       {
         "key": "oppEfgPct",
         "label": "eFG%",
-        "game": 37.5,
-        "season": 48.46,
-        "delta": -11.0,
-        "digits": 1,
-        "suffix": "%",
-        "direction": "lower",
-        "rank": 3,
-        "of": 20,
-        "percentile": 89.5
-      },
-      {
-        "key": "oppTovPct",
-        "label": "TOV%",
-        "game": 23.8,
-        "season": 15.55,
-        "delta": 8.2,
-        "digits": 1,
-        "suffix": "%",
-        "direction": "higher",
-        "rank": 1,
-        "of": 20,
-        "percentile": 100.0
-      },
-      {
-        "key": "oppOrbPct",
-        "label": "ORB%",
-        "game": 29.4,
-        "season": 28.18,
-        "delta": 1.2,
+        "game": 47.3,
+        "season": 48.48,
+        "delta": -1.2,
         "digits": 1,
         "suffix": "%",
         "direction": "lower",
@@ -370,65 +351,91 @@
         "percentile": 52.6
       },
       {
-        "key": "oppFtr",
-        "label": "FTr",
-        "game": 21.4,
-        "season": 30.14,
-        "delta": -8.7,
+        "key": "oppTovPct",
+        "label": "TOV%",
+        "game": 18.1,
+        "season": 17.45,
+        "delta": 0.7,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "higher",
+        "rank": 9,
+        "of": 20,
+        "percentile": 57.9
+      },
+      {
+        "key": "oppOrbPct",
+        "label": "ORB%",
+        "game": 34.3,
+        "season": 30.86,
+        "delta": 3.4,
         "digits": 1,
         "suffix": "%",
         "direction": "lower",
-        "rank": 8,
+        "rank": 15,
         "of": 20,
-        "percentile": 63.2
+        "percentile": 26.3
+      },
+      {
+        "key": "oppFtr",
+        "label": "FTr",
+        "game": 41.1,
+        "season": 32.83,
+        "delta": 8.2,
+        "digits": 1,
+        "suffix": "%",
+        "direction": "lower",
+        "rank": 18,
+        "of": 20,
+        "percentile": 10.5
       }
     ]
   },
   "splits": {
     "starters": {
       "game": {
-        "min": 50.3,
-        "pts": 20,
-        "plusMinus": 1.0,
+        "min": 116.77,
+        "pts": 51,
+        "plusMinus": 1.2,
         "players": 5
       },
       "season": {
-        "min": 52.61,
-        "pts": 21.74,
-        "plusMinus": 1.01
+        "min": 104.11,
+        "pts": 44.95,
+        "plusMinus": 4.89
       },
       "delta": {
-        "min": -2.31,
-        "pts": -1.74,
-        "plusMinus": -0.01
+        "min": 12.66,
+        "pts": 6.05,
+        "plusMinus": -3.69
       },
       "rankPts": {
-        "rank": 13,
+        "rank": 5,
         "of": 20,
-        "percentile": 36.8
+        "percentile": 78.9
       }
     },
     "bench": {
       "game": {
-        "min": 49.7,
-        "pts": 14,
-        "plusMinus": 6.0,
+        "min": 83.23,
+        "pts": 25,
+        "plusMinus": 2.8,
         "players": 5
       },
       "season": {
-        "min": 47.39,
-        "pts": 19.53,
-        "plusMinus": 1.37
+        "min": 97.21,
+        "pts": 40.53,
+        "plusMinus": 1.82
       },
       "delta": {
-        "min": 2.31,
-        "pts": -5.53,
-        "plusMinus": 4.63
+        "min": -13.98,
+        "pts": -15.53,
+        "plusMinus": 0.98
       },
       "rankPts": {
-        "rank": 13,
+        "rank": 18,
         "of": 20,
-        "percentile": 26.3
+        "percentile": 10.5
       }
     }
   },
@@ -477,81 +484,58 @@
     },
     {
       "q": "Q3",
-      "played": false,
-      "fb": null,
-      "opp": null,
-      "margin": null,
+      "played": true,
+      "fb": 29,
+      "opp": 25,
+      "margin": 4,
       "seasonFb": 22.16,
       "seasonOpp": 18.11,
-      "deltaFb": null,
-      "deltaOpp": null,
-      "rankFb": null,
-      "rankOpp": null
+      "deltaFb": 6.84,
+      "deltaOpp": 6.89,
+      "rankFb": {
+        "rank": 3,
+        "of": 20,
+        "percentile": 84.2
+      },
+      "rankOpp": {
+        "rank": 19,
+        "of": 20,
+        "percentile": 5.3
+      }
     },
     {
       "q": "Q4",
-      "played": false,
-      "fb": null,
-      "opp": null,
-      "margin": null,
+      "played": true,
+      "fb": 13,
+      "opp": 20,
+      "margin": -7,
       "seasonFb": 21.16,
       "seasonOpp": 20.58,
-      "deltaFb": null,
-      "deltaOpp": null,
-      "rankFb": null,
-      "rankOpp": null
+      "deltaFb": -8.16,
+      "deltaOpp": -0.58,
+      "rankFb": {
+        "rank": 18,
+        "of": 20,
+        "percentile": 5.3
+      },
+      "rankOpp": {
+        "rank": 6,
+        "of": 20,
+        "percentile": 57.9
+      }
     }
   ],
   "players": [
-    {
-      "id": "P007831",
-      "name": "Shavon Shields",
-      "slug": "shavon-shields",
-      "game": {
-        "min": 11.18,
-        "minLabel": "11:11",
-        "pts": 6,
-        "tsPct": 63.03,
-        "usgPct": 21.47,
-        "plusMinus": 3,
-        "dnp": false,
-        "starter": true,
-        "onRoster": true
-      },
-      "season": {
-        "gp": 19,
-        "min": 24.72,
-        "pts": 12.16,
-        "tsPct": 64.36,
-        "usgPct": 19.08,
-        "plusMinus": 5.95
-      },
-      "windowSeason": {
-        "gp": 19,
-        "min": 11.78,
-        "pts": 5.21,
-        "tsPct": 57.12,
-        "usgPct": 19.95,
-        "plusMinus": 0.47
-      },
-      "delta": {
-        "min": -0.6,
-        "pts": 0.79,
-        "tsPct": -1.33,
-        "usgPct": 2.39,
-        "plusMinus": 2.53
-      }
-    },
     {
       "id": "P004888",
       "name": "Will Clyburn",
       "slug": "will-clyburn",
       "game": {
-        "min": 11.18,
-        "minLabel": "11:11",
-        "pts": 2,
-        "tsPct": 25.0,
-        "usgPct": 22.56,
+        "min": 29.63,
+        "minLabel": "29:38",
+        "pts": 15,
+        "tsPct": 57.87,
+        "usgPct": 24.02,
         "plusMinus": 1,
         "dnp": false,
         "starter": true,
@@ -567,18 +551,96 @@
       },
       "windowSeason": {
         "gp": 19,
-        "min": 11.58,
-        "pts": 4.95,
-        "tsPct": 47.68,
-        "usgPct": 22.36,
-        "plusMinus": 3.42
+        "min": 22.62,
+        "pts": 10.68,
+        "tsPct": 54.83,
+        "usgPct": 21.55,
+        "plusMinus": 4.0
       },
       "delta": {
-        "min": -0.4,
-        "pts": -2.95,
-        "tsPct": -29.83,
-        "usgPct": 1.01,
-        "plusMinus": -2.42
+        "min": 7.01,
+        "pts": 4.32,
+        "tsPct": 3.04,
+        "usgPct": 2.47,
+        "plusMinus": -3.0
+      }
+    },
+    {
+      "id": "P007831",
+      "name": "Shavon Shields",
+      "slug": "shavon-shields",
+      "game": {
+        "min": 28.15,
+        "minLabel": "28:09",
+        "pts": 10,
+        "tsPct": 51.87,
+        "usgPct": 19.27,
+        "plusMinus": 2,
+        "dnp": false,
+        "starter": true,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 19,
+        "min": 24.72,
+        "pts": 12.16,
+        "tsPct": 64.36,
+        "usgPct": 19.08,
+        "plusMinus": 5.95
+      },
+      "windowSeason": {
+        "gp": 19,
+        "min": 24.72,
+        "pts": 12.16,
+        "tsPct": 64.36,
+        "usgPct": 19.08,
+        "plusMinus": 5.95
+      },
+      "delta": {
+        "min": 3.43,
+        "pts": -2.16,
+        "tsPct": -12.49,
+        "usgPct": 0.19,
+        "plusMinus": -3.95
+      }
+    },
+    {
+      "id": "P006896",
+      "name": "Ignas Sargiunas",
+      "slug": "ignas-sargiunas",
+      "game": {
+        "min": 22.87,
+        "minLabel": "22:52",
+        "pts": 4,
+        "tsPct": 51.55,
+        "usgPct": 10.88,
+        "plusMinus": 4,
+        "dnp": false,
+        "starter": true,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 14,
+        "min": 13.34,
+        "pts": 4.71,
+        "tsPct": 52.56,
+        "usgPct": 15.4,
+        "plusMinus": 2.14
+      },
+      "windowSeason": {
+        "gp": 14,
+        "min": 13.34,
+        "pts": 4.71,
+        "tsPct": 52.56,
+        "usgPct": 15.4,
+        "plusMinus": 2.14
+      },
+      "delta": {
+        "min": 9.53,
+        "pts": -0.71,
+        "tsPct": -1.01,
+        "usgPct": -4.52,
+        "plusMinus": 1.86
       }
     },
     {
@@ -586,12 +648,12 @@
       "name": "Wade Baldwin IV",
       "slug": "wade-baldwin-iv",
       "game": {
-        "min": 10.33,
-        "minLabel": "10:20",
-        "pts": 6,
-        "tsPct": 42.86,
-        "usgPct": 34.18,
-        "plusMinus": -1,
+        "min": 20.0,
+        "minLabel": "20:00",
+        "pts": 13,
+        "tsPct": 54.17,
+        "usgPct": 33.15,
+        "plusMinus": 0,
         "dnp": false,
         "starter": true,
         "onRoster": true
@@ -606,57 +668,18 @@
       },
       "windowSeason": {
         "gp": 18,
-        "min": 10.95,
-        "pts": 4.78,
-        "tsPct": 55.72,
-        "usgPct": 22.81,
-        "plusMinus": 3.06
+        "min": 23.89,
+        "pts": 11.67,
+        "tsPct": 60.99,
+        "usgPct": 24.08,
+        "plusMinus": 5.17
       },
       "delta": {
-        "min": -0.62,
-        "pts": 1.22,
-        "tsPct": -18.13,
-        "usgPct": 10.1,
-        "plusMinus": -4.06
-      }
-    },
-    {
-      "id": "P006896",
-      "name": "Ignas Sargiunas",
-      "slug": "ignas-sargiunas",
-      "game": {
-        "min": 10.13,
-        "minLabel": "10:08",
-        "pts": 2,
-        "tsPct": 33.33,
-        "usgPct": 14.94,
-        "plusMinus": 1,
-        "dnp": false,
-        "starter": true,
-        "onRoster": true
-      },
-      "season": {
-        "gp": 14,
-        "min": 13.34,
-        "pts": 4.71,
-        "tsPct": 52.56,
-        "usgPct": 15.4,
-        "plusMinus": 2.14
-      },
-      "windowSeason": {
-        "gp": 12,
-        "min": 7.53,
-        "pts": 3.25,
-        "tsPct": 58.57,
-        "usgPct": 19.63,
-        "plusMinus": 0.83
-      },
-      "delta": {
-        "min": 2.6,
-        "pts": -1.25,
-        "tsPct": -19.23,
-        "usgPct": -0.46,
-        "plusMinus": 0.17
+        "min": -3.89,
+        "pts": 1.33,
+        "tsPct": -6.82,
+        "usgPct": 9.07,
+        "plusMinus": -5.17
       }
     },
     {
@@ -664,12 +687,12 @@
       "name": "Marcus Bingham",
       "slug": "marcus-bingham",
       "game": {
-        "min": 7.47,
-        "minLabel": "7:28",
-        "pts": 4,
-        "tsPct": 100.0,
-        "usgPct": 13.51,
-        "plusMinus": 1,
+        "min": 16.12,
+        "minLabel": "16:07",
+        "pts": 9,
+        "tsPct": 101.35,
+        "usgPct": 17.21,
+        "plusMinus": -1,
         "dnp": false,
         "starter": true,
         "onRoster": true
@@ -684,18 +707,18 @@
       },
       "windowSeason": {
         "gp": 18,
-        "min": 8.48,
-        "pts": 3.5,
-        "tsPct": 65.76,
-        "usgPct": 18.86,
-        "plusMinus": -1.0
+        "min": 15.83,
+        "pts": 6.56,
+        "tsPct": 60.63,
+        "usgPct": 19.99,
+        "plusMinus": -1.89
       },
       "delta": {
-        "min": -1.01,
-        "pts": 0.5,
-        "tsPct": 39.37,
-        "usgPct": -6.48,
-        "plusMinus": 2.0
+        "min": 0.29,
+        "pts": 2.44,
+        "tsPct": 40.72,
+        "usgPct": -2.78,
+        "plusMinus": 0.89
       }
     },
     {
@@ -703,12 +726,12 @@
       "name": "Dwight Powell",
       "slug": "dwight-powell",
       "game": {
-        "min": 12.53,
-        "minLabel": "12:32",
-        "pts": 2,
-        "tsPct": 50.0,
-        "usgPct": 8.05,
-        "plusMinus": 6,
+        "min": 23.88,
+        "minLabel": "23:53",
+        "pts": 8,
+        "tsPct": 84.03,
+        "usgPct": 10.16,
+        "plusMinus": 5,
         "dnp": false,
         "starter": false,
         "onRoster": true
@@ -723,57 +746,18 @@
       },
       "windowSeason": {
         "gp": 10,
-        "min": 9.27,
-        "pts": 1.4,
-        "tsPct": 49.28,
-        "usgPct": 9.83,
-        "plusMinus": 3.8
+        "min": 18.41,
+        "pts": 3.4,
+        "tsPct": 62.38,
+        "usgPct": 8.96,
+        "plusMinus": 8.6
       },
       "delta": {
-        "min": 3.26,
-        "pts": 0.6,
-        "tsPct": -12.38,
-        "usgPct": -0.91,
-        "plusMinus": 2.2
-      }
-    },
-    {
-      "id": "P014124",
-      "name": "Talen Horton Tucker",
-      "slug": "talen-horton-tucker",
-      "game": {
-        "min": 9.87,
-        "minLabel": "9:52",
-        "pts": 5,
-        "tsPct": 50.0,
-        "usgPct": 35.8,
-        "plusMinus": 6,
-        "dnp": false,
-        "starter": false,
-        "onRoster": true
-      },
-      "season": {
-        "gp": 19,
-        "min": 20.48,
-        "pts": 13.47,
-        "tsPct": 54.74,
-        "usgPct": 31.32,
-        "plusMinus": 4.16
-      },
-      "windowSeason": {
-        "gp": 19,
-        "min": 9.69,
-        "pts": 6.21,
-        "tsPct": 48.64,
-        "usgPct": 32.57,
-        "plusMinus": 1.26
-      },
-      "delta": {
-        "min": 0.18,
-        "pts": -1.21,
-        "tsPct": -4.74,
-        "usgPct": 4.48,
-        "plusMinus": 4.74
+        "min": 5.47,
+        "pts": 4.6,
+        "tsPct": 21.65,
+        "usgPct": 1.2,
+        "plusMinus": -3.6
       }
     },
     {
@@ -781,12 +765,12 @@
       "name": "Trent Forrest",
       "slug": "trent-forrest",
       "game": {
-        "min": 9.8,
-        "minLabel": "9:48",
-        "pts": 2,
-        "tsPct": 33.33,
-        "usgPct": 15.45,
-        "plusMinus": 8,
+        "min": 18.88,
+        "minLabel": "18:53",
+        "pts": 6,
+        "tsPct": 60.0,
+        "usgPct": 16.2,
+        "plusMinus": 4,
         "dnp": false,
         "starter": false,
         "onRoster": true
@@ -801,18 +785,57 @@
       },
       "windowSeason": {
         "gp": 17,
-        "min": 9.55,
-        "pts": 2.24,
-        "tsPct": 44.98,
-        "usgPct": 15.24,
-        "plusMinus": -0.47
+        "min": 17.05,
+        "pts": 3.94,
+        "tsPct": 46.48,
+        "usgPct": 13.88,
+        "plusMinus": 1.41
       },
       "delta": {
-        "min": 0.25,
-        "pts": -0.24,
-        "tsPct": -13.15,
-        "usgPct": 1.57,
-        "plusMinus": 8.47
+        "min": 1.83,
+        "pts": 2.06,
+        "tsPct": 13.52,
+        "usgPct": 2.32,
+        "plusMinus": 2.59
+      }
+    },
+    {
+      "id": "P014124",
+      "name": "Talen Horton Tucker",
+      "slug": "talen-horton-tucker",
+      "game": {
+        "min": 16.65,
+        "minLabel": "16:39",
+        "pts": 6,
+        "tsPct": 30.36,
+        "usgPct": 39.45,
+        "plusMinus": 2,
+        "dnp": false,
+        "starter": false,
+        "onRoster": true
+      },
+      "season": {
+        "gp": 19,
+        "min": 20.48,
+        "pts": 13.47,
+        "tsPct": 54.74,
+        "usgPct": 31.32,
+        "plusMinus": 4.16
+      },
+      "windowSeason": {
+        "gp": 19,
+        "min": 20.48,
+        "pts": 13.47,
+        "tsPct": 54.74,
+        "usgPct": 31.32,
+        "plusMinus": 4.16
+      },
+      "delta": {
+        "min": -3.83,
+        "pts": -7.47,
+        "tsPct": -24.38,
+        "usgPct": 8.13,
+        "plusMinus": -2.16
       }
     },
     {
@@ -820,12 +843,12 @@
       "name": "Johnny Juzang",
       "slug": "johnny-juzang",
       "game": {
-        "min": 8.82,
-        "minLabel": "8:49",
+        "min": 12.38,
+        "minLabel": "12:23",
         "pts": 0,
         "tsPct": 0.0,
-        "usgPct": 11.45,
-        "plusMinus": 4,
+        "usgPct": 12.35,
+        "plusMinus": 0,
         "dnp": false,
         "starter": false,
         "onRoster": true
@@ -839,19 +862,19 @@
         "plusMinus": 3.85
       },
       "windowSeason": {
-        "gp": 10,
-        "min": 6.78,
-        "pts": 3.0,
-        "tsPct": 58.5,
-        "usgPct": 17.09,
-        "plusMinus": 1.4
+        "gp": 13,
+        "min": 13.99,
+        "pts": 6.54,
+        "tsPct": 61.9,
+        "usgPct": 18.67,
+        "plusMinus": 3.85
       },
       "delta": {
-        "min": 2.04,
-        "pts": -3.0,
+        "min": -1.61,
+        "pts": -6.54,
         "tsPct": -61.9,
-        "usgPct": -7.22,
-        "plusMinus": 2.6
+        "usgPct": -6.32,
+        "plusMinus": -3.85
       }
     },
     {
@@ -859,12 +882,12 @@
       "name": "Onuralp Bitim",
       "slug": "onuralp-bitim",
       "game": {
-        "min": 8.68,
-        "minLabel": "8:41",
+        "min": 11.43,
+        "minLabel": "11:26",
         "pts": 5,
         "tsPct": 86.81,
-        "usgPct": 16.73,
-        "plusMinus": 6,
+        "usgPct": 12.85,
+        "plusMinus": 3,
         "dnp": false,
         "starter": false,
         "onRoster": true
@@ -878,19 +901,19 @@
         "plusMinus": -0.33
       },
       "windowSeason": {
-        "gp": 2,
-        "min": 4.77,
-        "pts": 1.5,
-        "tsPct": 25.0,
-        "usgPct": 12.68,
-        "plusMinus": 3.5
+        "gp": 3,
+        "min": 8.77,
+        "pts": 1.0,
+        "tsPct": 8.33,
+        "usgPct": 5.94,
+        "plusMinus": -0.33
       },
       "delta": {
-        "min": 3.91,
-        "pts": 3.5,
+        "min": 2.66,
+        "pts": 4.0,
         "tsPct": 78.48,
-        "usgPct": 10.79,
-        "plusMinus": 2.5
+        "usgPct": 6.91,
+        "plusMinus": 3.33
       }
     },
     {
@@ -918,18 +941,18 @@
       },
       "windowSeason": {
         "gp": 11,
-        "min": 10.58,
-        "pts": 5.09,
-        "tsPct": 63.88,
-        "usgPct": 24.03,
-        "plusMinus": -1.73
+        "min": 21.85,
+        "pts": 7.82,
+        "tsPct": 50.96,
+        "usgPct": 20.09,
+        "plusMinus": 0.73
       },
       "delta": {
-        "min": -10.58,
-        "pts": -5.09,
+        "min": -21.85,
+        "pts": -7.82,
         "tsPct": -50.96,
         "usgPct": -20.09,
-        "plusMinus": 1.73
+        "plusMinus": -0.73
       }
     },
     {
@@ -956,19 +979,19 @@
         "plusMinus": 1.5
       },
       "windowSeason": {
-        "gp": 0,
-        "min": 0.0,
-        "pts": 0.0,
-        "tsPct": 0.0,
-        "usgPct": 0.0,
-        "plusMinus": 0.0
+        "gp": 2,
+        "min": 6.83,
+        "pts": 4.0,
+        "tsPct": 50.0,
+        "usgPct": 30.5,
+        "plusMinus": 1.5
       },
       "delta": {
-        "min": 0.0,
-        "pts": 0.0,
+        "min": -6.83,
+        "pts": -4.0,
         "tsPct": -50.0,
         "usgPct": -30.5,
-        "plusMinus": 0.0
+        "plusMinus": -1.5
       }
     }
   ],
@@ -1889,7 +1912,7 @@
       "gameCode": 193,
       "opponent": "Panathinaikos AKTOR Athens",
       "homeAway": "H",
-      "score": "34-27",
+      "score": "76-72",
       "starters": [
         {
           "id": "P013506",
@@ -2518,7 +2541,7 @@
         "dorsal": "1",
         "starter": true,
         "dnp": false,
-        "minutes": "07:28"
+        "minutes": "16:07"
       },
       {
         "id": "P009863",
@@ -2527,7 +2550,7 @@
         "dorsal": "2",
         "starter": true,
         "dnp": false,
-        "minutes": "10:20"
+        "minutes": "20:00"
       },
       {
         "id": "P014124",
@@ -2536,7 +2559,7 @@
         "dorsal": "8",
         "starter": false,
         "dnp": false,
-        "minutes": "09:52"
+        "minutes": "16:39"
       },
       {
         "id": "P014733",
@@ -2545,7 +2568,7 @@
         "dorsal": "9",
         "starter": false,
         "dnp": false,
-        "minutes": "08:49"
+        "minutes": "12:23"
       },
       {
         "id": "P002969",
@@ -2563,7 +2586,7 @@
         "dorsal": "11",
         "starter": false,
         "dnp": false,
-        "minutes": "09:48"
+        "minutes": "18:53"
       },
       {
         "id": "P014168",
@@ -2581,7 +2604,7 @@
         "dorsal": "16",
         "starter": false,
         "dnp": false,
-        "minutes": "12:32"
+        "minutes": "23:53"
       },
       {
         "id": "P007929",
@@ -2590,7 +2613,7 @@
         "dorsal": "17",
         "starter": false,
         "dnp": false,
-        "minutes": "08:41"
+        "minutes": "11:26"
       },
       {
         "id": "P004888",
@@ -2599,7 +2622,7 @@
         "dorsal": "21",
         "starter": true,
         "dnp": false,
-        "minutes": "11:11"
+        "minutes": "29:38"
       },
       {
         "id": "P007831",
@@ -2608,7 +2631,7 @@
         "dorsal": "31",
         "starter": true,
         "dnp": false,
-        "minutes": "11:11"
+        "minutes": "28:09"
       },
       {
         "id": "P006896",
@@ -2617,7 +2640,7 @@
         "dorsal": "43",
         "starter": true,
         "dnp": false,
-        "minutes": "10:08"
+        "minutes": "22:52"
       }
     ],
     "absent": [
@@ -2985,6 +3008,246 @@
       "player": "Dwight Powell",
       "playerId": "P015405",
       "minute": 20
+    },
+    {
+      "x": 112,
+      "y": 106,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 21
+    },
+    {
+      "x": 81,
+      "y": 765,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 23
+    },
+    {
+      "x": 0,
+      "y": 25,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 24
+    },
+    {
+      "x": -150,
+      "y": -6,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 25
+    },
+    {
+      "x": 12,
+      "y": 25,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Dwight Powell",
+      "playerId": "P015405",
+      "minute": 25
+    },
+    {
+      "x": -495,
+      "y": 533,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 26
+    },
+    {
+      "x": 583,
+      "y": 401,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 27
+    },
+    {
+      "x": 156,
+      "y": 94,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 27
+    },
+    {
+      "x": 12,
+      "y": 12,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Marcus Bingham",
+      "playerId": "P013506",
+      "minute": 27
+    },
+    {
+      "x": -87,
+      "y": 94,
+      "made": true,
+      "pts": 2,
+      "zone": "rim",
+      "player": "Marcus Bingham",
+      "playerId": "P013506",
+      "minute": 28
+    },
+    {
+      "x": -476,
+      "y": 577,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 30
+    },
+    {
+      "x": -163,
+      "y": 94,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Wade Baldwin IV",
+      "playerId": "P009863",
+      "minute": 30
+    },
+    {
+      "x": 175,
+      "y": 138,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Johnny Juzang",
+      "playerId": "P014733",
+      "minute": 31
+    },
+    {
+      "x": -100,
+      "y": 138,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Trent Forrest",
+      "playerId": "P013367",
+      "minute": 33
+    },
+    {
+      "x": 633,
+      "y": 376,
+      "made": true,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 34
+    },
+    {
+      "x": 426,
+      "y": 370,
+      "made": false,
+      "pts": 2,
+      "zone": "midRange",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 35
+    },
+    {
+      "x": -395,
+      "y": 652,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 35
+    },
+    {
+      "x": -144,
+      "y": 690,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 35
+    },
+    {
+      "x": -125,
+      "y": 131,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 36
+    },
+    {
+      "x": 495,
+      "y": 614,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Talen Horton Tucker",
+      "playerId": "P014124",
+      "minute": 36
+    },
+    {
+      "x": 150,
+      "y": 163,
+      "made": false,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 37
+    },
+    {
+      "x": 282,
+      "y": 708,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Will Clyburn",
+      "playerId": "P004888",
+      "minute": 39
+    },
+    {
+      "x": -589,
+      "y": 370,
+      "made": false,
+      "pts": 3,
+      "zone": "three",
+      "player": "Shavon Shields",
+      "playerId": "P007831",
+      "minute": 40
+    },
+    {
+      "x": 175,
+      "y": 43,
+      "made": true,
+      "pts": 2,
+      "zone": "paint",
+      "player": "Trent Forrest",
+      "playerId": "P013367",
+      "minute": 40
     }
   ],
   "zones": [
@@ -2992,69 +3255,69 @@
       "zone": "rim",
       "label": "Rim",
       "game": {
-        "fgm": 5,
-        "fga": 6,
-        "fgPct": 83.33,
-        "freqPct": 18.18
+        "fgm": 9,
+        "fga": 10,
+        "fgPct": 90.0,
+        "freqPct": 17.54
       },
       "season": {
-        "fgm": 114,
-        "fga": 152,
-        "fgPct": 75.0,
-        "freqPct": 25.25
+        "fgm": 220,
+        "fga": 297,
+        "fgPct": 74.07,
+        "freqPct": 24.38
       },
-      "deltaFgPct": 8.33
+      "deltaFgPct": 15.93
     },
     {
       "zone": "paint",
       "label": "Paint",
       "game": {
-        "fgm": 5,
-        "fga": 7,
-        "fgPct": 71.43,
-        "freqPct": 21.21
+        "fgm": 8,
+        "fga": 16,
+        "fgPct": 50.0,
+        "freqPct": 28.07
       },
       "season": {
-        "fgm": 45,
-        "fga": 119,
-        "fgPct": 37.82,
-        "freqPct": 19.77
+        "fgm": 95,
+        "fga": 241,
+        "fgPct": 39.42,
+        "freqPct": 19.79
       },
-      "deltaFgPct": 33.61
+      "deltaFgPct": 10.58
     },
     {
       "zone": "midRange",
       "label": "Mid-Range",
       "game": {
         "fgm": 1,
-        "fga": 5,
-        "fgPct": 20.0,
-        "freqPct": 15.15
+        "fga": 6,
+        "fgPct": 16.67,
+        "freqPct": 10.53
       },
       "season": {
-        "fgm": 27,
-        "fga": 65,
-        "fgPct": 41.54,
-        "freqPct": 10.8
+        "fgm": 57,
+        "fga": 128,
+        "fgPct": 44.53,
+        "freqPct": 10.51
       },
-      "deltaFgPct": -21.54
+      "deltaFgPct": -27.86
     },
     {
       "zone": "three",
       "label": "3P",
       "game": {
-        "fgm": 2,
-        "fga": 15,
-        "fgPct": 13.33,
-        "freqPct": 45.45
+        "fgm": 6,
+        "fga": 25,
+        "fgPct": 24.0,
+        "freqPct": 43.86
       },
       "season": {
-        "fgm": 94,
-        "fga": 266,
-        "fgPct": 35.34,
-        "freqPct": 44.19
+        "fgm": 193,
+        "fga": 552,
+        "fgPct": 34.96,
+        "freqPct": 45.32
       },
-      "deltaFgPct": -22.01
+      "deltaFgPct": -10.96
     }
   ],
   "timeline": [
@@ -3337,9 +3600,443 @@
       "fb": 34,
       "opp": 27,
       "margin": 7
+    },
+    {
+      "t": 1215,
+      "q": "Q3",
+      "clock": "09:45",
+      "fb": 36,
+      "opp": 27,
+      "margin": 9
+    },
+    {
+      "t": 1261,
+      "q": "Q3",
+      "clock": "08:59",
+      "fb": 37,
+      "opp": 27,
+      "margin": 10
+    },
+    {
+      "t": 1261,
+      "q": "Q3",
+      "clock": "08:59",
+      "fb": 38,
+      "opp": 27,
+      "margin": 11
+    },
+    {
+      "t": 1283,
+      "q": "Q3",
+      "clock": "08:37",
+      "fb": 38,
+      "opp": 29,
+      "margin": 9
+    },
+    {
+      "t": 1325,
+      "q": "Q3",
+      "clock": "07:55",
+      "fb": 41,
+      "opp": 29,
+      "margin": 12
+    },
+    {
+      "t": 1385,
+      "q": "Q3",
+      "clock": "06:55",
+      "fb": 41,
+      "opp": 30,
+      "margin": 11
+    },
+    {
+      "t": 1385,
+      "q": "Q3",
+      "clock": "06:55",
+      "fb": 41,
+      "opp": 31,
+      "margin": 10
+    },
+    {
+      "t": 1398,
+      "q": "Q3",
+      "clock": "06:42",
+      "fb": 41,
+      "opp": 32,
+      "margin": 9
+    },
+    {
+      "t": 1398,
+      "q": "Q3",
+      "clock": "06:42",
+      "fb": 41,
+      "opp": 33,
+      "margin": 8
+    },
+    {
+      "t": 1419,
+      "q": "Q3",
+      "clock": "06:21",
+      "fb": 43,
+      "opp": 33,
+      "margin": 10
+    },
+    {
+      "t": 1455,
+      "q": "Q3",
+      "clock": "05:45",
+      "fb": 44,
+      "opp": 33,
+      "margin": 11
+    },
+    {
+      "t": 1487,
+      "q": "Q3",
+      "clock": "05:13",
+      "fb": 46,
+      "opp": 33,
+      "margin": 13
+    },
+    {
+      "t": 1487,
+      "q": "Q3",
+      "clock": "05:14",
+      "fb": 46,
+      "opp": 34,
+      "margin": 12
+    },
+    {
+      "t": 1498,
+      "q": "Q3",
+      "clock": "05:02",
+      "fb": 46,
+      "opp": 36,
+      "margin": 10
+    },
+    {
+      "t": 1539,
+      "q": "Q3",
+      "clock": "04:21",
+      "fb": 47,
+      "opp": 36,
+      "margin": 11
+    },
+    {
+      "t": 1539,
+      "q": "Q3",
+      "clock": "04:21",
+      "fb": 48,
+      "opp": 36,
+      "margin": 12
+    },
+    {
+      "t": 1552,
+      "q": "Q3",
+      "clock": "04:08",
+      "fb": 48,
+      "opp": 39,
+      "margin": 9
+    },
+    {
+      "t": 1571,
+      "q": "Q3",
+      "clock": "03:49",
+      "fb": 51,
+      "opp": 39,
+      "margin": 12
+    },
+    {
+      "t": 1595,
+      "q": "Q3",
+      "clock": "03:25",
+      "fb": 53,
+      "opp": 39,
+      "margin": 14
+    },
+    {
+      "t": 1618,
+      "q": "Q3",
+      "clock": "03:02",
+      "fb": 53,
+      "opp": 42,
+      "margin": 11
+    },
+    {
+      "t": 1640,
+      "q": "Q3",
+      "clock": "02:40",
+      "fb": 55,
+      "opp": 42,
+      "margin": 13
+    },
+    {
+      "t": 1640,
+      "q": "Q3",
+      "clock": "02:40",
+      "fb": 56,
+      "opp": 42,
+      "margin": 14
+    },
+    {
+      "t": 1664,
+      "q": "Q3",
+      "clock": "02:16",
+      "fb": 56,
+      "opp": 44,
+      "margin": 12
+    },
+    {
+      "t": 1680,
+      "q": "Q3",
+      "clock": "02:00",
+      "fb": 56,
+      "opp": 46,
+      "margin": 10
+    },
+    {
+      "t": 1711,
+      "q": "Q3",
+      "clock": "01:29",
+      "fb": 57,
+      "opp": 46,
+      "margin": 11
+    },
+    {
+      "t": 1711,
+      "q": "Q3",
+      "clock": "01:29",
+      "fb": 58,
+      "opp": 46,
+      "margin": 12
+    },
+    {
+      "t": 1725,
+      "q": "Q3",
+      "clock": "01:15",
+      "fb": 58,
+      "opp": 49,
+      "margin": 9
+    },
+    {
+      "t": 1744,
+      "q": "Q3",
+      "clock": "00:56",
+      "fb": 59,
+      "opp": 49,
+      "margin": 10
+    },
+    {
+      "t": 1744,
+      "q": "Q3",
+      "clock": "00:56",
+      "fb": 60,
+      "opp": 49,
+      "margin": 11
+    },
+    {
+      "t": 1763,
+      "q": "Q3",
+      "clock": "00:37",
+      "fb": 60,
+      "opp": 50,
+      "margin": 10
+    },
+    {
+      "t": 1763,
+      "q": "Q3",
+      "clock": "00:37",
+      "fb": 60,
+      "opp": 51,
+      "margin": 9
+    },
+    {
+      "t": 1776,
+      "q": "Q3",
+      "clock": "00:24",
+      "fb": 63,
+      "opp": 51,
+      "margin": 12
+    },
+    {
+      "t": 1792,
+      "q": "Q3",
+      "clock": "00:08",
+      "fb": 63,
+      "opp": 52,
+      "margin": 11
+    },
+    {
+      "t": 1817,
+      "q": "Q4",
+      "clock": "09:43",
+      "fb": 63,
+      "opp": 55,
+      "margin": 8
+    },
+    {
+      "t": 1925,
+      "q": "Q4",
+      "clock": "07:55",
+      "fb": 65,
+      "opp": 55,
+      "margin": 10
+    },
+    {
+      "t": 1947,
+      "q": "Q4",
+      "clock": "07:33",
+      "fb": 65,
+      "opp": 57,
+      "margin": 8
+    },
+    {
+      "t": 1966,
+      "q": "Q4",
+      "clock": "07:15",
+      "fb": 65,
+      "opp": 58,
+      "margin": 7
+    },
+    {
+      "t": 1966,
+      "q": "Q4",
+      "clock": "07:15",
+      "fb": 65,
+      "opp": 59,
+      "margin": 6
+    },
+    {
+      "t": 2015,
+      "q": "Q4",
+      "clock": "06:25",
+      "fb": 68,
+      "opp": 59,
+      "margin": 9
+    },
+    {
+      "t": 2121,
+      "q": "Q4",
+      "clock": "04:39",
+      "fb": 68,
+      "opp": 60,
+      "margin": 8
+    },
+    {
+      "t": 2164,
+      "q": "Q4",
+      "clock": "03:56",
+      "fb": 68,
+      "opp": 62,
+      "margin": 6
+    },
+    {
+      "t": 2200,
+      "q": "Q4",
+      "clock": "03:20",
+      "fb": 69,
+      "opp": 62,
+      "margin": 7
+    },
+    {
+      "t": 2221,
+      "q": "Q4",
+      "clock": "02:59",
+      "fb": 69,
+      "opp": 65,
+      "margin": 4
+    },
+    {
+      "t": 2232,
+      "q": "Q4",
+      "clock": "02:48",
+      "fb": 70,
+      "opp": 65,
+      "margin": 5
+    },
+    {
+      "t": 2232,
+      "q": "Q4",
+      "clock": "02:48",
+      "fb": 71,
+      "opp": 65,
+      "margin": 6
+    },
+    {
+      "t": 2250,
+      "q": "Q4",
+      "clock": "02:30",
+      "fb": 71,
+      "opp": 67,
+      "margin": 4
+    },
+    {
+      "t": 2270,
+      "q": "Q4",
+      "clock": "02:10",
+      "fb": 72,
+      "opp": 67,
+      "margin": 5
+    },
+    {
+      "t": 2270,
+      "q": "Q4",
+      "clock": "02:10",
+      "fb": 73,
+      "opp": 67,
+      "margin": 6
+    },
+    {
+      "t": 2331,
+      "q": "Q4",
+      "clock": "01:09",
+      "fb": 73,
+      "opp": 68,
+      "margin": 5
+    },
+    {
+      "t": 2331,
+      "q": "Q4",
+      "clock": "01:09",
+      "fb": 73,
+      "opp": 69,
+      "margin": 4
+    },
+    {
+      "t": 2353,
+      "q": "Q4",
+      "clock": "00:47",
+      "fb": 74,
+      "opp": 69,
+      "margin": 5
+    },
+    {
+      "t": 2383,
+      "q": "Q4",
+      "clock": "00:17",
+      "fb": 76,
+      "opp": 69,
+      "margin": 7
+    },
+    {
+      "t": 2399,
+      "q": "Q4",
+      "clock": "00:01",
+      "fb": 76,
+      "opp": 72,
+      "margin": 4
     }
   ],
   "runs": [
+    {
+      "team": "Fenerbahçe",
+      "side": "ULK",
+      "pts": 10,
+      "fromScore": "28-27",
+      "toScore": "38-27",
+      "q": "Q3",
+      "clock": "08:59",
+      "t": 1261
+    },
     {
       "team": "Fenerbahçe",
       "side": "ULK",
@@ -3349,77 +4046,67 @@
       "q": "Q2",
       "clock": "04:14",
       "t": 946
-    },
-    {
-      "team": "Fenerbahçe",
-      "side": "ULK",
-      "pts": 6,
-      "fromScore": "28-27",
-      "toScore": "34-27",
-      "q": "Q2",
-      "clock": "00:25",
-      "t": 1175
     }
   ],
   "rates": {
-    "pts": 34,
-    "oppPts": 27,
-    "margin": 7,
-    "min": 20.0,
-    "poss": 33.64,
-    "oppPoss": 33.64,
-    "ortg": 101.07,
-    "drtg": 80.26,
-    "netRtg": 20.81,
-    "pace": 67.28,
-    "efgPct": 42.42,
-    "tsPct": 47.7,
-    "tovPct": 11.89,
-    "orbPct": 35.29,
-    "ftr": 18.18,
-    "threePar": 45.45,
-    "astRate": 23.08,
-    "fgPct": 39.39,
-    "fg3Pct": 13.33,
-    "ftPct": 100.0,
-    "oppEfgPct": 37.5,
-    "oppTsPct": 44.06,
-    "oppTovPct": 23.78,
-    "oppOrbPct": 29.41,
-    "oppFtr": 21.43,
-    "oppThreePar": 46.43,
-    "oppAstRate": 50.0,
-    "fgm": 13,
-    "fga": 33,
-    "fg3m": 2,
-    "fg3a": 15,
-    "ftm": 6,
-    "fta": 6,
-    "ast": 3,
-    "tov": 4,
-    "orb": 6,
-    "drb": 12
+    "pts": 76,
+    "oppPts": 72,
+    "margin": 4,
+    "min": 40.0,
+    "poss": 65.44,
+    "oppPoss": 66.12,
+    "ortg": 116.14,
+    "drtg": 108.89,
+    "netRtg": 7.25,
+    "pace": 65.78,
+    "efgPct": 47.37,
+    "tsPct": 55.52,
+    "tovPct": 15.28,
+    "orbPct": 40.62,
+    "ftr": 45.61,
+    "threePar": 43.86,
+    "astRate": 45.83,
+    "fgPct": 42.11,
+    "fg3Pct": 24.0,
+    "ftPct": 84.62,
+    "oppEfgPct": 47.32,
+    "oppTsPct": 54.45,
+    "oppTovPct": 18.15,
+    "oppOrbPct": 34.29,
+    "oppFtr": 41.07,
+    "oppThreePar": 53.57,
+    "oppAstRate": 56.52,
+    "fgm": 24,
+    "fga": 57,
+    "fg3m": 6,
+    "fg3a": 25,
+    "ftm": 22,
+    "fta": 26,
+    "ast": 11,
+    "tov": 10,
+    "orb": 13,
+    "drb": 23
   },
   "seasonAverages": {
-    "pace": 73.99,
-    "ortg": 111.55,
-    "drtg": 103.95,
-    "netRtg": 7.6,
-    "efgPct": 54.57,
-    "tsPct": 58.73,
-    "tovPct": 18.89,
-    "orbPct": 30.27,
-    "ftr": 26.22,
-    "threePar": 44.47,
-    "astRate": 61.51,
-    "oppEfgPct": 48.46,
-    "oppTovPct": 15.55,
-    "oppOrbPct": 28.18,
-    "oppFtr": 30.14,
-    "oppTsPct": 52.51,
-    "pts": 41.26,
-    "oppPts": 38.53,
-    "margin": 2.74,
+    "pace": 73.96,
+    "ortg": 114.77,
+    "drtg": 104.61,
+    "netRtg": 10.16,
+    "efgPct": 54.38,
+    "tsPct": 58.75,
+    "tovPct": 17.96,
+    "orbPct": 33.51,
+    "ftr": 31.77,
+    "threePar": 45.46,
+    "astRate": 59.75,
+    "oppEfgPct": 48.48,
+    "oppTovPct": 17.45,
+    "oppOrbPct": 30.86,
+    "oppFtr": 32.83,
+    "oppTsPct": 53.14,
+    "pts": 85.47,
+    "oppPts": 78.21,
+    "margin": 7.26,
     "q1Pts": 22.32,
     "q2Pts": 18.95,
     "q3Pts": 22.16,
@@ -3428,11 +4115,11 @@
     "oppQ2Pts": 19.68,
     "oppQ3Pts": 18.11,
     "oppQ4Pts": 20.58,
-    "starterPts": 21.74,
-    "benchPts": 19.53,
-    "starterPm": 1.01,
-    "benchPm": 1.37,
-    "starterMin": 52.61,
-    "benchMin": 47.39
+    "starterPts": 44.95,
+    "benchPts": 40.53,
+    "starterPm": 4.89,
+    "benchPm": 1.82,
+    "starterMin": 104.11,
+    "benchMin": 97.21
   }
 }
